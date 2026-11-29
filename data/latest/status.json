@@ -1,31 +1,12 @@
 {
-  "generated_at": "2026-11-28T23:10:11Z",
-  "command": "xm",
+  "generated_at": "2026-11-29T01:45:05Z",
+  "command": "daily",
   "source": "all",
-  "requests": 80,
-  "errors": [
-    "xm exchange 2026-10-24..2026-10-31: Error: ExpoEner:Enlace:2026-10-24:2026-10-31: gave up after 4 attempts in 48212 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.5.120:443, 190.90.250.249:443, timeout: 10000ms)",
-    "xm PorcVoluUtilDiar 2026-10-24..2026-10-31: Error: PorcVoluUtilDiar:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 50251 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm VoluUtilDiarEner 2026-10-24..2026-10-31: Error: VoluUtilDiarEner:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 50935 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm CapaUtilDiarEner 2026-10-24..2026-10-31: Error: CapaUtilDiarEner:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 49617 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 191.97.49.119:443, 179.1.12.119:443, timeout: 10000ms)",
-    "xm AporEner 2026-10-24..2026-10-31: Error: AporEner:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 49836 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.5.120:443, 190.90.250.249:443, timeout: 10000ms)",
-    "xm AporEnerMediHist 2026-10-24..2026-10-31: Error: AporEnerMediHist:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 48253 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 190.90.250.249:443, 179.1.5.120:443, timeout: 10000ms)",
-    "xm PorcApor 2026-10-24..2026-10-31: Error: PorcApor:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 48361 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 190.90.250.249:443, 179.1.5.120:443, timeout: 10000ms)",
-    "xm DemaSIN 2026-10-24..2026-10-31: Error: DemaSIN:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 50489 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 191.97.49.119:443, 179.1.12.119:443, timeout: 10000ms)",
-    "xm PrecEscaAct 2026-10-24..2026-10-31: Error: PrecEscaAct:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 49825 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.5.120:443, 190.90.250.249:443, timeout: 10000ms)",
-    "xm PrecBolsNaci 2026-10-24..2026-10-31: Error: PrecBolsNaci:Sistema:2026-10-24:2026-10-31: gave up after 4 attempts in 51881 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm exchange 2026-11-01..2026-11-27: Error: ExpoEner:Enlace:2026-11-01:2026-11-27: gave up after 4 attempts in 47356 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 190.90.250.249:443, 179.1.5.120:443, timeout: 10000ms)",
-    "xm PorcVoluUtilDiar 2026-11-01..2026-11-27: Error: PorcVoluUtilDiar:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 48591 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 191.97.49.119:443, 179.1.12.119:443, timeout: 10000ms)",
-    "xm VoluUtilDiarEner 2026-11-01..2026-11-27: Error: VoluUtilDiarEner:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 47212 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm CapaUtilDiarEner 2026-11-01..2026-11-27: Error: CapaUtilDiarEner:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 50391 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 190.90.250.249:443, 179.1.5.120:443, timeout: 10000ms)",
-    "xm AporEner 2026-11-01..2026-11-27: Error: AporEner:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 48536 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm AporEnerMediHist 2026-11-01..2026-11-27: Error: AporEnerMediHist:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 47212 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm PorcApor 2026-11-01..2026-11-27: Error: PorcApor:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 49812 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm DemaSIN 2026-11-01..2026-11-27: Error: DemaSIN:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 51812 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.12.119:443, 191.97.49.119:443, timeout: 10000ms)",
-    "xm PrecEscaAct 2026-11-01..2026-11-27: Error: PrecEscaAct:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 49149 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 179.1.5.120:443, 190.90.250.249:443, timeout: 10000ms)",
-    "xm PrecBolsNaci 2026-11-01..2026-11-27: Error: PrecBolsNaci:Sistema:2026-11-01:2026-11-27: gave up after 4 attempts in 48159 ms: ConnectTimeoutError: Connect Timeout Error (attempted addresses: 191.97.49.119:443, 179.1.12.119:443, timeout: 10000ms)"
+  "requests": 53,
+  "errors": [],
+  "notes": [
+    "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
-  "notes": [],
   "tables": {
     "observations_daily": {
       "rows": 94073,
@@ -40,9 +21,9 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 10752,
+      "rows": 10799,
       "first_date": "2026-09-22",
-      "last_date": "2026-11-28",
+      "last_date": "2026-11-29",
       "files": 1
     },
     "operating_bands": {
