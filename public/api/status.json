@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T01:45:12Z",
-  "data_date": "2026-11-27",
-  "as_of": "2026-11-28",
+  "generated_at": "2026-11-29T08:02:27Z",
+  "data_date": "2026-11-28",
+  "as_of": "2026-11-29",
   "ok": true,
   "status": "warn",
   "feeds": [
@@ -10,7 +10,7 @@
       "id": "ords_levels",
       "label_es": "ORDS: cotas y caudales",
       "feed": "ORDS levels and inflows (repDiaHid12m)",
-      "latest": "2026-11-27",
+      "latest": "2026-11-28",
       "limit_days": 3,
       "state": "current"
     },
@@ -18,7 +18,7 @@
       "id": "ords_energy",
       "label_es": "ORDS: energía CELEC Sur",
       "feed": "ORDS CELEC Sur energy (repDiaEner12m)",
-      "latest": "2026-11-27",
+      "latest": "2026-11-28",
       "limit_days": 3,
       "state": "current"
     },
@@ -26,7 +26,7 @@
       "id": "ords_historian",
       "label_es": "ORDS: historiador",
       "feed": "ORDS historian (pointValues)",
-      "latest": "2026-11-27",
+      "latest": "2026-11-28",
       "limit_days": 3,
       "state": "current"
     },
@@ -113,13 +113,13 @@
   ],
   "tables": {
     "observations_daily": {
-      "rows": 94073
+      "rows": 94149
     },
     "national_balance_daily": {
       "rows": 59029
     },
     "operativa_snapshots": {
-      "rows": 10799
+      "rows": 10846
     },
     "operating_bands": {
       "rows": 7
@@ -159,7 +159,7 @@
     {
       "check": "range:observations_daily",
       "level": "warn",
-      "message": "28 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
+      "message": "29 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
     }
   ],
   "counts": {
