@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:14:54Z",
+  "generated_at": "2026-11-30T02:17:25Z",
   "data_date": "2026-11-28",
   "as_of": "2026-11-29",
   "ok": true,
@@ -50,7 +50,7 @@
       "id": "cenace_operativa",
       "label_es": "CENACE: Información Operativa",
       "feed": "CENACE Información Operativa",
-      "latest": "2026-11-29",
+      "latest": "2026-11-30",
       "limit_days": 3,
       "state": "current"
     },
@@ -119,7 +119,7 @@
       "rows": 59044
     },
     "operativa_snapshots": {
-      "rows": 10940
+      "rows": 10987
     },
     "operating_bands": {
       "rows": 7
