@@ -1,6 +1,6 @@
 # Energy adequacy — what the model is, and what it was measured at
 
-Generated 2026-11-30T02:18:10Z from 3790 usable national-balance days, 2016-05-01 → 2026-11-28. Origin 2026-11-28.
+Generated 2026-11-30T09:09:37Z from 3790 usable national-balance days, 2016-05-01 → 2026-11-28. Origin 2026-11-28.
 
 This is section 7's target 3: expected deficit in GWh per day over the horizon, and the risk
 tiers read off it. It is the number the site's adequacy tile shows, and the `risk_tier` the

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:17:59Z",
-  "data_date": "2026-11-28",
-  "run_id": "2026-11-28-mazar-5-3dda3c8a",
-  "origin_date": "2026-11-28",
+  "generated_at": "2026-11-30T09:09:20Z",
+  "data_date": "2026-11-29",
+  "run_id": "2026-11-29-mazar-5-e65d596a",
+  "origin_date": "2026-11-29",
   "site": "mazar",
   "variable": "cota_masl",
   "units": "metres above sea level",
@@ -12,7 +12,7 @@
     "id": "M3-water-balance",
     "label": "Water balance with a fitted release rule and analogue inflow years",
     "version": "5",
-    "features_hash": "3dda3c8a9c2f4fdb",
+    "features_hash": "e65d596a297249bb",
     "backtest_origins": 464,
     "horizon_models": [
       {
@@ -84,18 +84,18 @@
     "precip_basin_fallback_reason": null
   },
   "current": {
-    "level_masl": 2116.65,
-    "observed_on": "2026-11-28",
+    "level_masl": 2115.97,
+    "observed_on": "2026-11-29",
     "sources": [
       "ords:repDiaHid12m",
       "ords:repDiaNivQIng"
     ],
-    "storage_above_lowest_threshold_hm3": 37.92,
-    "surface_area_km2": 2.742,
-    "slope_7d_m_per_day": -0.3907,
-    "slope_14d_m_per_day": -0.4966,
-    "slope_30d_m_per_day": -0.2127,
-    "release_stance_m3s": 11.24
+    "storage_above_lowest_threshold_hm3": 36.07,
+    "surface_area_km2": 2.684,
+    "slope_7d_m_per_day": -0.483,
+    "slope_14d_m_per_day": -0.5447,
+    "slope_30d_m_per_day": -0.2539,
+    "release_stance_m3s": 13.88
   },
   "thresholds": [
     {
@@ -104,7 +104,7 @@
       "source": "celec sur via press",
       "status": "published",
       "note": "Observed 2024-04-16 → 2026-10-09. The floor CELEC operates the plant to; lower floors are design figures.",
-      "metres_above": 1.65
+      "metres_above": 0.97
     },
     {
       "name": "declared minimum (report endpoint)",
@@ -112,7 +112,7 @@
       "source": "ords:repDiaHid12m",
       "status": "published",
       "note": "Observed 2014-09-20 → 2026-09-20.",
-      "metres_above": 16.65
+      "metres_above": 15.97
     },
     {
       "name": "declared minimum (dashboard chart title)",
@@ -120,19 +120,19 @@
       "source": "celec dashboard bundle",
       "status": "published",
       "note": "Observed 2026-09-21 → 2026-09-21.",
-      "metres_above": 18.65
+      "metres_above": 17.97
     }
   ],
   "forecast": [
     {
       "horizon_days": 7,
-      "target_date": "2026-12-05",
-      "p10": 2111.25,
-      "p50": 2114.6,
-      "p90": 2117.87,
+      "target_date": "2026-12-06",
+      "p10": 2110.06,
+      "p50": 2113.42,
+      "p90": 2116.69,
       "ensemble": {
-        "p10": 2112.65,
-        "p90": 2117.43,
+        "p10": 2111.65,
+        "p90": 2115.95,
         "n": 15,
         "years": [
           2010,
@@ -158,13 +158,13 @@
     },
     {
       "horizon_days": 14,
-      "target_date": "2026-12-12",
-      "p10": 2110.86,
-      "p50": 2116.69,
-      "p90": 2121.41,
+      "target_date": "2026-12-13",
+      "p10": 2109.68,
+      "p50": 2115.51,
+      "p90": 2120.22,
       "ensemble": {
-        "p10": 2111.85,
-        "p90": 2120.63,
+        "p10": 2110.93,
+        "p90": 2120.52,
         "n": 15,
         "years": [
           2010,
@@ -205,29 +205,29 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2110.83,
-        "p90": 2120.38,
+        "p10": 2109.63,
+        "p90": 2119.46,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
-      "m3_anchor_p50": 2115.67,
+      "m3_anchor_p50": 2114.46,
       "ensemble_note": "This row's `ensemble` is M3-water-balance's analogue inflow years, kept for reference; it is not this row's band.",
       "would_have_published": {
         "model": "M3-water-balance",
-        "p10": 2109.56,
-        "p50": 2115.67,
-        "p90": 2121.06,
+        "p10": 2108.35,
+        "p50": 2114.46,
+        "p90": 2119.85,
         "median_backtest_residual_m": 0.24
       }
     },
     {
       "horizon_days": 30,
-      "target_date": "2026-12-28",
-      "p10": 2106.65,
-      "p50": 2117.93,
-      "p90": 2123.97,
+      "target_date": "2026-12-29",
+      "p10": 2106.24,
+      "p50": 2117.52,
+      "p90": 2123.56,
       "ensemble": {
-        "p10": 2113.7,
-        "p90": 2127.8,
+        "p10": 2113.29,
+        "p90": 2127.68,
         "n": 15,
         "years": [
           2010,
@@ -268,29 +268,29 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2113.26,
-        "p90": 2125.49,
+        "p10": 2111.53,
+        "p90": 2126.15,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
-      "m3_anchor_p50": 2119.3,
+      "m3_anchor_p50": 2118.09,
       "ensemble_note": "This row's `ensemble` is M3-water-balance's analogue inflow years, kept for reference; it is not this row's band.",
       "would_have_published": {
         "model": "M3-water-balance",
-        "p10": 2107.05,
-        "p50": 2119.3,
-        "p90": 2124.83,
+        "p10": 2105.84,
+        "p50": 2118.09,
+        "p90": 2123.62,
         "median_backtest_residual_m": -0.14
       }
     },
     {
       "horizon_days": 60,
-      "target_date": "2027-01-27",
-      "p10": 2111.77,
-      "p50": 2129.65,
-      "p90": 2136.01,
+      "target_date": "2027-01-28",
+      "p10": 2111.54,
+      "p50": 2129.43,
+      "p90": 2135.79,
       "ensemble": {
-        "p10": 2121.15,
-        "p90": 2143.1,
+        "p10": 2120.73,
+        "p90": 2142.59,
         "n": 15,
         "years": [
           2010,
@@ -316,13 +316,13 @@
     },
     {
       "horizon_days": 90,
-      "target_date": "2027-02-26",
-      "p10": 2111.62,
-      "p50": 2130.88,
-      "p90": 2137.35,
+      "target_date": "2027-02-27",
+      "p10": 2111.54,
+      "p50": 2130.97,
+      "p90": 2137.42,
       "ensemble": {
-        "p10": 2121.87,
-        "p90": 2152.05,
+        "p10": 2121.9,
+        "p90": 2152.29,
         "n": 15,
         "years": [
           2010,
@@ -342,7 +342,7 @@
           2025
         ]
       },
-      "median_backtest_residual_m": 0.14,
+      "median_backtest_residual_m": 0.13,
       "model": "M3-water-balance",
       "band_source": "M3-water-balance out-of-sample residuals at 90 d, this run's ladder backtest"
     }
@@ -359,38 +359,38 @@
         "note": "Observed 2024-04-16 → 2026-10-09. The floor CELEC operates the plant to; lower floors are design figures.",
         "across_all_analogue_years": {
           "analogue_years": 14,
-          "years_that_cross": 11,
-          "p10_days": 4,
-          "p50_days": 6,
-          "p90_days": null
+          "years_that_cross": 13,
+          "p10_days": 2,
+          "p50_days": 3,
+          "p90_days": 6.4
         },
         "scenarios": [
           {
             "scenario": "dry",
             "analogYear": 2022,
-            "inflowMeanM3s": 59.72,
-            "inflowTotalHm3": 1883.4,
-            "crossesOn": "2026-11-30",
+            "inflowMeanM3s": 59.97,
+            "inflowTotalHm3": 1891.3,
+            "crossesOn": "2026-12-01",
             "days": 2,
-            "minimumLevelMasl": 2110.93
+            "minimumLevelMasl": 2110.7
           },
           {
             "scenario": "median",
             "analogYear": 2015,
-            "inflowMeanM3s": 86.04,
-            "inflowTotalHm3": 2713.4,
-            "crossesOn": "2026-12-07",
-            "days": 9,
-            "minimumLevelMasl": 2112.62
+            "inflowMeanM3s": 86.13,
+            "inflowTotalHm3": 2716.1,
+            "crossesOn": "2026-12-06",
+            "days": 7,
+            "minimumLevelMasl": 2112.27
           },
           {
             "scenario": "wet",
             "analogYear": 2010,
-            "inflowMeanM3s": 103.89,
-            "inflowTotalHm3": 3276.3,
-            "crossesOn": "2026-12-02",
-            "days": 4,
-            "minimumLevelMasl": 2112.48
+            "inflowMeanM3s": 104.05,
+            "inflowTotalHm3": 3281.4,
+            "crossesOn": "2026-12-01",
+            "days": 2,
+            "minimumLevelMasl": 2111.89
           }
         ]
       },
@@ -411,29 +411,29 @@
           {
             "scenario": "dry",
             "analogYear": 2022,
-            "inflowMeanM3s": 59.72,
-            "inflowTotalHm3": 1883.4,
+            "inflowMeanM3s": 59.97,
+            "inflowTotalHm3": 1891.3,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2110.93
+            "minimumLevelMasl": 2110.7
           },
           {
             "scenario": "median",
             "analogYear": 2015,
-            "inflowMeanM3s": 86.04,
-            "inflowTotalHm3": 2713.4,
+            "inflowMeanM3s": 86.13,
+            "inflowTotalHm3": 2716.1,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2112.62
+            "minimumLevelMasl": 2112.27
           },
           {
             "scenario": "wet",
             "analogYear": 2010,
-            "inflowMeanM3s": 103.89,
-            "inflowTotalHm3": 3276.3,
+            "inflowMeanM3s": 104.05,
+            "inflowTotalHm3": 3281.4,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2112.48
+            "minimumLevelMasl": 2111.89
           }
         ]
       },
@@ -454,29 +454,29 @@
           {
             "scenario": "dry",
             "analogYear": 2022,
-            "inflowMeanM3s": 59.72,
-            "inflowTotalHm3": 1883.4,
+            "inflowMeanM3s": 59.97,
+            "inflowTotalHm3": 1891.3,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2110.93
+            "minimumLevelMasl": 2110.7
           },
           {
             "scenario": "median",
             "analogYear": 2015,
-            "inflowMeanM3s": 86.04,
-            "inflowTotalHm3": 2713.4,
+            "inflowMeanM3s": 86.13,
+            "inflowTotalHm3": 2716.1,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2112.62
+            "minimumLevelMasl": 2112.27
           },
           {
             "scenario": "wet",
             "analogYear": 2010,
-            "inflowMeanM3s": 103.89,
-            "inflowTotalHm3": 3276.3,
+            "inflowMeanM3s": 104.05,
+            "inflowTotalHm3": 3281.4,
             "crossesOn": null,
             "days": null,
-            "minimumLevelMasl": 2112.48
+            "minimumLevelMasl": 2111.89
           }
         ]
       }
@@ -487,13 +487,13 @@
     "crest_basis": "highest level in the record; the declared maximum is operational, not physical",
     "area_elevation": {
       "form": "A(level) = coefficient * (level - datum)^exponent, m2",
-      "coefficient": 47.917638,
+      "coefficient": 47.902107,
       "exponent": 2.5,
       "datum_m": 2036.66,
-      "fit_rmse_level_m": 0.695786,
-      "fit_days": 2065
+      "fit_rmse_level_m": 0.696021,
+      "fit_days": 2066
     },
-    "turbine_m3s_per_mw": 0.668057,
+    "turbine_m3s_per_mw": 0.66824,
     "release_rule_m3s": [
       {
         "level_masl": 2110,
@@ -501,7 +501,7 @@
       },
       {
         "level_masl": 2112.5,
-        "release_m3s": 15.11
+        "release_m3s": 15.12
       },
       {
         "level_masl": 2115,
@@ -509,7 +509,7 @@
       },
       {
         "level_masl": 2117.5,
-        "release_m3s": 29.99
+        "release_m3s": 30.07
       },
       {
         "level_masl": 2120,
@@ -525,11 +525,11 @@
       },
       {
         "level_masl": 2127.5,
-        "release_m3s": 47.91
+        "release_m3s": 47.9
       },
       {
         "level_masl": 2130,
-        "release_m3s": 55.4
+        "release_m3s": 55.39
       },
       {
         "level_masl": 2132.5,
@@ -537,42 +537,42 @@
       },
       {
         "level_masl": 2135,
-        "release_m3s": 69.71
+        "release_m3s": 69.7
       },
       {
         "level_masl": 2137.5,
-        "release_m3s": 53.82
+        "release_m3s": 53.83
       },
       {
         "level_masl": 2140,
-        "release_m3s": 53.35
+        "release_m3s": 53.34
       },
       {
         "level_masl": 2142.5,
-        "release_m3s": 53.89
+        "release_m3s": 53.91
       },
       {
         "level_masl": 2145,
-        "release_m3s": 57.79
+        "release_m3s": 57.78
       },
       {
         "level_masl": 2147.5,
-        "release_m3s": 59.77
+        "release_m3s": 59.76
       },
       {
         "level_masl": 2150,
-        "release_m3s": 60.74
+        "release_m3s": 60.73
       },
       {
         "level_masl": 2152.5,
-        "release_m3s": 85.21
+        "release_m3s": 85.2
       },
       {
         "level_masl": 2155,
         "release_m3s": 222.67
       }
     ],
-    "release_rule_days": 4364
+    "release_rule_days": 4365
   },
   "backtest": {
     "report": "data/reports/backtest.md",
@@ -618,11 +618,11 @@
       {
         "horizon_days": 90,
         "model": "M3-water-balance",
-        "n": 452,
-        "mae_m": 7.502,
-        "skill_vs_persistence": 0.338,
-        "coverage_p10_p90": 0.7075,
-        "ensemble_coverage_p10_p90": 0.5133
+        "n": 453,
+        "mae_m": 7.535,
+        "skill_vs_persistence": 0.3376,
+        "coverage_p10_p90": 0.7057,
+        "ensemble_coverage_p10_p90": 0.5121
       }
     ]
   },
@@ -661,7 +661,7 @@
     "plants": [
       {
         "site": "amaluza",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "paute_mazar",
@@ -680,10 +680,10 @@
               "climatology_mae_m3s": 47.42,
               "coverage_p10_p90": 0.8429
             },
-            "target_date": "2026-12-05",
-            "p10": 30.1,
-            "p50": 92,
-            "p90": 138.2,
+            "target_date": "2026-12-06",
+            "p10": 35.1,
+            "p50": 97,
+            "p90": 143.2,
             "ensemble_years": 12,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -701,10 +701,10 @@
               "climatology_mae_m3s": 41.94,
               "coverage_p10_p90": 0.8381
             },
-            "target_date": "2026-12-12",
-            "p10": 31.5,
-            "p50": 89.2,
-            "p90": 130.5,
+            "target_date": "2026-12-13",
+            "p10": 32.4,
+            "p50": 90.1,
+            "p90": 131.4,
             "ensemble_years": 12,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -713,7 +713,7 @@
       },
       {
         "site": "coca_codo_sinclair",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "coca_ccs",
@@ -732,10 +732,10 @@
               "climatology_mae_m3s": 93.86,
               "coverage_p10_p90": 0.7824
             },
-            "target_date": "2026-12-05",
-            "p10": 98,
-            "p50": 200.9,
-            "p90": 355.3,
+            "target_date": "2026-12-06",
+            "p10": 86.8,
+            "p50": 189.7,
+            "p90": 344.1,
             "ensemble_years": 9,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -753,10 +753,10 @@
               "climatology_mae_m3s": 80.53,
               "coverage_p10_p90": 0.7791
             },
-            "target_date": "2026-12-12",
-            "p10": 93.4,
-            "p50": 197.3,
-            "p90": 328.9,
+            "target_date": "2026-12-13",
+            "p10": 100.1,
+            "p50": 204,
+            "p90": 335.7,
             "ensemble_years": 9,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -765,7 +765,7 @@
       },
       {
         "site": "agoyan",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "pastaza_agoyan",
@@ -784,13 +784,13 @@
               "climatology_mae_m3s": 40.31,
               "coverage_p10_p90": 0.8215
             },
-            "target_date": "2026-12-05",
-            "p10": 51.5,
-            "p50": 95.3,
-            "p90": 154.1,
+            "target_date": "2026-12-06",
+            "p10": 42.2,
+            "p50": 86.1,
+            "p90": 144.9,
             "ensemble_years": 10,
             "rain_conditioned": false,
-            "with_river_forecast": true
+            "with_river_forecast": false
           },
           {
             "horizon_days": 14,
@@ -805,10 +805,10 @@
               "climatology_mae_m3s": 37.27,
               "coverage_p10_p90": 0.7988
             },
-            "target_date": "2026-12-12",
-            "p10": 37.6,
-            "p50": 89.4,
-            "p90": 136.6,
+            "target_date": "2026-12-13",
+            "p10": 35.3,
+            "p50": 87.2,
+            "p90": 134.3,
             "ensemble_years": 10,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -817,7 +817,7 @@
       },
       {
         "site": "manduriacu",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "guayllabamba_manduriacu",
@@ -836,13 +836,13 @@
               "climatology_mae_m3s": 58.36,
               "coverage_p10_p90": 0.8288
             },
-            "target_date": "2026-12-05",
-            "p10": 176.5,
-            "p50": 218.8,
-            "p90": 315.5,
+            "target_date": "2026-12-06",
+            "p10": 154,
+            "p50": 196.3,
+            "p90": 293,
             "ensemble_years": 7,
             "rain_conditioned": false,
-            "with_river_forecast": true
+            "with_river_forecast": false
           },
           {
             "horizon_days": 14,
@@ -857,11 +857,11 @@
               "climatology_mae_m3s": 54.17,
               "coverage_p10_p90": 0.8093
             },
-            "target_date": "2026-12-12",
-            "p10": 147.4,
-            "p50": 191.9,
-            "p90": 268.9,
-            "ensemble_years": 7,
+            "target_date": "2026-12-13",
+            "p10": 163.1,
+            "p50": 207.5,
+            "p90": 284.6,
+            "ensemble_years": 6,
             "rain_conditioned": false,
             "with_river_forecast": false
           }
@@ -869,7 +869,7 @@
       },
       {
         "site": "minas_san_francisco",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "jubones_msf",
@@ -888,13 +888,13 @@
               "climatology_mae_m3s": 29.48,
               "coverage_p10_p90": 0.7874
             },
-            "target_date": "2026-12-05",
+            "target_date": "2026-12-06",
             "p10": 0,
-            "p50": 27,
-            "p90": 75.9,
+            "p50": 21.7,
+            "p90": 70.5,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": true
+            "with_river_forecast": false
           },
           {
             "horizon_days": 14,
@@ -909,10 +909,10 @@
               "climatology_mae_m3s": 27.58,
               "coverage_p10_p90": 0.8024
             },
-            "target_date": "2026-12-12",
+            "target_date": "2026-12-13",
             "p10": 0,
-            "p50": 26.9,
-            "p90": 62.5,
+            "p50": 24.6,
+            "p90": 60.2,
             "ensemble_years": 8,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -921,7 +921,7 @@
       },
       {
         "site": "delsitanisagua",
-        "origin_date": "2026-11-28",
+        "origin_date": "2026-11-29",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "zamora_delsitanisagua",
@@ -940,10 +940,10 @@
               "climatology_mae_m3s": 15.79,
               "coverage_p10_p90": 0.7731
             },
-            "target_date": "2026-12-05",
-            "p10": 10.8,
-            "p50": 29.8,
-            "p90": 48.9,
+            "target_date": "2026-12-06",
+            "p10": 9.6,
+            "p50": 28.6,
+            "p90": 47.7,
             "ensemble_years": 8,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -961,10 +961,10 @@
               "climatology_mae_m3s": 14.1,
               "coverage_p10_p90": 0.7876
             },
-            "target_date": "2026-12-12",
-            "p10": 13.5,
-            "p50": 31.5,
-            "p90": 45.5,
+            "target_date": "2026-12-13",
+            "p10": 13.4,
+            "p50": 31.4,
+            "p90": 45.4,
             "ensemble_years": 8,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -974,14 +974,14 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-11-30T02:18:10Z",
-    "observed_through": "2026-11-28",
+    "generated_at": "2026-11-30T09:09:37Z",
+    "observed_through": "2026-11-29",
     "target": "level on the target day, m",
     "units": "m",
-    "runs_considered": 62,
+    "runs_considered": 63,
     "runs_superseded": 10,
-    "rows_scored": 154,
-    "rows_pending": 156,
+    "rows_scored": 158,
+    "rows_pending": 157,
     "rows_excluded": 0,
     "method": "Every published run whose horizon has passed, scored under the model and version that made it; the last run generated for each origin and version only. Pending rows have not reached their target date yet; excluded rows have no observation on the target day. persistence_mae is the error of holding the origin day's level over the same rows, and skill_vs_persistence is 1 − mae / persistence_mae.",
     "by_horizon": [
@@ -1094,16 +1094,16 @@
         "model_id": "M3-water-balance",
         "model_version": "2",
         "horizon_days": 60,
-        "n": 9,
-        "mae": 8.009,
-        "bias": -8.009,
-        "persistence_mae": 17.245,
-        "skill_vs_persistence": 0.5355,
-        "n_band": 9,
+        "n": 10,
+        "mae": 8.16,
+        "bias": -8.16,
+        "persistence_mae": 17.125,
+        "skill_vs_persistence": 0.5235,
+        "n_band": 10,
         "coverage_p10_p90": 1,
-        "pinball_mean": 2.114,
+        "pinball_mean": 2.139,
         "first_origin": "2026-09-21",
-        "last_origin": "2026-09-29"
+        "last_origin": "2026-09-30"
       },
       {
         "model_id": "M4-gbm-m3-residual",
@@ -1184,49 +1184,105 @@
         "model_id": "M3-water-balance",
         "model_version": "4",
         "horizon_days": 14,
-        "n": 25,
-        "mae": 6.675,
-        "bias": 4.012,
-        "persistence_mae": 3.513,
-        "skill_vs_persistence": -0.9003,
-        "n_band": 25,
-        "coverage_p10_p90": 0.36,
-        "pinball_mean": 2.441,
+        "n": 26,
+        "mae": 6.679,
+        "bias": 3.597,
+        "persistence_mae": 3.671,
+        "skill_vs_persistence": -0.8193,
+        "n_band": 26,
+        "coverage_p10_p90": 0.3846,
+        "pinball_mean": 2.405,
         "first_origin": "2026-10-12",
-        "last_origin": "2026-11-05"
+        "last_origin": "2026-11-15"
       },
       {
         "model_id": "M3-water-balance",
         "model_version": "4",
         "horizon_days": 30,
-        "n": 18,
-        "mae": 4.855,
-        "bias": 2.497,
-        "persistence_mae": 2.78,
-        "skill_vs_persistence": -0.7466,
-        "n_band": 18,
-        "coverage_p10_p90": 0.7778,
-        "pinball_mean": 1.509,
+        "n": 19,
+        "mae": 4.951,
+        "bias": 2.014,
+        "persistence_mae": 3.034,
+        "skill_vs_persistence": -0.6318,
+        "n_band": 19,
+        "coverage_p10_p90": 0.7895,
+        "pinball_mean": 1.521,
         "first_origin": "2026-10-12",
-        "last_origin": "2026-10-29"
+        "last_origin": "2026-10-30"
       },
       {
         "model_id": "M3-water-balance",
         "model_version": "5",
         "horizon_days": 7,
-        "n": 6,
-        "mae": 2.358,
-        "bias": -2.358,
-        "persistence_mae": 3.222,
-        "skill_vs_persistence": 0.268,
-        "n_band": 6,
-        "coverage_p10_p90": 1,
-        "pinball_mean": 0.614,
+        "n": 7,
+        "mae": 2.535,
+        "bias": -2.535,
+        "persistence_mae": 3.244,
+        "skill_vs_persistence": 0.2184,
+        "n_band": 7,
+        "coverage_p10_p90": 0.8571,
+        "pinball_mean": 0.655,
         "first_origin": "2026-11-16",
-        "last_origin": "2026-11-21"
+        "last_origin": "2026-11-22"
       }
     ],
     "recent": [
+      {
+        "run_id": "2026-11-22-mazar-5-2509c509",
+        "model_id": "M3-water-balance",
+        "model_version": "5",
+        "origin_date": "2026-11-22",
+        "horizon_days": 7,
+        "target_date": "2026-11-29",
+        "p10": 2116.21,
+        "p50": 2119.57,
+        "p90": 2122.84,
+        "observed": 2115.972,
+        "error": -3.598,
+        "in_band": false
+      },
+      {
+        "run_id": "2026-11-15-mazar-4-9e0c404b",
+        "model_id": "M3-water-balance",
+        "model_version": "4",
+        "origin_date": "2026-11-15",
+        "horizon_days": 14,
+        "target_date": "2026-11-29",
+        "p10": 2115.5,
+        "p50": 2122.74,
+        "p90": 2126.75,
+        "observed": 2115.972,
+        "error": -6.768,
+        "in_band": true
+      },
+      {
+        "run_id": "2026-10-30-mazar-4-473ea3f5",
+        "model_id": "M3-water-balance",
+        "model_version": "4",
+        "origin_date": "2026-10-30",
+        "horizon_days": 30,
+        "target_date": "2026-11-29",
+        "p10": 2110.5,
+        "p50": 2122.66,
+        "p90": 2128.96,
+        "observed": 2115.972,
+        "error": -6.688,
+        "in_band": true
+      },
+      {
+        "run_id": "2026-09-30-mazar-2-a90f27d5",
+        "model_id": "M3-water-balance",
+        "model_version": "2",
+        "origin_date": "2026-09-30",
+        "horizon_days": 60,
+        "target_date": "2026-11-29",
+        "p10": 2107.45,
+        "p50": 2125.49,
+        "p90": 2130.7,
+        "observed": 2115.972,
+        "error": -9.518,
+        "in_band": true
+      },
       {
         "run_id": "2026-11-21-mazar-5-12e0568e",
         "model_id": "M3-water-balance",
@@ -1309,62 +1365,6 @@
         "p90": 2131.18,
         "observed": 2116.94,
         "error": -9,
-        "in_band": true
-      },
-      {
-        "run_id": "2026-11-19-mazar-5-75d58aa9",
-        "model_id": "M3-water-balance",
-        "model_version": "5",
-        "origin_date": "2026-11-19",
-        "horizon_days": 7,
-        "target_date": "2026-11-26",
-        "p10": 2115.81,
-        "p50": 2119.17,
-        "p90": 2122.44,
-        "observed": 2116.9,
-        "error": -2.27,
-        "in_band": true
-      },
-      {
-        "run_id": "2026-10-27-mazar-4-12ea0346",
-        "model_id": "M3-water-balance",
-        "model_version": "4",
-        "origin_date": "2026-10-27",
-        "horizon_days": 30,
-        "target_date": "2026-11-26",
-        "p10": 2108.61,
-        "p50": 2120.76,
-        "p90": 2127.06,
-        "observed": 2116.9,
-        "error": -3.86,
-        "in_band": true
-      },
-      {
-        "run_id": "2026-09-27-mazar-2-975935b9",
-        "model_id": "M3-water-balance",
-        "model_version": "2",
-        "origin_date": "2026-09-27",
-        "horizon_days": 60,
-        "target_date": "2026-11-26",
-        "p10": 2107.47,
-        "p50": 2125.61,
-        "p90": 2130.85,
-        "observed": 2116.9,
-        "error": -8.71,
-        "in_band": true
-      },
-      {
-        "run_id": "2026-11-18-mazar-5-2f1b305e",
-        "model_id": "M3-water-balance",
-        "model_version": "5",
-        "origin_date": "2026-11-18",
-        "horizon_days": 7,
-        "target_date": "2026-11-25",
-        "p10": 2115.72,
-        "p50": 2119.09,
-        "p90": 2122.35,
-        "observed": 2117.24,
-        "error": -1.85,
         "in_band": true
       }
     ]
