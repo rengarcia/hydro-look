@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:20:03Z",
-  "data_date": "2026-11-29",
-  "as_of": "2026-11-30",
+  "generated_at": "2026-12-01T07:23:14Z",
+  "data_date": "2026-11-30",
+  "as_of": "2026-12-01",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
   "reservoirs": [
     {
@@ -10,17 +10,17 @@
       "label": "Mazar",
       "basin": "paute",
       "level": {
-        "masl": 2115.97,
-        "date": "2026-11-29",
+        "masl": 2115.51,
+        "date": "2026-11-30",
         "first_reading": "2014-09-20",
-        "days": 4454,
+        "days": 4455,
         "observed_min_masl": 2106.66,
         "observed_max_masl": 2155.83,
         "previous": {
-          "masl": 2116.65,
-          "date": "2026-11-28"
+          "masl": 2115.97,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": -0.68
+        "delta_1d_m": -0.46
       },
       "bands": [
         {
@@ -31,8 +31,8 @@
           "source": "celec sur via press",
           "observed_from": "2024-04-16",
           "observed_to": "2026-10-09",
-          "band_pct": 2.56,
-          "metres_above_min": 0.97
+          "band_pct": 1.35,
+          "metres_above_min": 0.51
         },
         {
           "min_masl": 2100,
@@ -42,8 +42,8 @@
           "source": "ords:repDiaHid12m",
           "observed_from": "2014-09-20",
           "observed_to": "2026-09-20",
-          "band_pct": 30.14,
-          "metres_above_min": 15.97
+          "band_pct": 29.27,
+          "metres_above_min": 15.51
         },
         {
           "min_masl": 2098,
@@ -53,8 +53,8 @@
           "source": "celec dashboard bundle",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 32.68,
-          "metres_above_min": 17.97
+          "band_pct": 31.84,
+          "metres_above_min": 17.51
         },
         {
           "min_masl": 2100,
@@ -64,33 +64,33 @@
           "source": "ords:repDiaVolAlm",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 30.14,
-          "metres_above_min": 15.97
+          "band_pct": 29.27,
+          "metres_above_min": 15.51
         }
       ],
       "slopes_m_per_day": {
-        "d7": -0.483,
-        "d14": -0.5447,
-        "d30": -0.2539
+        "d7": -0.4181,
+        "d14": -0.4905,
+        "d30": -0.2997
       },
       "inflow": {
-        "m3s": 31.47,
-        "date": "2026-11-29",
+        "m3s": 73.67,
+        "date": "2026-11-30",
         "first_reading": "2010-02-10",
-        "days": 6131,
+        "days": 6132,
         "climatology": {
           "p10": 17.97,
-          "p50": 38.23,
-          "p90": 85.81,
+          "p50": 38,
+          "p90": 86,
           "years": 17,
           "n": 244,
-          "percentile_today": 38.9
+          "percentile_today": 82.4
         },
         "previous": {
-          "m3s": 28.46,
-          "date": "2026-11-28"
+          "m3s": 31.47,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": 3.01,
+        "delta_1d_m3s": 42.2,
         "return_periods": {
           "geoglows": {
             "river_id": 620988388,
@@ -223,17 +223,17 @@
       "label": "Amaluza",
       "basin": "paute",
       "level": {
-        "masl": 1972.35,
-        "date": "2026-11-29",
+        "masl": 1972.16,
+        "date": "2026-11-30",
         "first_reading": "2014-09-20",
-        "days": 4454,
+        "days": 4455,
         "observed_min_masl": 1969.85,
         "observed_max_masl": 1991.69,
         "previous": {
-          "masl": 1969.85,
-          "date": "2026-11-28"
+          "masl": 1972.35,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": 2.5
+        "delta_1d_m": -0.2
       },
       "bands": [
         {
@@ -244,8 +244,8 @@
           "source": "ords:repDiaHid12m",
           "observed_from": "2014-09-20",
           "observed_to": "2026-09-20",
-          "band_pct": 39.85,
-          "metres_above_min": 12.35
+          "band_pct": 39.21,
+          "metres_above_min": 12.16
         },
         {
           "min_masl": 1970,
@@ -255,8 +255,8 @@
           "source": "ords:repDiaVolAlm",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 11.21,
-          "metres_above_min": 2.35
+          "band_pct": 10.27,
+          "metres_above_min": 2.16
         },
         {
           "min_masl": 1975,
@@ -266,33 +266,33 @@
           "source": "celec dashboard bundle",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": -16.54,
-          "metres_above_min": -2.65
+          "band_pct": -17.78,
+          "metres_above_min": -2.84
         }
       ],
       "slopes_m_per_day": {
-        "d7": 0.1906,
-        "d14": -0.1041,
-        "d30": -0.0538
+        "d7": 0.329,
+        "d14": -0.0022,
+        "d30": -0.0459
       },
       "inflow": {
-        "m3s": 70.83,
-        "date": "2026-11-29",
+        "m3s": 165.29,
+        "date": "2026-11-30",
         "first_reading": "2014-09-20",
-        "days": 4454,
+        "days": 4455,
         "climatology": {
-          "p10": 23.1,
-          "p50": 98,
-          "p90": 162.3,
+          "p10": 24.7,
+          "p50": 98.5,
+          "p90": 164.39,
           "years": 13,
           "n": 188,
-          "percentile_today": 31.4
+          "percentile_today": 90.4
         },
         "previous": {
-          "m3s": 69.47,
-          "date": "2026-11-28"
+          "m3s": 70.83,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": 1.36,
+        "delta_1d_m3s": 94.47,
         "return_periods": {
           "geoglows": {
             "river_id": 620955363,
@@ -425,17 +425,17 @@
       "label": "Sopladora",
       "basin": "paute",
       "level": {
-        "masl": 1315.42,
-        "date": "2026-11-29",
+        "masl": 1315.3,
+        "date": "2026-11-30",
         "first_reading": "2026-05-31",
-        "days": 176,
+        "days": 177,
         "observed_min_masl": 1313.51,
         "observed_max_masl": 1317.12,
         "previous": {
-          "masl": 1315.08,
-          "date": "2026-11-28"
+          "masl": 1315.42,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": 0.34
+        "delta_1d_m": -0.12
       },
       "bands": [
         {
@@ -446,26 +446,26 @@
           "source": "celec dashboard bundle",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 57.05,
-          "metres_above_min": 3.42
+          "band_pct": 55.08,
+          "metres_above_min": 3.3
         }
       ],
       "slopes_m_per_day": {
-        "d7": 0.0783,
-        "d14": -0.0126,
-        "d30": 0.0189
+        "d7": 0.2001,
+        "d14": -0.0255,
+        "d30": -0.0009
       },
       "inflow": {
-        "m3s": 86.82,
-        "date": "2026-11-29",
+        "m3s": 54.9,
+        "date": "2026-11-30",
         "first_reading": "2026-05-31",
-        "days": 176,
+        "days": 177,
         "climatology": null,
         "previous": {
-          "m3s": 113.39,
-          "date": "2026-11-28"
+          "m3s": 86.82,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": -26.57,
+        "delta_1d_m3s": -31.92,
         "return_periods": {
           "geoglows": null,
           "measured": null
@@ -478,16 +478,16 @@
       "basin": "jubones",
       "level": {
         "masl": 783.98,
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "first_reading": "2018-10-11",
-        "days": 2972,
+        "days": 2973,
         "observed_min_masl": 755,
         "observed_max_masl": 792.86,
         "previous": {
-          "masl": 783.64,
-          "date": "2026-11-28"
+          "masl": 783.98,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": 0.34
+        "delta_1d_m": 0
       },
       "bands": [
         {
@@ -525,28 +525,28 @@
         }
       ],
       "slopes_m_per_day": {
-        "d7": -0.0943,
-        "d14": 0.0043,
-        "d30": -0.0753
+        "d7": 0.08,
+        "d14": 0.0186,
+        "d30": -0.1683
       },
       "inflow": {
-        "m3s": 27.97,
-        "date": "2026-11-29",
+        "m3s": 26.57,
+        "date": "2026-11-30",
         "first_reading": "2018-10-11",
-        "days": 2972,
+        "days": 2973,
         "climatology": {
-          "p10": 6.7,
+          "p10": 7,
           "p50": 16,
           "p90": 39.3,
           "years": 9,
           "n": 128,
-          "percentile_today": 72.7
+          "percentile_today": 71.1
         },
         "previous": {
-          "m3s": 34.44,
-          "date": "2026-11-28"
+          "m3s": 27.97,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": -6.47,
+        "delta_1d_m3s": -1.4,
         "return_periods": {
           "geoglows": {
             "river_id": 670027091,
@@ -679,17 +679,17 @@
       "label": "Delsitanisagua",
       "basin": "zamora",
       "level": {
-        "masl": 1485.52,
-        "date": "2026-11-29",
+        "masl": 1487.28,
+        "date": "2026-11-30",
         "first_reading": "2018-12-31",
-        "days": 2891,
+        "days": 2892,
         "observed_min_masl": 1469.08,
         "observed_max_masl": 1492.51,
         "previous": {
-          "masl": 1486.02,
-          "date": "2026-11-28"
+          "masl": 1485.52,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": -0.5
+        "delta_1d_m": 1.76
       },
       "bands": [
         {
@@ -700,33 +700,33 @@
           "source": "ords:repDiaHid12m",
           "observed_from": "2018-08-31",
           "observed_to": "2026-09-20",
-          "band_pct": 75.09,
-          "metres_above_min": 16.52
+          "band_pct": 83.09,
+          "metres_above_min": 18.28
         }
       ],
       "slopes_m_per_day": {
-        "d7": -0.3143,
-        "d14": -0.0786,
-        "d30": -0.0273
+        "d7": -0.0386,
+        "d14": 0.0736,
+        "d30": 0.028
       },
       "inflow": {
-        "m3s": 22,
-        "date": "2026-11-29",
+        "m3s": 36,
+        "date": "2026-11-30",
         "first_reading": "2018-08-31",
-        "days": 3013,
+        "days": 3014,
         "climatology": {
           "p10": 11.7,
-          "p50": 26.5,
+          "p50": 27,
           "p90": 51.2,
           "years": 9,
           "n": 128,
-          "percentile_today": 34.4
+          "percentile_today": 66.4
         },
         "previous": {
           "m3s": 22,
-          "date": "2026-11-28"
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": 0,
+        "delta_1d_m3s": 14,
         "return_periods": {
           "geoglows": {
             "river_id": 620922413,
@@ -859,42 +859,42 @@
       "label": "Agoyán",
       "basin": "pastaza",
       "level": {
-        "masl": 1645.41,
-        "date": "2026-11-29",
+        "masl": 1645.27,
+        "date": "2026-11-30",
         "first_reading": "2016-07-05",
-        "days": 3795,
+        "days": 3796,
         "observed_min_masl": 1637,
         "observed_max_masl": 1651,
         "previous": {
-          "masl": 1645.85,
-          "date": "2026-11-28"
+          "masl": 1645.41,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": -0.44
+        "delta_1d_m": -0.14
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": 0.0443,
-        "d14": 0.0093,
-        "d30": -0.0323
+        "d7": 0.0386,
+        "d14": -0.005,
+        "d30": -0.0103
       },
       "inflow": {
-        "m3s": 72,
-        "date": "2026-11-29",
+        "m3s": 87,
+        "date": "2026-11-30",
         "first_reading": "2016-07-06",
-        "days": 3785,
+        "days": 3786,
         "climatology": {
-          "p10": 55,
-          "p50": 85,
-          "p90": 148.6,
+          "p10": 55.7,
+          "p50": 85.5,
+          "p90": 143.8,
           "years": 11,
           "n": 158,
-          "percentile_today": 34.2
+          "percentile_today": 51.9
         },
         "previous": {
-          "m3s": 66,
-          "date": "2026-11-28"
+          "m3s": 72,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": 6,
+        "delta_1d_m3s": 15,
         "return_periods": {
           "geoglows": {
             "river_id": 621014469,
@@ -1027,42 +1027,42 @@
       "label": "Manduriacu",
       "basin": "guayllabamba",
       "level": {
-        "masl": 491.8,
-        "date": "2026-11-29",
+        "masl": 492.8,
+        "date": "2026-11-30",
         "first_reading": "2017-08-01",
-        "days": 3408,
+        "days": 3409,
         "observed_min_masl": 460,
         "observed_max_masl": 493.1,
         "previous": {
-          "masl": 492.8,
-          "date": "2026-11-28"
+          "masl": 491.8,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": -1
+        "delta_1d_m": 1
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": -0.1429,
-        "d14": 0.0571,
-        "d30": -0.0333
+        "d7": 0,
+        "d14": 0.0929,
+        "d30": 0
       },
       "inflow": {
-        "m3s": 221.1,
-        "date": "2026-11-29",
+        "m3s": 226.4,
+        "date": "2026-11-30",
         "first_reading": "2017-08-01",
-        "days": 3376,
+        "days": 3377,
         "climatology": {
-          "p10": 70.08,
+          "p10": 70.6,
           "p50": 124.04,
           "p90": 291.46,
           "years": 10,
           "n": 141,
-          "percentile_today": 85.1
+          "percentile_today": 86.5
         },
         "previous": {
-          "m3s": 443.89,
-          "date": "2026-11-28"
+          "m3s": 221.1,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": -222.79,
+        "delta_1d_m3s": 5.3,
         "return_periods": {
           "geoglows": {
             "river_id": 670078161,
@@ -1195,42 +1195,42 @@
       "label": "Coca Codo Sinclair",
       "basin": "coca",
       "level": {
-        "masl": 1217.3,
-        "date": "2026-11-29",
+        "masl": 1216.8,
+        "date": "2026-11-30",
         "first_reading": "2016-06-26",
-        "days": 3803,
+        "days": 3804,
         "observed_min_masl": 1198,
         "observed_max_masl": 1230.5,
         "previous": {
-          "masl": 1221.3,
-          "date": "2026-11-28"
+          "masl": 1217.3,
+          "date": "2026-11-29"
         },
-        "delta_1d_m": -4
+        "delta_1d_m": -0.5
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": 0.1714,
-        "d14": 0.0071,
-        "d30": -0.04
+        "d7": 0.1429,
+        "d14": -0.0714,
+        "d30": -0.0533
       },
       "inflow": {
-        "m3s": 148,
-        "date": "2026-11-29",
+        "m3s": 239,
+        "date": "2026-11-30",
         "first_reading": "2016-06-21",
-        "days": 3788,
+        "days": 3789,
         "climatology": {
           "p10": 122,
           "p50": 183,
           "p90": 348.4,
           "years": 11,
           "n": 157,
-          "percentile_today": 24.2
+          "percentile_today": 72.6
         },
         "previous": {
-          "m3s": 130,
-          "date": "2026-11-28"
+          "m3s": 148,
+          "date": "2026-11-29"
         },
-        "delta_1d_m3s": 18,
+        "delta_1d_m3s": 91,
         "return_periods": {
           "geoglows": {
             "river_id": 620922213,
@@ -1423,16 +1423,16 @@
     }
   },
   "live": {
-    "date": "2026-11-30",
-    "fetched_at": "2026-12-01T03:17:15Z",
-    "total_production_gwh": 96.144,
-    "hydro_gwh": 68.489,
-    "thermal_gwh": 27.09,
-    "nonconventional_gwh": 0.362,
+    "date": "2026-12-01",
+    "fetched_at": "2026-12-01T07:22:06Z",
+    "total_production_gwh": 9.94,
+    "hydro_gwh": 6.849,
+    "thermal_gwh": 3.04,
+    "nonconventional_gwh": 0.03,
     "import_gwh": 0,
     "export_gwh": 0,
-    "hydro_share_pct": 71.24,
-    "thermal_share_pct": 28.18,
+    "hydro_share_pct": 68.9,
+    "thermal_share_pct": 30.58,
     "import_share_pct": 0
   },
   "adequacy": {
