@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-02T03:04:37Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 465 origins scored per horizon, 413 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-02T11:25:50Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 465 origins scored per horizon, 413 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4455 days, 2014-09-20 → 2026-11-30.
+Level history: 4456 days, 2014-09-20 → 2026-12-01.
 
 ## Verdict
 
@@ -265,26 +265,26 @@ Every table above is scored on 465 weekly origins. Until 2026-11-17 the ladder w
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 2.284 | 3.597 | 5.959 | 9.881 | 11.637 |
-| M1-climatological-drift | 2.342 | 3.789 | 6.263 | 9.774 | 11.463 |
-| M2-seasonal-anomaly-decay | 2.519 | 4.125 | 6.363 | 7.873 | 8.016 |
-| M3-water-balance | 2.141 | 3.478 | 5.028 | 7.159 | 7.715 |
+| M0-persistence | 2.284 | 3.597 | 5.997 | 9.881 | 11.637 |
+| M1-climatological-drift | 2.342 | 3.789 | 6.273 | 9.774 | 11.463 |
+| M2-seasonal-anomaly-decay | 2.519 | 4.125 | 6.466 | 7.873 | 8.016 |
+| M3-water-balance | 2.141 | 3.478 | 5.081 | 7.159 | 7.715 |
 
 Skill against persistence on it:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | M0-persistence | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
-| M1-climatological-drift | -2.6% | -5.4% | -5.1% | 1.1% | 1.5% |
-| M2-seasonal-anomaly-decay | -10.3% | -14.7% | -6.8% | 20.3% | 31.1% |
-| M3-water-balance | 6.2% | 3.3% | 15.6% | 27.6% | 33.7% |
+| M1-climatological-drift | -2.6% | -5.4% | -4.6% | 1.1% | 1.5% |
+| M2-seasonal-anomaly-decay | -10.3% | -14.7% | -7.8% | 20.3% | 31.1% |
+| M3-water-balance | 6.2% | 3.3% | 15.3% | 27.6% | 33.7% |
 
 M3-water-balance paired against persistence on each set: mean of |error| − |error of persistence|, metres (negative means the model was closer), with a 90% block-bootstrap interval over about half a year of origins a block, and the share of origins where the model was the closer of the two:
 
 | origins | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | weekly (465) | +0.07 [−0.08, +0.22], 46.0% | +0.02 [−0.25, +0.27], 47.4% | −0.43 [−0.99, +0.14], 56.8% | −2.08 [−3.20, −0.97], 62.4% | −3.84 [−5.49, −2.14], 65.3% |
-| first of the month (107) | −0.14 [−0.44, +0.16], 56.1% | −0.12 [−0.61, +0.35], 57.0% | −0.93 [−1.65, −0.25], 58.5% | −2.72 [−4.01, −1.46], 63.2% | −3.92 [−5.77, −2.11], 67.6% |
+| first of the month (107) | −0.14 [−0.44, +0.16], 56.1% | −0.12 [−0.61, +0.35], 57.0% | −0.92 [−1.60, −0.23], 57.9% | −2.72 [−4.01, −1.46], 63.2% | −3.92 [−5.77, −2.11], 67.6% |
 
 **Why the ladder moved.** At 7 days M3-water-balance scores 6.2% against persistence on the first-of-month origins and -3.3% on the weekly ones. The first of the month is one day in thirty, and a hundred of them is too few to tell two rungs apart under a month — which is where every close call on this ladder has been. The weekly set is about four times the origins, though not four times the information, since neighbouring weeks share most of a sixty- or ninety-day outcome; the block bootstrap is what keeps the intervals honest about that. The paired rows are the comparison to read: where both intervals lie below zero, the model's skill does not depend on which days it is tested on; where only the first-of-month one does, it did. The published band is cut from the weekly set's residuals from model version 5 on, and the crisis check below is still asked a month at a time.
 
@@ -369,8 +369,8 @@ The crisis check against 2115 m, on the daily 365-day simulation, for both:
 
 | model | lead time to each crossing | false alarms at P50 |
 |---|---|---|
-| M3-water-balance-replayed | 2024-04-11: P50 never, P10 never; 2024-10-08: P50 never, P10 7 d | 1 of 107 |
-| M3-water-balance | 2024-04-11: P50 never, P10 never; 2024-10-08: P50 7 d, P10 7 d | 1 of 107 |
+| M3-water-balance-replayed | 2024-04-11: P50 never, P10 never; 2024-10-08: P50 never, P10 7 d | 2 of 108 |
+| M3-water-balance | 2024-04-11: P50 never, P10 never; 2024-10-08: P50 7 d, P10 7 d | 2 of 108 |
 
 **Adopted, and it does not meet the ladder's rule outright: band further from 80% (74.8% against 78.5%) at 30 d; higher MAE (paired +0.02 m, [−0.16, +0.20]) at 90 d.** Read the paired row before the MAE row: the adoption (2026-10-13) rested on a thirty-day gain whose interval lay below zero against a ninety-day loss whose interval straddled it, a band a few origins in about ninety short of the replayed years' at thirty days, the fourteen- and thirty-day optimism halved, and a P50 that called the October 2024 crossing where the replayed years' never did. Setting `DEFAULT_WATER_BALANCE.inflowState` to null restores the replayed years everywhere, M4's M3 features included.
 
@@ -412,7 +412,7 @@ Section 7 asks for the lead time at which the P50 first predicted a crossing of 
 Clean misses at every quantile: 2024-04-11. In the run-up to those, not one analogue year reached the level — the inflow ensemble is made of years that happened, and the year being forecast was drier than all of them at that moment. Nothing in this model can know that in advance, and no amount of widening the band fixes it; an analogue method cannot draw a year it has never seen.
 
 
-False alarms: across 107 origins, the P50 named a crossing within thirty days that did not happen on 1 of them. A lead time means nothing without this number — a model that predicts a crossing every month has perfect lead time and no information.
+False alarms: across 108 origins, the P50 named a crossing within thirty days that did not happen on 2 of them. A lead time means nothing without this number — a model that predicts a crossing every month has perfect lead time and no information.
 
 ## What the model fitted, at the last origin
 
@@ -420,11 +420,11 @@ False alarms: across 107 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.696 m/day over 2067 days | fitted |
-| turbined flow per MW | 0.668 m³/s | fitted jointly with the curve |
-| storage, lowest declared minimum → crest | 228.1 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4366 days |
-| operator's current stance | 15.0 m³/s vs the rule | trailing 30 days |
+| fit residual | 0.696 m/day over 2068 days | fitted |
+| turbined flow per MW | 0.669 m³/s | fitted jointly with the curve |
+| storage, lowest declared minimum → crest | 228.2 hm³ | integral of the fitted curve |
+| release rule points | 19 | median implied release over 4367 days |
+| operator's current stance | 16.2 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
 The 410 hm³ in `plants.csv` is marked `unverified` and came from press; the storage above is the integral of a curve fitted to this repository's own readings, and the two disagree by about a factor of two. That gap cannot be closed by preferring the bigger number: the area curve and the turbine's flow-per-MW are fitted *together*, and doubling the area drives the flow-per-MW down through zero — a turbine that consumes no water. The balance closes at one scale. The check that does pass is `repDiaPotQTurb`'s 113 days of turbined flow, whose maximum is about 129 m³/s, against the fitted 114 m³/s at Mazar's rated 170 MW.
@@ -447,7 +447,7 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2132.5 | 62.0 |
 | 2135.0 | 69.7 |
 | 2137.5 | 53.8 |
-| 2140.0 | 53.3 |
+| 2140.0 | 53.4 |
 | 2142.5 | 53.9 |
 | 2145.0 | 57.8 |
 | 2147.5 | 59.8 |
