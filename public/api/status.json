@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:29:59Z",
+  "generated_at": "2026-12-02T22:09:53Z",
   "data_date": "2026-12-01",
   "as_of": "2026-12-02",
   "ok": true,
@@ -106,7 +106,7 @@
       "id": "adequacy",
       "label_es": "Suficiencia nacional",
       "feed": "National adequacy",
-      "latest": "2026-11-30",
+      "latest": "2026-12-01",
       "limit_days": 3,
       "state": "current"
     }
@@ -119,7 +119,7 @@
       "rows": 59089
     },
     "operativa_snapshots": {
-      "rows": 11457
+      "rows": 11504
     },
     "operating_bands": {
       "rows": 7
@@ -134,10 +134,10 @@
       "rows": 75
     },
     "adequacy_runs": {
-      "rows": 66
+      "rows": 67
     },
     "adequacy_values": {
-      "rows": 330
+      "rows": 335
     },
     "forecast_values": {
       "rows": 375
