@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:15:21Z",
+  "generated_at": "2026-12-02T16:30:33Z",
   "data_date": "2026-12-01",
   "run_id": "2026-12-01-mazar-5-8cd957b9",
   "origin_date": "2026-12-01",
@@ -656,7 +656,7 @@
   "precipitation_basin": {
     "basin": "paute_mazar",
     "verified_centroid": true,
-    "era5_days": 13477,
+    "era5_days": 13478,
     "share_since_1990": 1,
     "fallback_reason": null
   },
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-02T14:15:39Z",
+    "generated_at": "2026-12-02T16:30:44Z",
     "observed_through": "2026-12-01",
     "target": "level on the target day, m",
     "units": "m",
