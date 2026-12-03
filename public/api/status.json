@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:57:04Z",
+  "generated_at": "2026-12-03T20:49:06Z",
   "data_date": "2026-12-02",
   "as_of": "2026-12-03",
   "ok": true,
@@ -119,7 +119,7 @@
       "rows": 59104
     },
     "operativa_snapshots": {
-      "rows": 11598
+      "rows": 11645
     },
     "operating_bands": {
       "rows": 7
