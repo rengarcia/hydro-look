@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:09:53Z",
-  "data_date": "2026-12-01",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T15:23:53Z",
+  "data_date": "2026-12-02",
+  "as_of": "2026-12-03",
   "ok": true,
   "status": "warn",
   "feeds": [
@@ -10,7 +10,7 @@
       "id": "ords_levels",
       "label_es": "ORDS: cotas y caudales",
       "feed": "ORDS levels and inflows (repDiaHid12m)",
-      "latest": "2026-12-01",
+      "latest": "2026-12-02",
       "limit_days": 3,
       "state": "current"
     },
@@ -18,7 +18,7 @@
       "id": "ords_energy",
       "label_es": "ORDS: energía CELEC Sur",
       "feed": "ORDS CELEC Sur energy (repDiaEner12m)",
-      "latest": "2026-12-01",
+      "latest": "2026-12-02",
       "limit_days": 3,
       "state": "current"
     },
@@ -26,7 +26,7 @@
       "id": "ords_historian",
       "label_es": "ORDS: historiador",
       "feed": "ORDS historian (pointValues)",
-      "latest": "2026-12-01",
+      "latest": "2026-12-02",
       "limit_days": 3,
       "state": "current"
     },
@@ -34,7 +34,7 @@
       "id": "smec_balance",
       "label_es": "CENACE SMEC: balance nacional",
       "feed": "CENACE SMEC national balance",
-      "latest": "2026-12-01",
+      "latest": "2026-12-02",
       "limit_days": 4,
       "state": "current"
     },
@@ -50,7 +50,7 @@
       "id": "cenace_operativa",
       "label_es": "CENACE: Información Operativa",
       "feed": "CENACE Información Operativa",
-      "latest": "2026-12-02",
+      "latest": "2026-12-03",
       "limit_days": 3,
       "state": "current"
     },
@@ -113,13 +113,13 @@
   ],
   "tables": {
     "observations_daily": {
-      "rows": 94393
+      "rows": 94473
     },
     "national_balance_daily": {
-      "rows": 59089
+      "rows": 59104
     },
     "operativa_snapshots": {
-      "rows": 11504
+      "rows": 11551
     },
     "operating_bands": {
       "rows": 7
@@ -134,10 +134,10 @@
       "rows": 75
     },
     "adequacy_runs": {
-      "rows": 67
+      "rows": 68
     },
     "adequacy_values": {
-      "rows": 335
+      "rows": 340
     },
     "forecast_values": {
       "rows": 375
@@ -159,7 +159,7 @@
     {
       "check": "range:observations_daily",
       "level": "warn",
-      "message": "29 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
+      "message": "30 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
     }
   ],
   "counts": {
