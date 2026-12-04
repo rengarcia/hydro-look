@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-04T01:35:22Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 465 origins scored per horizon, 413 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-04T10:30:35Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 465 origins scored per horizon, 413 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4457 days, 2014-09-20 → 2026-12-02.
+Level history: 4458 days, 2014-09-20 → 2026-12-03.
 
 ## Verdict
 
@@ -420,10 +420,10 @@ False alarms: across 108 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.695 m/day over 2069 days | fitted |
+| fit residual | 0.695 m/day over 2070 days | fitted |
 | turbined flow per MW | 0.669 m³/s | fitted jointly with the curve |
 | storage, lowest declared minimum → crest | 228.3 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4368 days |
+| release rule points | 19 | median implied release over 4369 days |
 | operator's current stance | 16.2 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
@@ -438,7 +438,7 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2110.0 | 10.5 |
 | 2112.5 | 15.1 |
 | 2115.0 | 30.9 |
-| 2117.5 | 30.1 |
+| 2117.5 | 30.0 |
 | 2120.0 | 36.5 |
 | 2122.5 | 38.2 |
 | 2125.0 | 36.1 |
