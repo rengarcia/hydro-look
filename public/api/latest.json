@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T08:34:53Z",
+  "generated_at": "2026-12-05T21:00:15Z",
   "data_date": "2026-12-04",
   "as_of": "2026-12-05",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -859,42 +859,42 @@
       "label": "Agoyán",
       "basin": "pastaza",
       "level": {
-        "masl": 1650.7,
-        "date": "2026-12-03",
+        "masl": 1646.64,
+        "date": "2026-12-04",
         "first_reading": "2016-07-05",
-        "days": 3799,
+        "days": 3800,
         "observed_min_masl": 1637,
         "observed_max_masl": 1651,
         "previous": {
-          "masl": 1647.15,
-          "date": "2026-12-02"
+          "masl": 1650.7,
+          "date": "2026-12-03"
         },
-        "delta_1d_m": 3.55
+        "delta_1d_m": -4.06
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": 0.7314,
-        "d14": 0.0371,
-        "d30": 0.1647
+        "d7": 0.2257,
+        "d14": 0.1114,
+        "d30": 0.028
       },
       "inflow": {
-        "m3s": 138,
-        "date": "2026-12-03",
+        "m3s": 95,
+        "date": "2026-12-04",
         "first_reading": "2016-07-06",
-        "days": 3789,
+        "days": 3790,
         "climatology": {
-          "p10": 56,
-          "p50": 85.5,
+          "p10": 57.4,
+          "p50": 87.5,
           "p90": 140,
           "years": 11,
           "n": 158,
-          "percentile_today": 88.6
+          "percentile_today": 62.7
         },
         "previous": {
-          "m3s": 150,
-          "date": "2026-12-02"
+          "m3s": 138,
+          "date": "2026-12-03"
         },
-        "delta_1d_m3s": -12,
+        "delta_1d_m3s": -43,
         "return_periods": {
           "geoglows": {
             "river_id": 621014469,
@@ -1360,80 +1360,80 @@
     }
   ],
   "national": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "supply_gwh": [
       {
         "concept": "generacion_hidraulica",
-        "gwh": 80.02,
-        "pct": 75.68
+        "gwh": 78.383,
+        "pct": 74.36
       },
       {
         "concept": "generacion_motores_bunker",
-        "gwh": 11.709,
-        "pct": 11.07
+        "gwh": 11.649,
+        "pct": 11.05
       },
       {
         "concept": "generacion_vapor_bunker",
-        "gwh": 7.612,
+        "gwh": 7.595,
         "pct": 7.2
       },
       {
         "concept": "generacion_turbinas_diesel",
-        "gwh": 3.118,
-        "pct": 2.95
+        "gwh": 4.459,
+        "pct": 4.23
       },
       {
         "concept": "generacion_turbinas_gas",
-        "gwh": 2.967,
-        "pct": 2.81
+        "gwh": 2.971,
+        "pct": 2.82
       },
       {
         "concept": "generacion_otros_tipos",
-        "gwh": 0.205,
-        "pct": 0.19
+        "gwh": 0.262,
+        "pct": 0.25
       },
       {
         "concept": "total_importacion",
-        "gwh": 0.107,
-        "pct": 0.1
+        "gwh": 0.092,
+        "pct": 0.09
       }
     ],
-    "total_generation_gwh": 105.63,
-    "total_import_gwh": 0.107,
-    "total_export_gwh": 0.102,
-    "distribution_demand_gwh": 92.355,
-    "transport_losses_gwh": 1.368,
+    "total_generation_gwh": 105.318,
+    "total_import_gwh": 0.092,
+    "total_export_gwh": 0.093,
+    "distribution_demand_gwh": 91.887,
+    "transport_losses_gwh": 1.519,
     "provisional": false,
-    "hydro_share_pct": 75.68,
-    "thermal_share_pct": 24.03,
-    "import_share_pct": 0.1,
+    "hydro_share_pct": 74.36,
+    "thermal_share_pct": 25.3,
+    "import_share_pct": 0.09,
     "previous": {
-      "date": "2026-12-02",
-      "total_generation_gwh": 108.331,
-      "total_import_gwh": 0.103,
-      "hydro_share_pct": 74.93,
-      "thermal_share_pct": 24.8,
-      "import_share_pct": 0.09
+      "date": "2026-12-03",
+      "total_generation_gwh": 105.63,
+      "total_import_gwh": 0.107,
+      "hydro_share_pct": 75.68,
+      "thermal_share_pct": 24.03,
+      "import_share_pct": 0.1
     },
     "delta_1d": {
-      "hydro_share_pct_points": 0.75,
-      "thermal_share_pct_points": -0.77,
-      "import_share_pct_points": 0.01,
-      "total_generation_gwh": -2.701
+      "hydro_share_pct_points": -1.32,
+      "thermal_share_pct_points": 1.27,
+      "import_share_pct_points": -0.01,
+      "total_generation_gwh": -0.312
     }
   },
   "live": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T08:32:05Z",
-    "total_production_gwh": 15.029,
-    "hydro_gwh": 10.233,
-    "thermal_gwh": 4.737,
-    "nonconventional_gwh": 0.024,
-    "import_gwh": 0.009,
-    "export_gwh": 0.019,
-    "hydro_share_pct": 68.05,
-    "thermal_share_pct": 31.5,
-    "import_share_pct": 0.06
+    "fetched_at": "2026-12-05T20:58:41Z",
+    "total_production_gwh": 60.1,
+    "hydro_gwh": 41.22,
+    "thermal_gwh": 18.489,
+    "nonconventional_gwh": 0.245,
+    "import_gwh": 0.059,
+    "export_gwh": 0.06,
+    "hydro_share_pct": 68.52,
+    "thermal_share_pct": 30.73,
+    "import_share_pct": 0.1
   },
   "adequacy": {
     "origin_date": "2026-12-03",
