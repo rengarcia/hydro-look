@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:37:13Z",
+  "generated_at": "2026-12-05T00:26:50Z",
   "data_date": "2026-12-03",
   "as_of": "2026-12-04",
   "ok": true,
@@ -58,7 +58,7 @@
       "id": "era5",
       "label_es": "Open-Meteo ERA5",
       "feed": "Open-Meteo ERA5",
-      "latest": "2026-11-27",
+      "latest": "2026-11-28",
       "limit_days": 10,
       "state": "current"
     },
@@ -66,7 +66,7 @@
       "id": "oni",
       "label_es": "NOAA ONI",
       "feed": "NOAA ONI",
-      "latest": "2026-09-01",
+      "latest": "2026-10-01",
       "limit_days": 110,
       "state": "current"
     },
@@ -125,10 +125,10 @@
       "rows": 7
     },
     "weather_daily": {
-      "rows": 115936
+      "rows": 116072
     },
     "enso_monthly": {
-      "rows": 921
+      "rows": 922
     },
     "forecast_runs": {
       "rows": 77
