@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:32:26Z",
+  "generated_at": "2026-12-08T06:59:18Z",
   "data_date": "2026-12-07",
   "run_id": "2026-12-07-mazar-5-b0fb256f",
   "origin_date": "2026-12-07",
@@ -160,9 +160,9 @@
     {
       "horizon_days": 14,
       "target_date": "2026-12-21",
-      "p10": 2120.15,
-      "p50": 2125.98,
-      "p90": 2130.69,
+      "p10": 2120.02,
+      "p50": 2125.84,
+      "p90": 2130.56,
       "ensemble": {
         "p10": 2121.95,
         "p90": 2136.21,
@@ -207,7 +207,7 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2119.4,
+        "p10": 2119.15,
         "p90": 2132.91,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
@@ -224,9 +224,9 @@
     {
       "horizon_days": 30,
       "target_date": "2027-01-06",
-      "p10": 2115.93,
-      "p50": 2127.21,
-      "p90": 2133.25,
+      "p10": 2115.57,
+      "p50": 2126.85,
+      "p90": 2132.89,
       "ensemble": {
         "p10": 2121.66,
         "p90": 2149.76,
@@ -271,8 +271,8 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2118.25,
-        "p90": 2140.91,
+        "p10": 2118.24,
+        "p90": 2141.21,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
       "m3_anchor_p50": 2130.88,
@@ -656,7 +656,7 @@
   "precipitation_basin": {
     "basin": "paute_mazar",
     "verified_centroid": true,
-    "era5_days": 13482,
+    "era5_days": 13484,
     "share_since_1990": 1,
     "fallback_reason": null
   },
@@ -822,7 +822,7 @@
       },
       {
         "site": "manduriacu",
-        "origin_date": "2026-12-06",
+        "origin_date": "2026-12-07",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "guayllabamba_manduriacu",
@@ -831,41 +831,41 @@
           {
             "horizon_days": 7,
             "published": true,
-            "reason": "ensemble MAE 43.1 m3/s beats persistence 44.3 and climatology 58.8",
+            "reason": "ensemble MAE 43.6 m3/s beats persistence 44.7 and climatology 59.4",
             "backtest": {
               "model": "ensemble",
-              "n": 270,
-              "mae_m3s": 43.07,
-              "analogue_mae_m3s": 50.24,
-              "persistence_mae_m3s": 44.3,
-              "climatology_mae_m3s": 58.76,
-              "coverage_p10_p90": 0.8295
+              "n": 271,
+              "mae_m3s": 43.55,
+              "analogue_mae_m3s": 50.54,
+              "persistence_mae_m3s": 44.71,
+              "climatology_mae_m3s": 59.45,
+              "coverage_p10_p90": 0.8263
             },
-            "target_date": "2026-12-13",
-            "p10": 214.6,
-            "p50": 256.9,
-            "p90": 353.4,
+            "target_date": "2026-12-14",
+            "p10": 234.7,
+            "p50": 277,
+            "p90": 374.9,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": true
+            "with_river_forecast": false
           },
           {
             "horizon_days": 14,
             "published": true,
-            "reason": "ensemble MAE 41.9 m3/s beats persistence 49.2 and climatology 54.6",
+            "reason": "ensemble MAE 42.2 m3/s beats persistence 49.2 and climatology 55.3",
             "backtest": {
               "model": "ensemble",
-              "n": 249,
-              "mae_m3s": 41.92,
-              "analogue_mae_m3s": 48.79,
-              "persistence_mae_m3s": 49.22,
-              "climatology_mae_m3s": 54.64,
-              "coverage_p10_p90": 0.8059
+              "n": 250,
+              "mae_m3s": 42.24,
+              "analogue_mae_m3s": 48.67,
+              "persistence_mae_m3s": 49.24,
+              "climatology_mae_m3s": 55.31,
+              "coverage_p10_p90": 0.8025
             },
-            "target_date": "2026-12-20",
-            "p10": 237.4,
-            "p50": 281.7,
-            "p90": 361.5,
+            "target_date": "2026-12-21",
+            "p10": 245.5,
+            "p50": 289.7,
+            "p90": 373.4,
             "ensemble_years": 8,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-08T05:32:45Z",
+    "generated_at": "2026-12-08T06:59:36Z",
     "observed_through": "2026-12-07",
     "target": "level on the target day, m",
     "units": "m",
