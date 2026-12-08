@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:41:15Z",
-  "data_date": "2026-12-06",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T05:31:23Z",
+  "data_date": "2026-12-07",
+  "as_of": "2026-12-08",
   "ok": true,
   "status": "warn",
   "feeds": [
@@ -10,7 +10,7 @@
       "id": "ords_levels",
       "label_es": "ORDS: cotas y caudales",
       "feed": "ORDS levels and inflows (repDiaHid12m)",
-      "latest": "2026-12-06",
+      "latest": "2026-12-07",
       "limit_days": 3,
       "state": "current"
     },
@@ -18,7 +18,7 @@
       "id": "ords_energy",
       "label_es": "ORDS: energía CELEC Sur",
       "feed": "ORDS CELEC Sur energy (repDiaEner12m)",
-      "latest": "2026-12-06",
+      "latest": "2026-12-07",
       "limit_days": 3,
       "state": "current"
     },
@@ -26,7 +26,7 @@
       "id": "ords_historian",
       "label_es": "ORDS: historiador",
       "feed": "ORDS historian (pointValues)",
-      "latest": "2026-12-06",
+      "latest": "2026-12-07",
       "limit_days": 3,
       "state": "current"
     },
@@ -90,7 +90,7 @@
       "id": "geoglows_forecast",
       "label_es": "GEOGLOWS: pronóstico de caudal",
       "feed": "GEOGLOWS river forecast",
-      "latest": "2026-12-06",
+      "latest": "2026-12-07",
       "limit_days": 3,
       "state": "current"
     },
@@ -106,20 +106,20 @@
       "id": "adequacy",
       "label_es": "Suficiencia nacional",
       "feed": "National adequacy",
-      "latest": "2026-12-05",
+      "latest": "2026-12-06",
       "limit_days": 3,
       "state": "current"
     }
   ],
   "tables": {
     "observations_daily": {
-      "rows": 94793
+      "rows": 94859
     },
     "national_balance_daily": {
       "rows": 59164
     },
     "operativa_snapshots": {
-      "rows": 12350
+      "rows": 12397
     },
     "operating_bands": {
       "rows": 7
@@ -134,10 +134,10 @@
       "rows": 80
     },
     "adequacy_runs": {
-      "rows": 72
+      "rows": 73
     },
     "adequacy_values": {
-      "rows": 360
+      "rows": 365
     },
     "forecast_values": {
       "rows": 400
@@ -152,14 +152,14 @@
       "rows": 33829
     },
     "geoglows_forecasts": {
-      "rows": 26670
+      "rows": 26700
     }
   },
   "findings": [
     {
       "check": "range:observations_daily",
       "level": "warn",
-      "message": "31 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
+      "message": "32 percentage(s) sit outside 0..100 — a reservoir above its declared band or a plant above nominal capacity, not an error; first: mazar/nivel_pct_banda 2026-06-02 100.792453"
     }
   ],
   "counts": {

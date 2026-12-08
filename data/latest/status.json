@@ -1,17 +1,20 @@
 {
-  "generated_at": "2026-12-08T02:41:08Z",
+  "generated_at": "2026-12-08T05:31:14Z",
   "command": "daily",
   "source": "all",
   "requests": 53,
   "errors": [],
   "notes": [
+    "ords:agoEnerDia 2026-12-07: only 23/24 hours present, daily total not written",
+    "ords:pointValues manduriacu 2026-12-07: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
+    "smec 2026-12-07: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
     "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
   "tables": {
     "observations_daily": {
-      "rows": 94793,
+      "rows": 94859,
       "first_date": "2009-01-01",
-      "last_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "files": 18
     },
     "national_balance_daily": {
@@ -21,15 +24,15 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 12350,
+      "rows": 12397,
       "first_date": "2026-09-22",
       "last_date": "2026-12-08",
       "files": 1
     },
     "operating_bands": {
       "rows": 7,
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-07",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "files": 1
     },
     "weather_daily": {
