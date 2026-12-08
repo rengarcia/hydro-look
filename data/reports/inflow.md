@@ -1,11 +1,11 @@
 # Inflow forecasts — the plants whose level is not the question
 
-Generated 2026-12-08T02:41:29Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
+Generated 2026-12-08T05:31:32Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
 
 - **persistence** holds the origin day's inflow.
 - **climatology** is the median of the same calendar window's mean over every earlier year.
 - **analogue** takes each earlier year's window mean scaled by today's 7-day flow over that year's (clamped to 0.33–3), and, where the plant's catchment centroid has adequate ERA5, first keeps the 50% of years whose 16 days of rain before the origin were nearest today's.
-- **ensemble**, the published rung since 2026-09-25, is the mean of the analogue and climatology rungs — and of a short-range river forecast's anomaly where one is supplied. The two rungs err in different directions, and their average beat the analogue alone at every plant and both horizons (`data/reports/geoglows-experiment.md`). A river forecast was a member in amaluza 0%, coca_codo_sinclair 0%, agoyan 17%, manduriacu 23%, minas_san_francisco 24%, delsitanisagua 0% of the scored cases.
+- **ensemble**, the published rung since 2026-09-25, is the mean of the analogue and climatology rungs — and of a short-range river forecast's anomaly where one is supplied. The two rungs err in different directions, and their average beat the analogue alone at every plant and both horizons (`data/reports/geoglows-experiment.md`). A river forecast was a member in amaluza 0%, coca_codo_sinclair 0%, agoyan 18%, manduriacu 23%, minas_san_francisco 24%, delsitanisagua 0% of the scored cases.
 
 A plant's forecast is published at a horizon only where the ensemble's MAE beats *both* persistence and climatology over the same origins. Its band is the ensemble median widened by its own out-of-sample residual quantiles, as every forecast here is.
 
@@ -13,12 +13,12 @@ A plant's forecast is published at a horizon only where the ensemble's MAE beats
 
 | plant | origins | horizon | ensemble MAE | analogue | persistence | climatology | ensemble coverage p10–p90 | published |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Amaluza | 465 | 7 d | 39.0 | 43.3 | 51.1 | 47.4 | 84% | **yes** |
-| Amaluza | 465 | 14 d | 36.6 | 43.8 | 52.7 | 41.9 | 84% | **yes** |
-| Coca Codo Sinclair | 353 | 7 d | 85.3 | 102.0 | 116.9 | 93.6 | 78% | **yes** |
-| Coca Codo Sinclair | 353 | 14 d | 77.3 | 100.3 | 119.3 | 80.4 | 78% | **yes** |
-| Agoyán | 366 | 7 d | 33.4 | 40.0 | 41.0 | 40.2 | 82% | **yes** |
-| Agoyán | 366 | 14 d | 32.5 | 40.9 | 42.7 | 37.2 | 80% | **yes** |
+| Amaluza | 466 | 7 d | 39.0 | 43.3 | 51.1 | 47.3 | 84% | **yes** |
+| Amaluza | 466 | 14 d | 36.6 | 43.7 | 52.6 | 41.8 | 84% | **yes** |
+| Coca Codo Sinclair | 354 | 7 d | 85.1 | 101.8 | 116.7 | 93.4 | 78% | **yes** |
+| Coca Codo Sinclair | 354 | 14 d | 77.1 | 100.1 | 119.1 | 80.3 | 78% | **yes** |
+| Agoyán | 367 | 7 d | 33.4 | 39.9 | 41.0 | 40.1 | 82% | **yes** |
+| Agoyán | 367 | 14 d | 32.4 | 40.8 | 42.7 | 37.1 | 80% | **yes** |
 | Manduriacu | 270 | 7 d | 43.1 | 50.2 | 44.3 | 58.8 | 83% | **yes** |
 | Manduriacu | 270 | 14 d | 41.9 | 48.8 | 49.2 | 54.6 | 81% | **yes** |
 | Minas San Francisco | 267 | 7 d | 23.4 | 26.9 | 28.1 | 29.5 | 79% | **yes** |
@@ -34,7 +34,7 @@ At the plants where GEOGLOWS' forecast earned a place (Agoyán, Manduriacu, Mina
 
 | plant | horizon | cases | MAE with | MAE without |
 |---|---:|---:|---:|---:|
-| agoyan | 7 d | 126 | 30.9 | 33.9 |
+| agoyan | 7 d | 127 | 30.7 | 33.7 |
 | manduriacu | 7 d | 120 | 36.7 | 42.3 |
 | minas_san_francisco | 7 d | 126 | 23.6 | 24.8 |
 
@@ -53,30 +53,30 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 
 | plant | horizon | rung | n | MAE m³/s | bias | coverage p10–p90 (n) | pinball |
 |---|---:|---|---:|---:|---:|---:|---:|
-| amaluza | 7 d | persistence | 465 | 51.1 | -3.7 | 80% (453) | 18.1 |
-| amaluza | 7 d | climatology | 465 | 47.4 | -7.6 | 84% (453) | 15.7 |
-| amaluza | 7 d | analogue | 465 | 43.3 | -3.1 | 84% (453) | 15.2 |
-| amaluza | 7 d | ensemble | 465 | 39.0 | -5.3 | 84% (453) | 13.2 |
-| amaluza | 14 d | persistence | 464 | 52.7 | -3.7 | 82% (452) | 18.4 |
-| amaluza | 14 d | climatology | 464 | 41.9 | -9.1 | 83% (452) | 13.6 |
-| amaluza | 14 d | analogue | 464 | 43.8 | -5.1 | 81% (452) | 15.6 |
-| amaluza | 14 d | ensemble | 464 | 36.6 | -7.1 | 84% (452) | 12.3 |
-| coca_codo_sinclair | 7 d | persistence | 353 | 116.9 | -7.0 | 82% (341) | 43.4 |
-| coca_codo_sinclair | 7 d | climatology | 353 | 93.6 | 30.1 | 78% (341) | 29.9 |
-| coca_codo_sinclair | 7 d | analogue | 353 | 102.0 | -0.1 | 82% (341) | 34.3 |
-| coca_codo_sinclair | 7 d | ensemble | 353 | 85.3 | 15.0 | 78% (341) | 27.8 |
-| coca_codo_sinclair | 14 d | persistence | 339 | 119.3 | -7.2 | 79% (327) | 43.7 |
-| coca_codo_sinclair | 14 d | climatology | 339 | 80.4 | 22.6 | 76% (327) | 25.1 |
-| coca_codo_sinclair | 14 d | analogue | 339 | 100.3 | -5.7 | 79% (327) | 34.2 |
-| coca_codo_sinclair | 14 d | ensemble | 339 | 77.3 | 8.4 | 78% (327) | 25.4 |
-| agoyan | 7 d | persistence | 366 | 41.0 | -1.2 | 83% (354) | 15.6 |
-| agoyan | 7 d | climatology | 366 | 40.2 | 4.1 | 76% (354) | 13.7 |
-| agoyan | 7 d | analogue | 366 | 40.0 | 0.5 | 82% (354) | 14.0 |
-| agoyan | 7 d | ensemble | 366 | 33.4 | 4.2 | 82% (354) | 11.5 |
-| agoyan | 14 d | persistence | 356 | 42.7 | -2.0 | 80% (344) | 16.3 |
-| agoyan | 14 d | climatology | 356 | 37.2 | 0.9 | 74% (344) | 12.1 |
-| agoyan | 14 d | analogue | 356 | 40.9 | -3.7 | 81% (344) | 14.7 |
-| agoyan | 14 d | ensemble | 356 | 32.5 | -1.4 | 80% (344) | 11.2 |
+| amaluza | 7 d | persistence | 466 | 51.1 | -3.8 | 80% (454) | 18.1 |
+| amaluza | 7 d | climatology | 466 | 47.3 | -7.6 | 84% (454) | 15.7 |
+| amaluza | 7 d | analogue | 466 | 43.3 | -3.1 | 84% (454) | 15.2 |
+| amaluza | 7 d | ensemble | 466 | 39.0 | -5.3 | 84% (454) | 13.2 |
+| amaluza | 14 d | persistence | 465 | 52.6 | -3.7 | 82% (453) | 18.4 |
+| amaluza | 14 d | climatology | 465 | 41.8 | -9.1 | 83% (453) | 13.6 |
+| amaluza | 14 d | analogue | 465 | 43.7 | -5.2 | 81% (453) | 15.6 |
+| amaluza | 14 d | ensemble | 465 | 36.6 | -7.1 | 84% (453) | 12.3 |
+| coca_codo_sinclair | 7 d | persistence | 354 | 116.7 | -7.1 | 82% (342) | 43.3 |
+| coca_codo_sinclair | 7 d | climatology | 354 | 93.4 | 30.0 | 78% (342) | 29.9 |
+| coca_codo_sinclair | 7 d | analogue | 354 | 101.8 | 0.1 | 82% (342) | 34.2 |
+| coca_codo_sinclair | 7 d | ensemble | 354 | 85.1 | 15.0 | 78% (342) | 27.8 |
+| coca_codo_sinclair | 14 d | persistence | 340 | 119.1 | -7.1 | 79% (328) | 43.7 |
+| coca_codo_sinclair | 14 d | climatology | 340 | 80.3 | 22.4 | 77% (328) | 25.1 |
+| coca_codo_sinclair | 14 d | analogue | 340 | 100.1 | -5.6 | 79% (328) | 34.2 |
+| coca_codo_sinclair | 14 d | ensemble | 340 | 77.1 | 8.4 | 78% (328) | 25.3 |
+| agoyan | 7 d | persistence | 367 | 41.0 | -1.2 | 83% (355) | 15.6 |
+| agoyan | 7 d | climatology | 367 | 40.1 | 4.1 | 76% (355) | 13.6 |
+| agoyan | 7 d | analogue | 367 | 39.9 | 0.6 | 83% (355) | 14.0 |
+| agoyan | 7 d | ensemble | 367 | 33.4 | 4.2 | 82% (355) | 11.5 |
+| agoyan | 14 d | persistence | 357 | 42.7 | -1.9 | 80% (345) | 16.3 |
+| agoyan | 14 d | climatology | 357 | 37.1 | 0.9 | 74% (345) | 12.1 |
+| agoyan | 14 d | analogue | 357 | 40.8 | -3.8 | 81% (345) | 14.6 |
+| agoyan | 14 d | ensemble | 357 | 32.4 | -1.5 | 80% (345) | 11.2 |
 | manduriacu | 7 d | persistence | 270 | 44.3 | -3.6 | 77% (258) | 16.4 |
 | manduriacu | 7 d | climatology | 270 | 58.8 | 27.4 | 76% (258) | 20.0 |
 | manduriacu | 7 d | analogue | 270 | 50.2 | 1.0 | 83% (258) | 17.2 |
