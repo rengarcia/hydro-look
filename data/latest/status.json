@@ -1,14 +1,27 @@
 {
-  "generated_at": "2026-12-08T05:31:14Z",
-  "command": "daily",
+  "generated_at": "2026-12-08T05:46:04Z",
+  "command": "covariates",
   "source": "all",
-  "requests": 53,
+  "requests": 17,
   "errors": [],
   "notes": [
-    "ords:agoEnerDia 2026-12-07: only 23/24 hours present, daily total not written",
-    "ords:pointValues manduriacu 2026-12-07: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
-    "smec 2026-12-07: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
-    "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
+    "paute: provisional sampling point, not a verified basin centroid",
+    "forecast:paute:-2.6:-78.6:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:paute:-2.6:-78.6:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:paute_mazar:-2.8819:-78.9173:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:paute_mazar:-2.8819:-78.9173:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:coca_ccs:-0.3034:-77.9266:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:coca_ccs:-0.3034:-77.9266:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:pastaza_agoyan:-1.4018:-78.6128:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:pastaza_agoyan:-1.4018:-78.6128:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:guayllabamba_manduriacu:-0.0475:-78.4355:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:guayllabamba_manduriacu:-0.0475:-78.4355:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:daule_marcel_laniado:-0.544:-79.6412:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:daule_marcel_laniado:-0.544:-79.6412:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:jubones_msf:-3.3653:-79.2546:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:jubones_msf:-3.3653:-79.2546:2026-11-03:2026-12-02: 1 days have missing weather values",
+    "forecast:zamora_delsitanisagua:-3.8792:-79.1596:2026-12-08:2026-12-23: 1 days have missing weather values",
+    "era5:zamora_delsitanisagua:-3.8792:-79.1596:2026-11-03:2026-12-02: 1 days have missing weather values"
   ],
   "tables": {
     "observations_daily": {
@@ -36,9 +49,9 @@
       "files": 1
     },
     "weather_daily": {
-      "rows": 116344,
+      "rows": 116488,
       "first_date": "1990-01-01",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-23",
       "files": 37
     },
     "enso_monthly": {
@@ -61,20 +74,20 @@
     }
   },
   "narrative": {
-    "calls": 86,
+    "calls": 87,
     "by_status": {
       "failed": 1,
       "rejected": 28,
-      "ok": 57
+      "ok": 58
     },
-    "spend_usd": 3.5217,
+    "spend_usd": 3.5936,
     "calls_without_cost": 27,
     "by_month": {
       "2026-09": 0.4394,
       "2026-10": 1.9217,
       "2026-11": 0.9987,
-      "2026-12": 0.1619
+      "2026-12": 0.2339
     },
-    "last_call_at": "2026-12-07T09:06:47Z"
+    "last_call_at": "2026-12-08T05:32:55Z"
   }
 }
