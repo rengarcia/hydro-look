@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:23:22Z",
+  "generated_at": "2026-12-08T23:52:08Z",
   "data_date": "2026-12-07",
   "as_of": "2026-12-08",
   "ok": true,
@@ -34,7 +34,7 @@
       "id": "smec_balance",
       "label_es": "CENACE SMEC: balance nacional",
       "feed": "CENACE SMEC national balance",
-      "latest": "2026-12-06",
+      "latest": "2026-12-07",
       "limit_days": 4,
       "state": "current"
     },
@@ -90,7 +90,7 @@
       "id": "geoglows_forecast",
       "label_es": "GEOGLOWS: pronóstico de caudal",
       "feed": "GEOGLOWS river forecast",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "limit_days": 3,
       "state": "current"
     },
@@ -116,10 +116,10 @@
       "rows": 94873
     },
     "national_balance_daily": {
-      "rows": 59164
+      "rows": 59179
     },
     "operativa_snapshots": {
-      "rows": 12491
+      "rows": 12538
     },
     "operating_bands": {
       "rows": 7
@@ -152,7 +152,7 @@
       "rows": 33838
     },
     "geoglows_forecasts": {
-      "rows": 26700
+      "rows": 26730
     }
   },
   "findings": [
