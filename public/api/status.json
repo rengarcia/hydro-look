@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:05:32Z",
+  "generated_at": "2026-12-10T03:48:34Z",
   "data_date": "2026-12-08",
   "as_of": "2026-12-09",
   "ok": true,
@@ -34,7 +34,7 @@
       "id": "smec_balance",
       "label_es": "CENACE SMEC: balance nacional",
       "feed": "CENACE SMEC national balance",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "limit_days": 4,
       "state": "current"
     },
@@ -50,7 +50,7 @@
       "id": "cenace_operativa",
       "label_es": "CENACE: Información Operativa",
       "feed": "CENACE Información Operativa",
-      "latest": "2026-12-09",
+      "latest": "2026-12-10",
       "limit_days": 3,
       "state": "current"
     },
@@ -116,10 +116,10 @@
       "rows": 94953
     },
     "national_balance_daily": {
-      "rows": 59179
+      "rows": 59194
     },
     "operativa_snapshots": {
-      "rows": 12679
+      "rows": 12726
     },
     "operating_bands": {
       "rows": 7
@@ -131,7 +131,7 @@
       "rows": 922
     },
     "forecast_runs": {
-      "rows": 82
+      "rows": 83
     },
     "adequacy_runs": {
       "rows": 74
@@ -140,7 +140,7 @@
       "rows": 370
     },
     "forecast_values": {
-      "rows": 410
+      "rows": 415
     },
     "narrative_snapshots": {
       "rows": 88
