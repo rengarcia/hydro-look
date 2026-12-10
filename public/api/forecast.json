@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:32:12Z",
+  "generated_at": "2026-12-10T09:08:27Z",
   "data_date": "2026-12-09",
   "run_id": "2026-12-09-mazar-5-fd488fe4",
   "origin_date": "2026-12-09",
@@ -160,9 +160,9 @@
     {
       "horizon_days": 14,
       "target_date": "2026-12-23",
-      "p10": 2123.72,
-      "p50": 2129.55,
-      "p90": 2134.27,
+      "p10": 2123.67,
+      "p50": 2129.5,
+      "p90": 2134.21,
       "ensemble": {
         "p10": 2125.59,
         "p90": 2147.23,
@@ -207,8 +207,8 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2123.36,
-        "p90": 2141.3,
+        "p10": 2123.18,
+        "p90": 2141.33,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
       "m3_anchor_p50": 2130.38,
@@ -224,9 +224,9 @@
     {
       "horizon_days": 30,
       "target_date": "2027-01-08",
-      "p10": 2117.42,
-      "p50": 2128.71,
-      "p90": 2134.74,
+      "p10": 2117.31,
+      "p50": 2128.6,
+      "p90": 2134.63,
       "ensemble": {
         "p10": 2124.36,
         "p90": 2151.22,
@@ -271,8 +271,8 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2121.16,
-        "p90": 2143.97,
+        "p10": 2121.22,
+        "p90": 2143.98,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
       "m3_anchor_p50": 2132.08,
@@ -656,7 +656,7 @@
   "precipitation_basin": {
     "basin": "paute_mazar",
     "verified_centroid": true,
-    "era5_days": 13485,
+    "era5_days": 13486,
     "share_since_1990": 1,
     "fallback_reason": null
   },
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-10T06:32:30Z",
+    "generated_at": "2026-12-10T09:08:44Z",
     "observed_through": "2026-12-09",
     "target": "level on the target day, m",
     "units": "m",
