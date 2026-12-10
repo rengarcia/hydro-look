@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:48:34Z",
-  "data_date": "2026-12-08",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-10T06:31:17Z",
+  "data_date": "2026-12-09",
+  "as_of": "2026-12-10",
   "ok": true,
   "status": "warn",
   "feeds": [
@@ -10,7 +10,7 @@
       "id": "ords_levels",
       "label_es": "ORDS: cotas y caudales",
       "feed": "ORDS levels and inflows (repDiaHid12m)",
-      "latest": "2026-12-08",
+      "latest": "2026-12-09",
       "limit_days": 3,
       "state": "current"
     },
@@ -18,7 +18,7 @@
       "id": "ords_energy",
       "label_es": "ORDS: energía CELEC Sur",
       "feed": "ORDS CELEC Sur energy (repDiaEner12m)",
-      "latest": "2026-12-08",
+      "latest": "2026-12-09",
       "limit_days": 3,
       "state": "current"
     },
@@ -26,7 +26,7 @@
       "id": "ords_historian",
       "label_es": "ORDS: historiador",
       "feed": "ORDS historian (pointValues)",
-      "latest": "2026-12-08",
+      "latest": "2026-12-09",
       "limit_days": 3,
       "state": "current"
     },
@@ -106,20 +106,20 @@
       "id": "adequacy",
       "label_es": "Suficiencia nacional",
       "feed": "National adequacy",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "limit_days": 3,
       "state": "current"
     }
   ],
   "tables": {
     "observations_daily": {
-      "rows": 94953
+      "rows": 95033
     },
     "national_balance_daily": {
       "rows": 59194
     },
     "operativa_snapshots": {
-      "rows": 12726
+      "rows": 12773
     },
     "operating_bands": {
       "rows": 7
@@ -134,10 +134,10 @@
       "rows": 83
     },
     "adequacy_runs": {
-      "rows": 74
+      "rows": 75
     },
     "adequacy_values": {
-      "rows": 370
+      "rows": 375
     },
     "forecast_values": {
       "rows": 415
