@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:48:36Z",
+  "generated_at": "2026-12-10T03:49:23Z",
   "data_date": "2026-12-08",
   "as_of": "2026-12-09",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1436,7 +1436,7 @@
     "import_share_pct": 0.07
   },
   "adequacy": {
-    "origin_date": "2026-12-07",
+    "origin_date": "2026-12-08",
     "tier": "deficit",
     "tier_code": "deficit",
     "tier_label_es": "Déficit",
@@ -1445,8 +1445,8 @@
     "worst_tier_label_es": "Déficit",
     "worst_tier_horizon_days": 7,
     "narrative_tier_field": "worst_tier",
-    "worst_deficit_gwh_day": 6.337,
-    "run_id": "2026-12-07-adequacy-2-839bf572"
+    "worst_deficit_gwh_day": 6.162,
+    "run_id": "2026-12-08-adequacy-2-0b1106ee"
   },
   "deprecated": {
     "as_of": "data_date; as_of is the day the job ran, not the day the readings describe. Removed in schema_version 2."
