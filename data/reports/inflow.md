@@ -1,6 +1,6 @@
 # Inflow forecasts — the plants whose level is not the question
 
-Generated 2026-12-10T14:56:11Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
+Generated 2026-12-11T06:16:19Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
 
 - **persistence** holds the origin day's inflow.
 - **climatology** is the median of the same calendar window's mean over every earlier year.
@@ -21,8 +21,8 @@ A plant's forecast is published at a horizon only where the ensemble's MAE beats
 | Agoyán | 367 | 14 d | 32.4 | 40.8 | 42.7 | 37.1 | 80% | **yes** |
 | Manduriacu | 271 | 7 d | 43.6 | 50.5 | 44.7 | 59.4 | 83% | **yes** |
 | Manduriacu | 271 | 14 d | 42.2 | 48.7 | 49.2 | 55.3 | 80% | **yes** |
-| Minas San Francisco | 267 | 7 d | 23.4 | 26.9 | 28.1 | 29.5 | 79% | **yes** |
-| Minas San Francisco | 267 | 14 d | 22.6 | 26.4 | 30.8 | 27.6 | 80% | **yes** |
+| Minas San Francisco | 268 | 7 d | 23.7 | 27.2 | 28.4 | 29.9 | 79% | **yes** |
+| Minas San Francisco | 268 | 14 d | 22.8 | 26.6 | 31.0 | 27.8 | 80% | **yes** |
 | Delsitanisagua | 273 | 7 d | 13.1 | 15.0 | 16.6 | 15.7 | 77% | **yes** |
 | Delsitanisagua | 273 | 14 d | 11.8 | 14.0 | 16.0 | 14.1 | 79% | **yes** |
 
@@ -36,7 +36,7 @@ At the plants where GEOGLOWS' forecast earned a place (Agoyán, Manduriacu, Mina
 |---|---:|---:|---:|---:|
 | agoyan | 7 d | 127 | 30.7 | 33.7 |
 | manduriacu | 7 d | 121 | 37.8 | 43.5 |
-| minas_san_francisco | 7 d | 126 | 23.6 | 24.8 |
+| minas_san_francisco | 7 d | 127 | 24.2 | 25.5 |
 
 ## Rain conditioning
 
@@ -85,14 +85,14 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 | manduriacu | 14 d | climatology | 250 | 55.3 | 24.4 | 76% (238) | 19.0 |
 | manduriacu | 14 d | analogue | 250 | 48.7 | -0.9 | 85% (238) | 17.0 |
 | manduriacu | 14 d | ensemble | 250 | 42.2 | 11.8 | 80% (238) | 14.4 |
-| minas_san_francisco | 7 d | persistence | 267 | 28.1 | -4.2 | 80% (255) | 11.9 |
-| minas_san_francisco | 7 d | climatology | 267 | 29.5 | 8.8 | 76% (255) | 11.2 |
-| minas_san_francisco | 7 d | analogue | 267 | 26.9 | 0.4 | 81% (255) | 10.3 |
-| minas_san_francisco | 7 d | ensemble | 267 | 23.4 | 6.8 | 79% (255) | 9.1 |
-| minas_san_francisco | 14 d | persistence | 266 | 30.8 | -4.3 | 81% (254) | 12.9 |
-| minas_san_francisco | 14 d | climatology | 266 | 27.6 | 6.8 | 76% (254) | 10.2 |
-| minas_san_francisco | 14 d | analogue | 266 | 26.4 | -3.9 | 81% (254) | 10.4 |
-| minas_san_francisco | 14 d | ensemble | 266 | 22.6 | 1.5 | 80% (254) | 8.4 |
+| minas_san_francisco | 7 d | persistence | 268 | 28.4 | -3.8 | 79% (256) | 12.0 |
+| minas_san_francisco | 7 d | climatology | 268 | 29.9 | 9.2 | 76% (256) | 11.3 |
+| minas_san_francisco | 7 d | analogue | 268 | 27.2 | 0.7 | 81% (256) | 10.4 |
+| minas_san_francisco | 7 d | ensemble | 268 | 23.7 | 7.2 | 79% (256) | 9.2 |
+| minas_san_francisco | 14 d | persistence | 267 | 31.0 | -4.0 | 81% (255) | 12.9 |
+| minas_san_francisco | 14 d | climatology | 267 | 27.8 | 7.1 | 75% (255) | 10.2 |
+| minas_san_francisco | 14 d | analogue | 267 | 26.6 | -3.7 | 80% (255) | 10.4 |
+| minas_san_francisco | 14 d | ensemble | 267 | 22.8 | 1.7 | 80% (255) | 8.5 |
 | delsitanisagua | 7 d | persistence | 273 | 16.6 | 0.3 | 75% (261) | 6.5 |
 | delsitanisagua | 7 d | climatology | 273 | 15.7 | -2.2 | 78% (261) | 5.3 |
 | delsitanisagua | 7 d | analogue | 273 | 15.0 | 0.1 | 76% (261) | 5.7 |
