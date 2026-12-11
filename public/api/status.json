@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:16:09Z",
+  "generated_at": "2026-12-11T08:18:31Z",
   "data_date": "2026-12-10",
   "as_of": "2026-12-11",
   "ok": true,
@@ -90,7 +90,7 @@
       "id": "geoglows_forecast",
       "label_es": "GEOGLOWS: pronóstico de caudal",
       "feed": "GEOGLOWS river forecast",
-      "latest": "2026-12-09",
+      "latest": "2026-12-10",
       "limit_days": 3,
       "state": "current"
     },
@@ -98,7 +98,7 @@
       "id": "mazar_forecast",
       "label_es": "Pronóstico de cota de Mazar",
       "feed": "Mazar level forecast",
-      "latest": "2026-12-09",
+      "latest": "2026-12-10",
       "limit_days": 3,
       "state": "current"
     },
@@ -106,20 +106,20 @@
       "id": "adequacy",
       "label_es": "Suficiencia nacional",
       "feed": "National adequacy",
-      "latest": "2026-12-08",
+      "latest": "2026-12-09",
       "limit_days": 3,
       "state": "current"
     }
   ],
   "tables": {
     "observations_daily": {
-      "rows": 95110
+      "rows": 95113
     },
     "national_balance_daily": {
       "rows": 59209
     },
     "operativa_snapshots": {
-      "rows": 12914
+      "rows": 12961
     },
     "operating_bands": {
       "rows": 7
@@ -131,19 +131,19 @@
       "rows": 922
     },
     "forecast_runs": {
-      "rows": 84
+      "rows": 85
     },
     "adequacy_runs": {
-      "rows": 75
+      "rows": 76
     },
     "adequacy_values": {
-      "rows": 375
+      "rows": 380
     },
     "forecast_values": {
-      "rows": 420
+      "rows": 425
     },
     "narrative_snapshots": {
-      "rows": 89
+      "rows": 90
     },
     "xm_exchange_daily": {
       "rows": 4080
@@ -152,7 +152,7 @@
       "rows": 33856
     },
     "geoglows_forecasts": {
-      "rows": 26760
+      "rows": 26790
     }
   },
   "findings": [
