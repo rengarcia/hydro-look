@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T06:15:13Z",
+  "generated_at": "2026-12-12T08:31:55Z",
   "data_date": "2026-12-11",
   "run_id": "2026-12-11-mazar-5-f7e06815",
   "origin_date": "2026-12-11",
@@ -822,7 +822,7 @@
       },
       {
         "site": "manduriacu",
-        "origin_date": "2026-12-10",
+        "origin_date": "2026-12-11",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "guayllabamba_manduriacu",
@@ -841,13 +841,13 @@
               "climatology_mae_m3s": 59.45,
               "coverage_p10_p90": 0.8263
             },
-            "target_date": "2026-12-17",
-            "p10": 210,
-            "p50": 252.3,
-            "p90": 350.1,
+            "target_date": "2026-12-18",
+            "p10": 213.8,
+            "p50": 256,
+            "p90": 353.9,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": true
+            "with_river_forecast": false
           },
           {
             "horizon_days": 14,
@@ -862,10 +862,10 @@
               "climatology_mae_m3s": 55.31,
               "coverage_p10_p90": 0.8025
             },
-            "target_date": "2026-12-24",
-            "p10": 212.9,
-            "p50": 257.1,
-            "p90": 340.8,
+            "target_date": "2026-12-25",
+            "p10": 208.6,
+            "p50": 252.8,
+            "p90": 336.5,
             "ensemble_years": 8,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-12T06:15:30Z",
+    "generated_at": "2026-12-12T08:32:08Z",
     "observed_through": "2026-12-11",
     "target": "level on the target day, m",
     "units": "m",
