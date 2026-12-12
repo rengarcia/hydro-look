@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T06:15:34Z",
+  "generated_at": "2026-12-12T08:31:16Z",
   "data_date": "2026-12-11",
   "as_of": "2026-12-12",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1028,14 +1028,14 @@
       "basin": "guayllabamba",
       "level": {
         "masl": 492.8,
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "first_reading": "2017-08-01",
-        "days": 3419,
+        "days": 3420,
         "observed_min_masl": 460,
         "observed_max_masl": 493.1,
         "previous": {
           "masl": 492.8,
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         "delta_1d_m": 0
       },
@@ -1043,26 +1043,26 @@
       "slopes_m_per_day": {
         "d7": 0,
         "d14": 0,
-        "d30": 0.06
+        "d30": 0.0833
       },
       "inflow": {
-        "m3s": 391.53,
-        "date": "2026-12-10",
+        "m3s": 273.56,
+        "date": "2026-12-11",
         "first_reading": "2017-08-01",
-        "days": 3387,
+        "days": 3388,
         "climatology": {
-          "p10": 82.98,
-          "p50": 128.82,
+          "p10": 83.15,
+          "p50": 132.05,
           "p90": 337.3,
           "years": 10,
           "n": 142,
-          "percentile_today": 93.7
+          "percentile_today": 81
         },
         "previous": {
-          "m3s": 315.31,
-          "date": "2026-12-09"
+          "m3s": 391.53,
+          "date": "2026-12-10"
         },
-        "delta_1d_m3s": 76.22,
+        "delta_1d_m3s": -117.97,
         "return_periods": {
           "geoglows": {
             "river_id": 670078161,
@@ -1424,16 +1424,16 @@
   },
   "live": {
     "date": "2026-12-12",
-    "fetched_at": "2026-12-12T06:12:48Z",
-    "total_production_gwh": 6.864,
-    "hydro_gwh": 4.887,
-    "thermal_gwh": 1.931,
-    "nonconventional_gwh": 0.023,
-    "import_gwh": 0.005,
-    "export_gwh": 0.015,
-    "hydro_share_pct": 71.15,
-    "thermal_share_pct": 28.11,
-    "import_share_pct": 0.07
+    "fetched_at": "2026-12-12T08:29:57Z",
+    "total_production_gwh": 15.263,
+    "hydro_gwh": 10.65,
+    "thermal_gwh": 4.491,
+    "nonconventional_gwh": 0.057,
+    "import_gwh": 0.007,
+    "export_gwh": 0.025,
+    "hydro_share_pct": 69.74,
+    "thermal_share_pct": 29.41,
+    "import_share_pct": 0.05
   },
   "adequacy": {
     "origin_date": "2026-12-10",

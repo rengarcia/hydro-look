@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-12T06:14:13Z",
+  "generated_at": "2026-12-12T08:31:07Z",
   "command": "daily",
   "source": "all",
   "requests": 53,
   "errors": [],
   "notes": [
-    "ords:pointValues manduriacu 2026-12-11: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
     "smec 2026-12-11: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
     "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
   "tables": {
     "observations_daily": {
-      "rows": 95189,
+      "rows": 95191,
       "first_date": "2009-01-01",
       "last_date": "2026-12-12",
       "files": 18
@@ -23,7 +22,7 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 13102,
+      "rows": 13149,
       "first_date": "2026-09-22",
       "last_date": "2026-12-12",
       "files": 1
@@ -60,20 +59,20 @@
     }
   },
   "narrative": {
-    "calls": 90,
+    "calls": 91,
     "by_status": {
       "failed": 1,
       "rejected": 30,
-      "ok": 59
+      "ok": 60
     },
-    "spend_usd": 3.685,
+    "spend_usd": 3.7746,
     "calls_without_cost": 29,
     "by_month": {
       "2026-09": 0.4394,
       "2026-10": 1.9217,
       "2026-11": 0.9987,
-      "2026-12": 0.3252
+      "2026-12": 0.4149
     },
-    "last_call_at": "2026-12-11T06:17:22Z"
+    "last_call_at": "2026-12-12T06:15:38Z"
   }
 }
