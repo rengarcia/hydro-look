@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T10:50:33Z",
+  "generated_at": "2026-12-12T15:11:32Z",
   "data_date": "2026-12-11",
   "run_id": "2026-12-11-mazar-5-f7e06815",
   "origin_date": "2026-12-11",
@@ -770,7 +770,7 @@
       },
       {
         "site": "agoyan",
-        "origin_date": "2026-12-10",
+        "origin_date": "2026-12-11",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "pastaza_agoyan",
@@ -789,12 +789,12 @@
               "climatology_mae_m3s": 40.15,
               "coverage_p10_p90": 0.8225
             },
-            "target_date": "2026-12-17",
-            "p10": 59.4,
-            "p50": 103.2,
-            "p90": 162,
-            "ensemble_years": 5,
-            "rain_conditioned": true,
+            "target_date": "2026-12-18",
+            "p10": 42.7,
+            "p50": 86.5,
+            "p90": 145.3,
+            "ensemble_years": 10,
+            "rain_conditioned": false,
             "with_river_forecast": true
           },
           {
@@ -810,12 +810,12 @@
               "climatology_mae_m3s": 37.11,
               "coverage_p10_p90": 0.8
             },
-            "target_date": "2026-12-24",
-            "p10": 45.9,
-            "p50": 97.7,
-            "p90": 144.8,
-            "ensemble_years": 5,
-            "rain_conditioned": true,
+            "target_date": "2026-12-25",
+            "p10": 30.4,
+            "p50": 82.1,
+            "p90": 129.3,
+            "ensemble_years": 9,
+            "rain_conditioned": false,
             "with_river_forecast": false
           }
         ]
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-12T10:50:47Z",
+    "generated_at": "2026-12-12T15:11:46Z",
     "observed_through": "2026-12-11",
     "target": "level on the target day, m",
     "units": "m",
