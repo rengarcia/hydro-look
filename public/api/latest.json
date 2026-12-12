@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:53:49Z",
+  "generated_at": "2026-12-12T10:49:46Z",
   "data_date": "2026-12-11",
   "as_of": "2026-12-12",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -477,7 +477,7 @@
       "label": "Minas San Francisco",
       "basin": "jubones",
       "level": {
-        "masl": 792.8,
+        "masl": 792.75,
         "date": "2026-12-11",
         "first_reading": "2018-10-11",
         "days": 2984,
@@ -487,7 +487,7 @@
           "masl": 792.41,
           "date": "2026-12-10"
         },
-        "delta_1d_m": 0.39
+        "delta_1d_m": 0.34
       },
       "bands": [
         {
@@ -498,8 +498,8 @@
           "source": "ords:repDiaHid12m",
           "observed_from": "2018-10-01",
           "observed_to": "2026-09-20",
-          "band_pct": 99.53,
-          "metres_above_min": 42.8
+          "band_pct": 99.42,
+          "metres_above_min": 42.75
         },
         {
           "min_masl": 783.33,
@@ -509,8 +509,8 @@
           "source": "celec dashboard bundle",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 99.37,
-          "metres_above_min": 9.47
+          "band_pct": 98.85,
+          "metres_above_min": 9.42
         },
         {
           "min_masl": 783.33,
@@ -520,14 +520,14 @@
           "source": "ords:repDiaVolAlm",
           "observed_from": "2026-09-21",
           "observed_to": "2026-09-21",
-          "band_pct": 99.37,
-          "metres_above_min": 9.47
+          "band_pct": 98.85,
+          "metres_above_min": 9.42
         }
       ],
       "slopes_m_per_day": {
-        "d7": 0.4643,
-        "d14": 0.6343,
-        "d30": 0.307
+        "d7": 0.4571,
+        "d14": 0.6307,
+        "d30": 0.3053
       },
       "inflow": {
         "m3s": 80.62,
@@ -1424,16 +1424,16 @@
   },
   "live": {
     "date": "2026-12-12",
-    "fetched_at": "2026-12-12T08:29:57Z",
-    "total_production_gwh": 15.263,
-    "hydro_gwh": 10.65,
-    "thermal_gwh": 4.491,
-    "nonconventional_gwh": 0.057,
-    "import_gwh": 0.007,
-    "export_gwh": 0.025,
-    "hydro_share_pct": 69.74,
-    "thermal_share_pct": 29.41,
-    "import_share_pct": 0.05
+    "fetched_at": "2026-12-12T10:48:23Z",
+    "total_production_gwh": 25.073,
+    "hydro_gwh": 17.185,
+    "thermal_gwh": 7.678,
+    "nonconventional_gwh": 0.102,
+    "import_gwh": 0.011,
+    "export_gwh": 0.034,
+    "hydro_share_pct": 68.51,
+    "thermal_share_pct": 30.61,
+    "import_share_pct": 0.04
   },
   "adequacy": {
     "origin_date": "2026-12-10",
