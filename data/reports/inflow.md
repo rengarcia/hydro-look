@@ -1,6 +1,6 @@
 # Inflow forecasts — the plants whose level is not the question
 
-Generated 2026-12-11T15:55:24Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
+Generated 2026-12-12T06:14:28Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
 
 - **persistence** holds the origin day's inflow.
 - **climatology** is the median of the same calendar window's mean over every earlier year.
@@ -23,8 +23,8 @@ A plant's forecast is published at a horizon only where the ensemble's MAE beats
 | Manduriacu | 271 | 14 d | 42.2 | 48.7 | 49.2 | 55.3 | 80% | **yes** |
 | Minas San Francisco | 268 | 7 d | 23.7 | 27.2 | 28.4 | 29.9 | 79% | **yes** |
 | Minas San Francisco | 268 | 14 d | 22.8 | 26.6 | 31.0 | 27.8 | 80% | **yes** |
-| Delsitanisagua | 273 | 7 d | 13.1 | 15.0 | 16.6 | 15.7 | 77% | **yes** |
-| Delsitanisagua | 273 | 14 d | 11.8 | 14.0 | 16.0 | 14.1 | 79% | **yes** |
+| Delsitanisagua | 274 | 7 d | 13.1 | 15.0 | 16.5 | 15.7 | 77% | **yes** |
+| Delsitanisagua | 274 | 14 d | 11.8 | 14.0 | 15.9 | 14.0 | 79% | **yes** |
 
 Published: amaluza 7 d, amaluza 14 d, coca_codo_sinclair 7 d, coca_codo_sinclair 14 d, agoyan 7 d, agoyan 14 d, manduriacu 7 d, manduriacu 14 d, minas_san_francisco 7 d, minas_san_francisco 14 d, delsitanisagua 7 d, delsitanisagua 14 d. Recorded negatives: none. Where climatology wins at 14 days the rivers are forgetting today's flow within a fortnight, and the honest forecast is the calendar; where persistence wins the flow is regulated upstream enough that today's number is the best guess for next week. Neither is published as an inflow forecast, because neither is a forecast this repository made.
 
@@ -93,14 +93,14 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 | minas_san_francisco | 14 d | climatology | 267 | 27.8 | 7.1 | 75% (255) | 10.2 |
 | minas_san_francisco | 14 d | analogue | 267 | 26.6 | -3.7 | 80% (255) | 10.4 |
 | minas_san_francisco | 14 d | ensemble | 267 | 22.8 | 1.7 | 80% (255) | 8.5 |
-| delsitanisagua | 7 d | persistence | 273 | 16.6 | 0.3 | 75% (261) | 6.5 |
-| delsitanisagua | 7 d | climatology | 273 | 15.7 | -2.2 | 78% (261) | 5.3 |
-| delsitanisagua | 7 d | analogue | 273 | 15.0 | 0.1 | 76% (261) | 5.7 |
-| delsitanisagua | 7 d | ensemble | 273 | 13.1 | -1.0 | 77% (261) | 4.8 |
-| delsitanisagua | 14 d | persistence | 272 | 16.0 | 0.3 | 75% (260) | 6.0 |
-| delsitanisagua | 14 d | climatology | 272 | 14.1 | -2.8 | 78% (260) | 4.7 |
-| delsitanisagua | 14 d | analogue | 272 | 14.0 | -0.2 | 78% (260) | 5.2 |
-| delsitanisagua | 14 d | ensemble | 272 | 11.8 | -1.5 | 79% (260) | 4.3 |
+| delsitanisagua | 7 d | persistence | 274 | 16.5 | 0.3 | 76% (262) | 6.4 |
+| delsitanisagua | 7 d | climatology | 274 | 15.7 | -2.2 | 78% (262) | 5.3 |
+| delsitanisagua | 7 d | analogue | 274 | 15.0 | 0.1 | 76% (262) | 5.7 |
+| delsitanisagua | 7 d | ensemble | 274 | 13.1 | -1.1 | 77% (262) | 4.8 |
+| delsitanisagua | 14 d | persistence | 273 | 15.9 | 0.3 | 75% (261) | 6.0 |
+| delsitanisagua | 14 d | climatology | 273 | 14.0 | -2.8 | 78% (261) | 4.6 |
+| delsitanisagua | 14 d | analogue | 273 | 14.0 | -0.2 | 78% (261) | 5.2 |
+| delsitanisagua | 14 d | ensemble | 273 | 11.8 | -1.5 | 79% (261) | 4.2 |
 
 ## Amaluza's level: not forecast, and why
 

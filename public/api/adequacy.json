@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:56:15Z",
+  "generated_at": "2026-12-12T06:15:29Z",
   "data_date": "2026-12-10",
   "run_id": "2026-12-10-adequacy-2-37528b98",
   "origin_date": "2026-12-10",
@@ -324,7 +324,7 @@
         "modelled_demand_gwh_day": 109.71,
         "measured_load_gwh_day": 102.67,
         "measured_suppression_gwh_day": 7.04,
-        "measured_hydro_gwh_day": 77.05,
+        "measured_hydro_gwh_day": 77.06,
         "measured_import_gwh_day": 0.232,
         "implied_deficit_gwh_day": 5.46,
         "deficit_at_demonstrated_imports_gwh_day": -5.09
@@ -341,12 +341,12 @@
       "2026-11-10"
     ],
     "calibration": {
-      "hydro": 1.0873,
-      "thermal": 0.9348,
-      "other": 0.7418,
-      "shared_days": 59,
+      "hydro": 1.088,
+      "thermal": 0.9336,
+      "other": 0.7469,
+      "shared_days": 60,
       "first": "2026-09-19",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     }
   },
   "import_sensitivity": {
@@ -522,7 +522,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-11T15:56:16Z",
+    "generated_at": "2026-12-12T06:15:30Z",
     "observed_through": "2026-12-10",
     "target": "net requirement (demand − hydro), mean over the horizon window, GWh/day",
     "units": "GWh/day",
