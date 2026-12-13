@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T06:57:31Z",
+  "generated_at": "2026-12-13T08:58:30Z",
   "data_date": "2026-12-12",
   "as_of": "2026-12-13",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1028,14 +1028,14 @@
       "basin": "guayllabamba",
       "level": {
         "masl": 492.8,
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "first_reading": "2017-08-01",
-        "days": 3420,
+        "days": 3421,
         "observed_min_masl": 460,
         "observed_max_masl": 493.1,
         "previous": {
           "masl": 492.8,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         "delta_1d_m": 0
       },
@@ -1043,26 +1043,26 @@
       "slopes_m_per_day": {
         "d7": 0,
         "d14": 0,
-        "d30": 0.0833
+        "d30": 0.06
       },
       "inflow": {
-        "m3s": 273.56,
-        "date": "2026-12-11",
+        "m3s": 251.13,
+        "date": "2026-12-12",
         "first_reading": "2017-08-01",
-        "days": 3388,
+        "days": 3389,
         "climatology": {
-          "p10": 83.15,
-          "p50": 132.05,
-          "p90": 337.3,
+          "p10": 87.4,
+          "p50": 135.83,
+          "p90": 338.09,
           "years": 10,
           "n": 142,
-          "percentile_today": 81
+          "percentile_today": 78.2
         },
         "previous": {
-          "m3s": 391.53,
-          "date": "2026-12-10"
+          "m3s": 273.56,
+          "date": "2026-12-11"
         },
-        "delta_1d_m3s": -117.97,
+        "delta_1d_m3s": -22.43,
         "return_periods": {
           "geoglows": {
             "river_id": 670078161,
@@ -1195,23 +1195,23 @@
       "label": "Coca Codo Sinclair",
       "basin": "coca",
       "level": {
-        "masl": 1217.3,
-        "date": "2026-12-11",
+        "masl": 1217.5,
+        "date": "2026-12-12",
         "first_reading": "2016-06-26",
-        "days": 3815,
+        "days": 3816,
         "observed_min_masl": 1198,
         "observed_max_masl": 1230.5,
         "previous": {
-          "masl": 1217.8,
-          "date": "2026-12-10"
+          "masl": 1217.3,
+          "date": "2026-12-11"
         },
-        "delta_1d_m": -0.5
+        "delta_1d_m": 0.2
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": 0.0143,
-        "d14": 0,
-        "d30": -0.01
+        "d7": -0.0857,
+        "d14": -0.2714,
+        "d30": 0.0133
       },
       "inflow": {
         "m3s": 323,
@@ -1424,16 +1424,16 @@
   },
   "live": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T06:40:48Z",
-    "total_production_gwh": 9.033,
-    "hydro_gwh": 6.419,
-    "thermal_gwh": 2.55,
-    "nonconventional_gwh": 0.053,
-    "import_gwh": 0.007,
-    "export_gwh": 0.024,
-    "hydro_share_pct": 71.01,
-    "thermal_share_pct": 28.21,
-    "import_share_pct": 0.08
+    "fetched_at": "2026-12-13T08:56:53Z",
+    "total_production_gwh": 17.24,
+    "hydro_gwh": 12.171,
+    "thermal_gwh": 4.944,
+    "nonconventional_gwh": 0.094,
+    "import_gwh": 0.017,
+    "export_gwh": 0.034,
+    "hydro_share_pct": 70.53,
+    "thermal_share_pct": 28.65,
+    "import_share_pct": 0.1
   },
   "adequacy": {
     "origin_date": "2026-12-11",

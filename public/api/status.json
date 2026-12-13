@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T06:57:29Z",
+  "generated_at": "2026-12-13T08:58:28Z",
   "data_date": "2026-12-12",
   "as_of": "2026-12-13",
   "ok": true,
@@ -113,13 +113,13 @@
   ],
   "tables": {
     "observations_daily": {
-      "rows": 95270
+      "rows": 95273
     },
     "national_balance_daily": {
       "rows": 59239
     },
     "operativa_snapshots": {
-      "rows": 13337
+      "rows": 13384
     },
     "operating_bands": {
       "rows": 7
