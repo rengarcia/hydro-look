@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:51:45Z",
+  "generated_at": "2026-12-14T07:08:05Z",
   "data_date": "2026-12-13",
   "as_of": "2026-12-14",
   "ok": true,
@@ -58,7 +58,7 @@
       "id": "era5",
       "label_es": "Open-Meteo ERA5",
       "feed": "Open-Meteo ERA5",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "limit_days": 10,
       "state": "current"
     },
@@ -98,7 +98,7 @@
       "id": "mazar_forecast",
       "label_es": "Pronóstico de cota de Mazar",
       "feed": "Mazar level forecast",
-      "latest": "2026-12-12",
+      "latest": "2026-12-13",
       "limit_days": 3,
       "state": "current"
     },
@@ -125,13 +125,13 @@
       "rows": 7
     },
     "weather_daily": {
-      "rows": 117168
+      "rows": 117304
     },
     "enso_monthly": {
       "rows": 922
     },
     "forecast_runs": {
-      "rows": 87
+      "rows": 88
     },
     "adequacy_runs": {
       "rows": 79
@@ -140,10 +140,10 @@
       "rows": 395
     },
     "forecast_values": {
-      "rows": 435
+      "rows": 440
     },
     "narrative_snapshots": {
-      "rows": 92
+      "rows": 93
     },
     "xm_exchange_daily": {
       "rows": 4083
