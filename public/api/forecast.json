@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:59:39Z",
+  "generated_at": "2026-12-14T04:04:35Z",
   "data_date": "2026-12-12",
   "run_id": "2026-12-12-mazar-5-c3687db8",
   "origin_date": "2026-12-12",
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-13T13:59:53Z",
+    "generated_at": "2026-12-14T04:04:49Z",
     "observed_through": "2026-12-12",
     "target": "level on the target day, m",
     "units": "m",
