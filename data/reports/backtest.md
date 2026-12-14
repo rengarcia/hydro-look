@@ -1,6 +1,6 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-14T09:15:01Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 466 origins scored per horizon, 414 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-14T15:00:18Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 466 origins scored per horizon, 414 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
 Level history: 4468 days, 2014-09-20 → 2026-12-13.
 
