@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:59:56Z",
+  "generated_at": "2026-12-14T04:03:52Z",
   "data_date": "2026-12-12",
   "as_of": "2026-12-13",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1360,79 +1360,79 @@
     }
   ],
   "national": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "supply_gwh": [
       {
         "concept": "generacion_hidraulica",
-        "gwh": 84.356,
-        "pct": 75.57
+        "gwh": 85.017,
+        "pct": 75.14
       },
       {
         "concept": "generacion_motores_bunker",
-        "gwh": 11.39,
-        "pct": 10.2
+        "gwh": 11.658,
+        "pct": 10.3
       },
       {
         "concept": "generacion_vapor_bunker",
-        "gwh": 7.637,
-        "pct": 6.84
+        "gwh": 7.634,
+        "pct": 6.75
       },
       {
         "concept": "generacion_turbinas_diesel",
-        "gwh": 5.068,
-        "pct": 4.54
+        "gwh": 5.069,
+        "pct": 4.48
       },
       {
         "concept": "generacion_turbinas_gas",
-        "gwh": 2.469,
-        "pct": 2.21
+        "gwh": 2.921,
+        "pct": 2.58
       },
       {
         "concept": "generacion_otros_tipos",
-        "gwh": 0.59,
-        "pct": 0.53
+        "gwh": 0.712,
+        "pct": 0.63
       },
       {
         "concept": "total_importacion",
-        "gwh": 0.114,
-        "pct": 0.1
+        "gwh": 0.131,
+        "pct": 0.12
       }
     ],
-    "total_generation_gwh": 111.51,
-    "total_import_gwh": 0.114,
-    "total_export_gwh": 0.109,
-    "distribution_demand_gwh": 100.182,
-    "transport_losses_gwh": -0.647,
+    "total_generation_gwh": 113.011,
+    "total_import_gwh": 0.131,
+    "total_export_gwh": 0.126,
+    "distribution_demand_gwh": 100.036,
+    "transport_losses_gwh": 0.609,
     "provisional": false,
-    "hydro_share_pct": 75.57,
-    "thermal_share_pct": 23.8,
-    "import_share_pct": 0.1,
+    "hydro_share_pct": 75.14,
+    "thermal_share_pct": 24.11,
+    "import_share_pct": 0.12,
     "previous": {
-      "date": "2026-12-10",
-      "total_generation_gwh": 107.076,
-      "total_import_gwh": 0.106,
-      "hydro_share_pct": 75.67,
-      "thermal_share_pct": 23.74,
+      "date": "2026-12-11",
+      "total_generation_gwh": 111.51,
+      "total_import_gwh": 0.114,
+      "hydro_share_pct": 75.57,
+      "thermal_share_pct": 23.8,
       "import_share_pct": 0.1
     },
     "delta_1d": {
-      "hydro_share_pct_points": -0.1,
-      "thermal_share_pct_points": 0.06,
-      "import_share_pct_points": 0,
-      "total_generation_gwh": 4.434
+      "hydro_share_pct_points": -0.43,
+      "thermal_share_pct_points": 0.31,
+      "import_share_pct_points": 0.02,
+      "total_generation_gwh": 1.501
     }
   },
   "live": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T13:57:33Z",
-    "total_production_gwh": 35.769,
-    "hydro_gwh": 24.185,
-    "thermal_gwh": 11.301,
-    "nonconventional_gwh": 0.219,
-    "import_gwh": 0.045,
-    "export_gwh": 0.056,
-    "hydro_share_pct": 67.53,
-    "thermal_share_pct": 31.55,
+    "fetched_at": "2026-12-14T04:02:21Z",
+    "total_production_gwh": 101.453,
+    "hydro_gwh": 71.248,
+    "thermal_gwh": 29.062,
+    "nonconventional_gwh": 0.884,
+    "import_gwh": 0.134,
+    "export_gwh": 0.141,
+    "hydro_share_pct": 70.13,
+    "thermal_share_pct": 28.61,
     "import_share_pct": 0.13
   },
   "adequacy": {
