@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:52:37Z",
+  "generated_at": "2026-12-14T09:15:37Z",
   "data_date": "2026-12-13",
   "run_id": "2026-12-13-mazar-5-759a6e7c",
   "origin_date": "2026-12-13",
@@ -160,9 +160,9 @@
     {
       "horizon_days": 14,
       "target_date": "2026-12-27",
-      "p10": 2124.85,
-      "p50": 2130.67,
-      "p90": 2135.39,
+      "p10": 2124.86,
+      "p50": 2130.69,
+      "p90": 2135.41,
       "ensemble": {
         "p10": 2127.07,
         "p90": 2144.79,
@@ -207,7 +207,7 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2124.9,
+        "p10": 2124.83,
         "p90": 2142.12,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
@@ -271,7 +271,7 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2123.74,
+        "p10": 2123.68,
         "p90": 2146.43,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
@@ -656,7 +656,7 @@
   "precipitation_basin": {
     "basin": "paute_mazar",
     "verified_centroid": true,
-    "era5_days": 13489,
+    "era5_days": 13490,
     "share_since_1990": 1,
     "fallback_reason": null
   },
@@ -738,11 +738,11 @@
               "coverage_p10_p90": 0.7836
             },
             "target_date": "2026-12-19",
-            "p10": 142.5,
-            "p50": 245.4,
-            "p90": 399.7,
-            "ensemble_years": 9,
-            "rain_conditioned": false,
+            "p10": 146.4,
+            "p50": 249.3,
+            "p90": 403.6,
+            "ensemble_years": 5,
+            "rain_conditioned": true,
             "with_river_forecast": false
           },
           {
@@ -759,11 +759,11 @@
               "coverage_p10_p90": 0.7805
             },
             "target_date": "2026-12-26",
-            "p10": 130.1,
-            "p50": 233.7,
-            "p90": 365,
-            "ensemble_years": 9,
-            "rain_conditioned": false,
+            "p10": 138.2,
+            "p50": 241.8,
+            "p90": 373.2,
+            "ensemble_years": 5,
+            "rain_conditioned": true,
             "with_river_forecast": false
           }
         ]
@@ -979,7 +979,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-14T06:52:53Z",
+    "generated_at": "2026-12-14T09:15:51Z",
     "observed_through": "2026-12-13",
     "target": "level on the target day, m",
     "units": "m",
