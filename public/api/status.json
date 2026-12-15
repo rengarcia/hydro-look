@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T13:23:49Z",
+  "generated_at": "2026-12-15T15:11:37Z",
   "data_date": "2026-12-14",
   "as_of": "2026-12-15",
   "ok": true,
@@ -34,7 +34,7 @@
       "id": "smec_balance",
       "label_es": "CENACE SMEC: balance nacional",
       "feed": "CENACE SMEC national balance",
-      "latest": "2026-12-13",
+      "latest": "2026-12-14",
       "limit_days": 4,
       "state": "current"
     },
@@ -116,10 +116,10 @@
       "rows": 95432
     },
     "national_balance_daily": {
-      "rows": 59269
+      "rows": 59284
     },
     "operativa_snapshots": {
-      "rows": 13713
+      "rows": 13760
     },
     "operating_bands": {
       "rows": 7
