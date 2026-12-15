@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:24:40Z",
+  "generated_at": "2026-12-15T13:06:33Z",
   "data_date": "2026-12-14",
   "run_id": "2026-12-14-mazar-5-46df6236",
   "origin_date": "2026-12-14",
@@ -756,7 +756,7 @@
       },
       {
         "site": "agoyan",
-        "origin_date": "2026-12-13",
+        "origin_date": "2026-12-14",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "pastaza_agoyan",
@@ -765,20 +765,20 @@
           {
             "horizon_days": 7,
             "published": true,
-            "reason": "ensemble MAE 33.4 m3/s beats persistence 41.0 and climatology 40.1",
+            "reason": "ensemble MAE 33.4 m3/s beats persistence 40.9 and climatology 40.1",
             "backtest": {
               "model": "ensemble",
-              "n": 367,
-              "mae_m3s": 33.36,
+              "n": 368,
+              "mae_m3s": 33.39,
               "analogue_mae_m3s": 39.93,
-              "persistence_mae_m3s": 40.97,
-              "climatology_mae_m3s": 40.15,
-              "coverage_p10_p90": 0.8225
+              "persistence_mae_m3s": 40.93,
+              "climatology_mae_m3s": 40.06,
+              "coverage_p10_p90": 0.823
             },
-            "target_date": "2026-12-20",
-            "p10": 39.5,
-            "p50": 83.3,
-            "p90": 142.1,
+            "target_date": "2026-12-21",
+            "p10": 35.4,
+            "p50": 79.2,
+            "p90": 137.9,
             "ensemble_years": 10,
             "rain_conditioned": false,
             "with_river_forecast": true
@@ -786,20 +786,20 @@
           {
             "horizon_days": 14,
             "published": true,
-            "reason": "ensemble MAE 32.4 m3/s beats persistence 42.7 and climatology 37.1",
+            "reason": "ensemble MAE 32.4 m3/s beats persistence 42.6 and climatology 37.0",
             "backtest": {
               "model": "ensemble",
-              "n": 357,
-              "mae_m3s": 32.44,
-              "analogue_mae_m3s": 40.83,
-              "persistence_mae_m3s": 42.66,
-              "climatology_mae_m3s": 37.11,
-              "coverage_p10_p90": 0.8
+              "n": 358,
+              "mae_m3s": 32.36,
+              "analogue_mae_m3s": 40.73,
+              "persistence_mae_m3s": 42.56,
+              "climatology_mae_m3s": 37.01,
+              "coverage_p10_p90": 0.8006
             },
-            "target_date": "2026-12-27",
-            "p10": 26.1,
-            "p50": 77.8,
-            "p90": 125,
+            "target_date": "2026-12-28",
+            "p10": 21.7,
+            "p50": 73.4,
+            "p90": 120.5,
             "ensemble_years": 9,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -965,7 +965,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-15T10:24:54Z",
+    "generated_at": "2026-12-15T13:06:46Z",
     "observed_through": "2026-12-14",
     "target": "level on the target day, m",
     "units": "m",
