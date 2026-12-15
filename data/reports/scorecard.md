@@ -1,12 +1,12 @@
 # Scorecard — how the published forecasts did
 
-Generated 2026-12-14T15:01:09Z by `npm run score` from the committed tables; no network. The backtest reports (`backtest.md`, `adequacy.md`) say how each method scores at past origins it never published from; this says how the numbers the site actually published did once their horizons passed.
+Generated 2026-12-15T10:24:54Z by `npm run score` from the committed tables; no network. The backtest reports (`backtest.md`, `adequacy.md`) say how each method scores at past origins it never published from; this says how the numbers the site actually published did once their horizons passed.
 
 Rows are grouped by the model that published them and the version of the run that made them, so a method change starts a new line rather than blending into the old one. Where an origin was published more than once (a rerun on revised data), only the last run generated is scored.
 
 ## Mazar level (forecast_values)
 
-Observed through 2026-12-13. 77 runs considered (11 superseded by a later run for the same origin and version); 207 rows scored, 178 pending, 0 excluded.
+Observed through 2026-12-14. 78 runs considered (11 superseded by a later run for the same origin and version); 210 rows scored, 180 pending, 0 excluded.
 
 | model | version | horizon | n | MAE (m) | persistence MAE | skill | bias | coverage p10–p90 (n) | pinball | origins |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -26,9 +26,9 @@ Observed through 2026-12-13. 77 runs considered (11 superseded by a later run fo
 | M3-water-balance | 4 | 7 d | 26 | 3.816 | 2.263 | -69% | 2.653 | 35% (26) | 1.219 | 2026-10-12 → 2026-11-15 |
 | M3-water-balance | 4 | 14 d | 26 | 6.679 | 3.671 | -82% | 3.597 | 38% (26) | 2.405 | 2026-10-12 → 2026-11-15 |
 | M3-water-balance | 4 | 30 d | 25 | 6.264 | 4.649 | -35% | -0.970 | 84% (25) | 1.719 | 2026-10-12 → 2026-11-05 |
-| M3-water-balance | 4 | 60 d | 3 | 8.237 | 3.623 | -127% | 8.237 | 0% (3) | 3.261 | 2026-10-12 → 2026-10-14 |
-| M3-water-balance | 5 | 7 d | 21 | 5.221 | 4.927 | -6% | 2.870 | 57% (21) | 1.949 | 2026-11-16 → 2026-12-06 |
-| M4-blend-m3-direct | 5 | 14 d | 14 | 6.802 | 6.717 | -1% | 3.792 | 57% (14) | 2.417 | 2026-11-16 → 2026-11-29 |
+| M3-water-balance | 4 | 60 d | 4 | 8.813 | 4.067 | -117% | 8.813 | 0% (4) | 3.549 | 2026-10-12 → 2026-10-15 |
+| M3-water-balance | 5 | 7 d | 22 | 5.065 | 4.966 | -2% | 2.821 | 59% (22) | 1.884 | 2026-11-16 → 2026-12-07 |
+| M4-blend-m3-direct | 5 | 14 d | 15 | 7.216 | 7.164 | -1% | 4.406 | 53% (15) | 2.608 | 2026-11-16 → 2026-11-30 |
 
 Persistence MAE is the error of holding the origin day's level, over the same rows; skill is 1 − MAE / persistence MAE, so a negative skill means the published number was further from what happened than no forecast at all.
 
@@ -36,7 +36,7 @@ A handful of rows is an anecdote, not a score: read `n` before reading the MAE, 
 
 ## National net requirement (adequacy_values)
 
-Observed through 2026-12-12. 75 runs considered (4 superseded by a later run for the same origin and version); 0 rows scored, 174 pending, 201 excluded.
+Observed through 2026-12-13. 76 runs considered (4 superseded by a later run for the same origin and version); 0 rows scored, 176 pending, 204 excluded.
 
 A rationing episode has been open since 2026-09-22 (`rationing_episodes.csv`, no end date). Measured load on those days is suppressed load, so no row whose window reaches past that day can be scored until the episode is given an end date; until then the rows are counted as excluded, not dropped.
 

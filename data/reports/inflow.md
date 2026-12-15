@@ -1,6 +1,6 @@
 # Inflow forecasts — the plants whose level is not the question
 
-Generated 2026-12-14T15:00:18Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
+Generated 2026-12-15T10:24:02Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
 
 - **persistence** holds the origin day's inflow.
 - **climatology** is the median of the same calendar window's mean over every earlier year.
@@ -13,14 +13,14 @@ A plant's forecast is published at a horizon only where the ensemble's MAE beats
 
 | plant | origins | horizon | ensemble MAE | analogue | persistence | climatology | ensemble coverage p10–p90 | published |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Amaluza | 466 | 7 d | 39.0 | 43.3 | 51.1 | 47.3 | 84% | **yes** |
-| Amaluza | 466 | 14 d | 36.6 | 43.7 | 52.6 | 41.8 | 84% | **yes** |
+| Amaluza | 467 | 7 d | 38.9 | 43.2 | 51.1 | 47.2 | 84% | **yes** |
+| Amaluza | 467 | 14 d | 36.6 | 43.7 | 52.6 | 41.8 | 84% | **yes** |
 | Coca Codo Sinclair | 354 | 7 d | 85.1 | 101.8 | 116.7 | 93.4 | 78% | **yes** |
 | Coca Codo Sinclair | 354 | 14 d | 77.1 | 100.1 | 119.1 | 80.3 | 78% | **yes** |
 | Agoyán | 367 | 7 d | 33.4 | 39.9 | 41.0 | 40.1 | 82% | **yes** |
 | Agoyán | 367 | 14 d | 32.4 | 40.8 | 42.7 | 37.1 | 80% | **yes** |
-| Manduriacu | 271 | 7 d | 43.6 | 50.5 | 44.7 | 59.4 | 83% | **yes** |
-| Manduriacu | 271 | 14 d | 42.2 | 48.7 | 49.2 | 55.3 | 80% | **yes** |
+| Manduriacu | 272 | 7 d | 43.5 | 50.8 | 45.0 | 59.8 | 83% | **yes** |
+| Manduriacu | 272 | 14 d | 42.5 | 48.5 | 49.5 | 55.9 | 80% | **yes** |
 | Minas San Francisco | 268 | 7 d | 23.7 | 27.2 | 28.4 | 29.9 | 79% | **yes** |
 | Minas San Francisco | 268 | 14 d | 22.8 | 26.6 | 31.0 | 27.8 | 80% | **yes** |
 | Delsitanisagua | 274 | 7 d | 13.1 | 15.0 | 16.5 | 15.7 | 77% | **yes** |
@@ -35,7 +35,7 @@ At the plants where GEOGLOWS' forecast earned a place (Agoyán, Manduriacu, Mina
 | plant | horizon | cases | MAE with | MAE without |
 |---|---:|---:|---:|---:|
 | agoyan | 7 d | 127 | 30.7 | 33.7 |
-| manduriacu | 7 d | 121 | 37.8 | 43.5 |
+| manduriacu | 7 d | 122 | 37.7 | 43.2 |
 | minas_san_francisco | 7 d | 127 | 24.2 | 25.5 |
 
 ## Rain conditioning
@@ -53,14 +53,14 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 
 | plant | horizon | rung | n | MAE m³/s | bias | coverage p10–p90 (n) | pinball |
 |---|---:|---|---:|---:|---:|---:|---:|
-| amaluza | 7 d | persistence | 466 | 51.1 | -3.8 | 80% (454) | 18.1 |
-| amaluza | 7 d | climatology | 466 | 47.3 | -7.6 | 84% (454) | 15.7 |
-| amaluza | 7 d | analogue | 466 | 43.3 | -3.1 | 84% (454) | 15.2 |
-| amaluza | 7 d | ensemble | 466 | 39.0 | -5.3 | 84% (454) | 13.2 |
-| amaluza | 14 d | persistence | 465 | 52.6 | -3.7 | 82% (453) | 18.4 |
-| amaluza | 14 d | climatology | 465 | 41.8 | -9.1 | 83% (453) | 13.6 |
-| amaluza | 14 d | analogue | 465 | 43.7 | -5.2 | 81% (453) | 15.6 |
-| amaluza | 14 d | ensemble | 465 | 36.6 | -7.1 | 84% (453) | 12.3 |
+| amaluza | 7 d | persistence | 467 | 51.1 | -3.8 | 80% (455) | 18.1 |
+| amaluza | 7 d | climatology | 467 | 47.2 | -7.6 | 84% (455) | 15.7 |
+| amaluza | 7 d | analogue | 467 | 43.2 | -3.0 | 84% (455) | 15.2 |
+| amaluza | 7 d | ensemble | 467 | 38.9 | -5.3 | 84% (455) | 13.2 |
+| amaluza | 14 d | persistence | 466 | 52.6 | -3.9 | 82% (454) | 18.4 |
+| amaluza | 14 d | climatology | 466 | 41.8 | -9.1 | 83% (454) | 13.6 |
+| amaluza | 14 d | analogue | 466 | 43.7 | -5.2 | 81% (454) | 15.5 |
+| amaluza | 14 d | ensemble | 466 | 36.6 | -7.1 | 84% (454) | 12.3 |
 | coca_codo_sinclair | 7 d | persistence | 354 | 116.7 | -7.1 | 82% (342) | 43.3 |
 | coca_codo_sinclair | 7 d | climatology | 354 | 93.4 | 30.0 | 78% (342) | 29.9 |
 | coca_codo_sinclair | 7 d | analogue | 354 | 101.8 | 0.1 | 82% (342) | 34.2 |
@@ -77,14 +77,14 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 | agoyan | 14 d | climatology | 357 | 37.1 | 0.9 | 74% (345) | 12.1 |
 | agoyan | 14 d | analogue | 357 | 40.8 | -3.8 | 81% (345) | 14.6 |
 | agoyan | 14 d | ensemble | 357 | 32.4 | -1.5 | 80% (345) | 11.2 |
-| manduriacu | 7 d | persistence | 271 | 44.7 | -3.1 | 77% (259) | 16.6 |
-| manduriacu | 7 d | climatology | 271 | 59.4 | 28.2 | 76% (259) | 20.2 |
-| manduriacu | 7 d | analogue | 271 | 50.5 | 1.5 | 83% (259) | 17.3 |
-| manduriacu | 7 d | ensemble | 271 | 43.6 | 18.7 | 83% (259) | 14.9 |
-| manduriacu | 14 d | persistence | 250 | 49.2 | -2.9 | 76% (238) | 18.5 |
-| manduriacu | 14 d | climatology | 250 | 55.3 | 24.4 | 76% (238) | 19.0 |
-| manduriacu | 14 d | analogue | 250 | 48.7 | -0.9 | 85% (238) | 17.0 |
-| manduriacu | 14 d | ensemble | 250 | 42.2 | 11.8 | 80% (238) | 14.4 |
+| manduriacu | 7 d | persistence | 272 | 45.0 | -3.5 | 77% (260) | 16.7 |
+| manduriacu | 7 d | climatology | 272 | 59.8 | 28.6 | 76% (260) | 20.3 |
+| manduriacu | 7 d | analogue | 272 | 50.8 | 1.0 | 83% (260) | 17.4 |
+| manduriacu | 7 d | ensemble | 272 | 43.5 | 18.7 | 83% (260) | 14.8 |
+| manduriacu | 14 d | persistence | 251 | 49.5 | -2.5 | 76% (239) | 18.5 |
+| manduriacu | 14 d | climatology | 251 | 55.9 | 25.1 | 76% (239) | 19.2 |
+| manduriacu | 14 d | analogue | 251 | 48.5 | -0.9 | 85% (239) | 17.0 |
+| manduriacu | 14 d | ensemble | 251 | 42.5 | 12.1 | 80% (239) | 14.4 |
 | minas_san_francisco | 7 d | persistence | 268 | 28.4 | -3.8 | 79% (256) | 12.0 |
 | minas_san_francisco | 7 d | climatology | 268 | 29.9 | 9.2 | 76% (256) | 11.3 |
 | minas_san_francisco | 7 d | analogue | 268 | 27.2 | 0.7 | 81% (256) | 10.4 |
