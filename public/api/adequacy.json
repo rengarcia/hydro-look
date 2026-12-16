@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:25:55Z",
+  "generated_at": "2026-12-16T12:01:17Z",
   "data_date": "2026-12-14",
   "run_id": "2026-12-14-adequacy-2-bf149158",
   "origin_date": "2026-12-14",
@@ -522,7 +522,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-16T09:25:56Z",
+    "generated_at": "2026-12-16T12:01:18Z",
     "observed_through": "2026-12-14",
     "target": "net requirement (demand − hydro), mean over the horizon window, GWh/day",
     "units": "GWh/day",
