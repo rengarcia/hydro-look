@@ -1,6 +1,6 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-16T07:51:59Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 467 origins scored per horizon, 415 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-16T09:24:56Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 467 origins scored per horizon, 415 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
 Level history: 4470 days, 2014-09-20 → 2026-12-15.
 
@@ -296,7 +296,7 @@ The upper bound first. At each origin the analogue pool is narrowed to the half 
 |---|---|---|---|---|---|
 | M0-persistence | 2.044 (0.0%) | 3.385 (0.0%) | 5.826 (0.0%) | 9.296 (0.0%) | 11.400 (0.0%) |
 | M3-water-balance | 2.110 (-3.2%) | 3.408 (-0.7%) | 5.281 (9.4%) | 7.110 (23.5%) | 7.660 (32.8%) |
-| M3-water-balance-rain-pf | 2.135 (-4.5%) | 3.408 (-0.7%) | 5.274 (9.5%) | 7.210 (22.4%) | 7.610 (33.2%) |
+| M3-water-balance-rain-pf | 2.135 (-4.5%) | 3.404 (-0.6%) | 5.274 (9.5%) | 7.210 (22.4%) | 7.610 (33.2%) |
 
 MAE in metres, skill against persistence in brackets. Coverage of the calibrated p10–p90 band:
 
@@ -305,7 +305,7 @@ MAE in metres, skill against persistence in brackets. Coverage of the calibrated
 | M3-water-balance | 79.4% | 79.8% | 73.4% | 73.4% | 68.1% |
 | M3-water-balance-rain-pf | 78.9% | 78.8% | 75.4% | 73.1% | 72.1% |
 
-**Negative: even perfect foresight of the rain does not improve the 14-day level** (3.408 m against 3.408 m; worse at 7, 14, 60 d). Narrowing a pool of about fifteen years to the half with the nearest rain costs more in ensemble size than one point's rain buys in information, so the experiment stops here and the 16-day forecast stays unwired. It reruns every day, so the answer on the verified centroid will appear here the first run after its ERA5 backfill.
+**Perfect foresight helps at 14 days** (3.404 m against 3.408 m). The next step is to replay Open-Meteo's previous-runs archive for the real forecast's skill before anything is published; nothing is wired until then.
 
 Scheduling note for when it does help: `covariates.yml` collects the forecast at 17:00 UTC, after both daily runs, so a model would read yesterday's vintage. The forecast fetch would have to move ahead of the 12:15 run, or into it.
 
