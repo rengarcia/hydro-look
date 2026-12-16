@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:11:45Z",
+  "generated_at": "2026-12-16T07:51:46Z",
   "command": "daily",
   "source": "all",
   "requests": 53,
@@ -23,7 +23,7 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 13854,
+      "rows": 13901,
       "first_date": "2026-09-22",
       "last_date": "2026-12-16",
       "files": 1
@@ -60,20 +60,20 @@
     }
   },
   "narrative": {
-    "calls": 94,
+    "calls": 95,
     "by_status": {
       "failed": 1,
-      "rejected": 31,
+      "rejected": 32,
       "ok": 62
     },
     "spend_usd": 3.9342,
-    "calls_without_cost": 30,
+    "calls_without_cost": 31,
     "by_month": {
       "2026-09": 0.4394,
       "2026-10": 1.9217,
       "2026-11": 0.9987,
       "2026-12": 0.5745
     },
-    "last_call_at": "2026-12-15T10:25:01Z"
+    "last_call_at": "2026-12-16T06:13:10Z"
   }
 }

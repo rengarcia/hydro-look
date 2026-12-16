@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T06:13:06Z",
+  "generated_at": "2026-12-16T07:51:54Z",
   "data_date": "2026-12-15",
   "as_of": "2026-12-16",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -276,7 +276,7 @@
         "d30": -0.0552
       },
       "inflow": {
-        "m3s": 143.32,
+        "m3s": 143.6,
         "date": "2026-12-15",
         "first_reading": "2014-09-20",
         "days": 4470,
@@ -292,7 +292,7 @@
           "m3s": 145.93,
           "date": "2026-12-14"
         },
-        "delta_1d_m3s": -2.61,
+        "delta_1d_m3s": -2.34,
         "return_periods": {
           "geoglows": {
             "river_id": 620955363,
@@ -1424,16 +1424,16 @@
   },
   "live": {
     "date": "2026-12-16",
-    "fetched_at": "2026-12-16T06:10:24Z",
-    "total_production_gwh": 6.96,
-    "hydro_gwh": 4.966,
-    "thermal_gwh": 1.937,
-    "nonconventional_gwh": 0.028,
-    "import_gwh": 0,
-    "export_gwh": 0.002,
-    "hydro_share_pct": 71.35,
-    "thermal_share_pct": 27.83,
-    "import_share_pct": 0
+    "fetched_at": "2026-12-16T07:50:20Z",
+    "total_production_gwh": 13.532,
+    "hydro_gwh": 9.538,
+    "thermal_gwh": 3.872,
+    "nonconventional_gwh": 0.056,
+    "import_gwh": 0.013,
+    "export_gwh": 0.007,
+    "hydro_share_pct": 70.42,
+    "thermal_share_pct": 28.59,
+    "import_share_pct": 0.1
   },
   "adequacy": {
     "origin_date": "2026-12-14",

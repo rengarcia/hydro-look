@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T06:11:54Z",
+  "generated_at": "2026-12-16T07:51:52Z",
   "data_date": "2026-12-15",
   "as_of": "2026-12-16",
   "ok": true,
@@ -98,7 +98,7 @@
       "id": "mazar_forecast",
       "label_es": "Pronóstico de cota de Mazar",
       "feed": "Mazar level forecast",
-      "latest": "2026-12-14",
+      "latest": "2026-12-15",
       "limit_days": 3,
       "state": "current"
     },
@@ -119,7 +119,7 @@
       "rows": 59284
     },
     "operativa_snapshots": {
-      "rows": 13854
+      "rows": 13901
     },
     "operating_bands": {
       "rows": 7
@@ -131,7 +131,7 @@
       "rows": 922
     },
     "forecast_runs": {
-      "rows": 89
+      "rows": 90
     },
     "adequacy_runs": {
       "rows": 81
@@ -140,10 +140,10 @@
       "rows": 405
     },
     "forecast_values": {
-      "rows": 445
+      "rows": 450
     },
     "narrative_snapshots": {
-      "rows": 94
+      "rows": 95
     },
     "xm_exchange_daily": {
       "rows": 4086
