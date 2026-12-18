@@ -1,13 +1,58 @@
 {
-  "generated_at": "2026-12-18T06:01:20Z",
+  "generated_at": "2026-12-18T17:57:20Z",
   "command": "daily",
   "source": "all",
-  "requests": 53,
-  "errors": [],
+  "requests": 6,
+  "errors": [
+    "repDiaHid12m:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaEner12m:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaNivQIng:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaPotQTurb:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaEnerAyerHoy:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaRegAyer:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaVolAlm:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "mazEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "molEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "sopEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "msfEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "agoEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "manEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "ccsEnerDia:2026-12-15: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaNivQIng:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaPotQTurb:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaEnerAyerHoy:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaRegAyer:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaVolAlm:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "mazEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "molEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "sopEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "msfEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "agoEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "manEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "ccsEnerDia:2026-12-16: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaNivQIng:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaPotQTurb:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaEnerAyerHoy:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaRegAyer:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "repDiaVolAlm:2026-12-18: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "mazEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "molEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "sopEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "msfEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "agoEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "manEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "ccsEnerDia:2026-12-17: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "csrCaudCuenAniosAvg:2010-01-01:2027-01-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:30031:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:30538:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:100540:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:100037:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:140031:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:140537:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:110031:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out",
+    "pointValuesMesH24:110537:2026-12-01: Error: TLS pin check failed for generacioncsr.celec.gob.ec:8443: TLS handshake with generacioncsr.celec.gob.ec:8443 timed out"
+  ],
   "notes": [
-    "ords:pointValues coca_codo_sinclair 2026-12-13: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
-    "ords:pointValues manduriacu 2026-12-17: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
-    "smec 2026-12-17: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
     "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
   "tables": {
@@ -18,13 +63,13 @@
       "files": 18
     },
     "national_balance_daily": {
-      "rows": 59314,
+      "rows": 59329,
       "first_date": "2016-05-01",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 14371,
+      "rows": 14418,
       "first_date": "2026-09-22",
       "last_date": "2026-12-18",
       "files": 1
@@ -61,20 +106,20 @@
     }
   },
   "narrative": {
-    "calls": 96,
+    "calls": 97,
     "by_status": {
       "failed": 1,
-      "rejected": 32,
+      "rejected": 33,
       "ok": 63
     },
     "spend_usd": 4.0212,
-    "calls_without_cost": 31,
+    "calls_without_cost": 32,
     "by_month": {
       "2026-09": 0.4394,
       "2026-10": 1.9217,
       "2026-11": 0.9987,
       "2026-12": 0.6614
     },
-    "last_call_at": "2026-12-17T06:45:10Z"
+    "last_call_at": "2026-12-18T06:02:50Z"
   }
 }
