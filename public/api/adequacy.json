@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:58:22Z",
+  "generated_at": "2026-12-18T20:54:34Z",
   "data_date": "2026-12-17",
   "run_id": "2026-12-17-adequacy-2-39f51a56",
   "origin_date": "2026-12-17",
@@ -322,7 +322,7 @@
         "end": "2026-12-17",
         "days": 85,
         "modelled_demand_gwh_day": 109.67,
-        "measured_load_gwh_day": 103.58,
+        "measured_load_gwh_day": 103.57,
         "measured_suppression_gwh_day": 6.09,
         "measured_hydro_gwh_day": 77.83,
         "measured_import_gwh_day": 0.225,
@@ -342,11 +342,11 @@
     ],
     "calibration": {
       "hydro": 1.0944,
-      "thermal": 0.9266,
+      "thermal": 0.925,
       "other": 0.7816,
       "shared_days": 60,
-      "first": "2026-09-26",
-      "last": "2026-12-16"
+      "first": "2026-09-28",
+      "last": "2026-12-17"
     }
   },
   "import_sensitivity": {
@@ -473,56 +473,56 @@
     "note": "El déficit y el nivel de riesgo si Coca Codo Sinclair saliera de servicio durante todo el horizonte. No es un pronóstico: es cuánto del margen depende de una sola central. Se resta su participación reciente en la generación hidroeléctrica nacional; importaciones y térmica quedan como en el caso central.",
     "site": "coca_codo_sinclair",
     "available": true,
-    "share_of_hydro": 0.2272,
-    "plant_gwh_day": 18.027,
+    "share_of_hydro": 0.236,
+    "plant_gwh_day": 18.728,
     "share_days": 28,
     "share_from": "2026-11-20",
     "share_to": "2026-12-17",
     "horizons": [
       {
         "horizon_days": 7,
-        "lost_gwh_day": 19.106,
-        "hydro_gwh_day": 65.005,
-        "deficit_gwh_day": 15.221,
-        "deficit_p90": 25.02,
+        "lost_gwh_day": 19.848,
+        "hydro_gwh_day": 64.262,
+        "deficit_gwh_day": 15.963,
+        "deficit_p90": 25.762,
         "tier": "deficit"
       },
       {
         "horizon_days": 14,
-        "lost_gwh_day": 19.379,
-        "hydro_gwh_day": 65.933,
-        "deficit_gwh_day": 14.446,
-        "deficit_p90": 24.38,
+        "lost_gwh_day": 20.132,
+        "hydro_gwh_day": 65.179,
+        "deficit_gwh_day": 15.199,
+        "deficit_p90": 25.133,
         "tier": "deficit"
       },
       {
         "horizon_days": 30,
-        "lost_gwh_day": 20.16,
-        "hydro_gwh_day": 68.59,
-        "deficit_gwh_day": 14.241,
-        "deficit_p90": 25.812,
+        "lost_gwh_day": 20.943,
+        "hydro_gwh_day": 67.806,
+        "deficit_gwh_day": 15.024,
+        "deficit_p90": 26.595,
         "tier": "deficit"
       },
       {
         "horizon_days": 60,
-        "lost_gwh_day": 21.184,
-        "hydro_gwh_day": 72.076,
-        "deficit_gwh_day": 13.939,
-        "deficit_p90": 23.021,
+        "lost_gwh_day": 22.008,
+        "hydro_gwh_day": 71.252,
+        "deficit_gwh_day": 14.762,
+        "deficit_p90": 23.844,
         "tier": "deficit"
       },
       {
         "horizon_days": 90,
-        "lost_gwh_day": 21.718,
-        "hydro_gwh_day": 73.892,
-        "deficit_gwh_day": 13.897,
-        "deficit_p90": 21.407,
+        "lost_gwh_day": 22.562,
+        "hydro_gwh_day": 73.048,
+        "deficit_gwh_day": 14.741,
+        "deficit_p90": 22.251,
         "tier": "deficit"
       }
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-18T17:58:23Z",
+    "generated_at": "2026-12-18T20:54:35Z",
     "observed_through": "2026-12-17",
     "target": "net requirement (demand − hydro), mean over the horizon window, GWh/day",
     "units": "GWh/day",

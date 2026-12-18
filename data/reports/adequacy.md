@@ -1,6 +1,6 @@
 # Energy adequacy — what the model is, and what it was measured at
 
-Generated 2026-12-18T17:58:22Z from 3809 usable national-balance days, 2016-05-01 → 2026-12-17. Origin 2026-12-17.
+Generated 2026-12-18T20:54:34Z from 3809 usable national-balance days, 2016-05-01 → 2026-12-17. Origin 2026-12-17.
 
 This is section 7's target 3: expected deficit in GWh per day over the horizon, and the risk
 tiers read off it. It is the number the site's adequacy tile shows, and the `risk_tier` the
@@ -264,7 +264,7 @@ identity is right, that gap and the computed deficit should be about the same si
 | 2023-10-27 → 2023-12-17 | 52 | 87.95 | 85.31 | 2.64 | 54.00 | 6.654 | 0.34 | -3.79 |
 | 2024-04-15 → 2024-04-30 | 16 | 97.96 | 83.96 | 14.00 | 63.30 | 0.401 | 7.29 | -3.09 |
 | 2024-09-23 → 2024-12-19 | 88 | 88.70 | 68.16 | 20.53 | 40.39 | 4.150 | 17.19 | 10.56 |
-| 2026-09-22 → 2026-12-17 | 85 | 109.67 | 103.58 | 6.09 | 77.83 | 0.225 | 4.65 | -5.90 |
+| 2026-09-22 → 2026-12-17 | 85 | 109.67 | 103.57 | 6.09 | 77.83 | 0.225 | 4.65 | -5.90 |
 
 All figures GWh/day. **Suppression** and **implied deficit** are the two columns to compare:
 they are computed from different sides of the identity and agreeing is the whole test.
