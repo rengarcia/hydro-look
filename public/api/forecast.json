@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:02:24Z",
+  "generated_at": "2026-12-18T17:58:11Z",
   "data_date": "2026-12-17",
   "run_id": "2026-12-17-mazar-5-80ee03e6",
   "origin_date": "2026-12-17",
@@ -880,12 +880,12 @@
               "coverage_p10_p90": 0.786
             },
             "target_date": "2026-12-24",
-            "p10": 8.5,
-            "p50": 36.1,
-            "p90": 87.7,
+            "p10": 3,
+            "p50": 30.6,
+            "p90": 82.2,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -965,7 +965,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-18T06:02:41Z",
+    "generated_at": "2026-12-18T17:58:23Z",
     "observed_through": "2026-12-17",
     "target": "level on the target day, m",
     "units": "m",

@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:02:41Z",
-  "data_date": "2026-12-16",
-  "run_id": "2026-12-16-adequacy-2-c6be8a31",
-  "origin_date": "2026-12-16",
+  "generated_at": "2026-12-18T17:58:22Z",
+  "data_date": "2026-12-17",
+  "run_id": "2026-12-17-adequacy-2-39f51a56",
+  "origin_date": "2026-12-17",
   "units": "GWh per day",
   "disclaimer": "No es una fuente oficial. Cálculo estadístico de suficiencia a partir de datos públicos de CELEC y CENACE; no representa la posición de ninguna institución ni sustituye la programación del operador.",
   "model": {
     "id": "adequacy-v1",
     "label": "Demanda no suprimida (tendencia log-lineal con factores de día de semana y estación) menos hidroeléctrica normalizada por esa tendencia, contra techos térmico e de importación demostrados",
     "version": "2",
-    "features_hash": "c6be8a31ab402143",
+    "features_hash": "39f51a56a2d7f4f5",
     "backtest_origins": 102
   },
   "data": {
-    "usable_days": 3808,
+    "usable_days": 3809,
     "rejected_days": 57,
-    "demand_fit_days": 1162,
-    "demand_growth_pct_per_year": 5.99,
-    "hydro_fit_days": 3808,
-    "hydro_anomaly": 1.031,
+    "demand_fit_days": 1161,
+    "demand_growth_pct_per_year": 5.98,
+    "hydro_fit_days": 3809,
+    "hydro_anomaly": 1.0353,
     "hydro_anomaly_note": "Hidroeléctrica de los últimos 14 días dividida por su propia climatología del mismo período. 1,00 es una quincena normal; por debajo de 1 el sistema llega seco."
   },
   "assumptions": {
@@ -32,7 +32,7 @@
       "state": "cutoff",
       "central_import_gwh_day": 0.126,
       "trailing_gwh_day": 0.126,
-      "trailing_thermal_gwh_day": 25.96,
+      "trailing_thermal_gwh_day": 26.039,
       "window_days": 14,
       "cutoff_below_gwh_day": 1,
       "cutoff_thermal_share": 0.7,
@@ -62,19 +62,19 @@
   "horizons": [
     {
       "horizon_days": 7,
-      "target_date": "2026-12-23",
-      "demand_gwh_day": 107.49,
-      "hydro_gwh_day": 83.603,
-      "hydro_p10": 73.214,
-      "hydro_p90": 88.674,
-      "requirement_gwh_day": 23.888,
-      "requirement_p10": 19.158,
-      "requirement_p90": 33.687,
-      "deficit_gwh_day": -3.201,
-      "deficit_p10": -7.931,
-      "deficit_p90": 6.598,
-      "stressed_deficit_gwh_day": -3.197,
-      "margin_pct": 2.98,
+      "target_date": "2026-12-24",
+      "demand_gwh_day": 107.315,
+      "hydro_gwh_day": 84.11,
+      "hydro_p10": 73.722,
+      "hydro_p90": 89.182,
+      "requirement_gwh_day": 23.204,
+      "requirement_p10": 18.474,
+      "requirement_p90": 33.003,
+      "deficit_gwh_day": -3.885,
+      "deficit_p10": -8.616,
+      "deficit_p90": 5.914,
+      "stressed_deficit_gwh_day": -3.881,
+      "margin_pct": 3.62,
       "tier": "vigilancia",
       "backtest": {
         "demand_mae_gwh_day": 1.776,
@@ -92,19 +92,19 @@
     },
     {
       "horizon_days": 14,
-      "target_date": "2026-12-30",
-      "demand_gwh_day": 107.411,
-      "hydro_gwh_day": 84.759,
-      "hydro_p10": 74.54,
-      "hydro_p90": 91.537,
-      "requirement_gwh_day": 22.652,
-      "requirement_p10": 16.079,
-      "requirement_p90": 32.586,
-      "deficit_gwh_day": -4.437,
-      "deficit_p10": -11.009,
-      "deficit_p90": 5.497,
-      "stressed_deficit_gwh_day": -4.433,
-      "margin_pct": 4.13,
+      "target_date": "2026-12-31",
+      "demand_gwh_day": 107.468,
+      "hydro_gwh_day": 85.311,
+      "hydro_p10": 75.092,
+      "hydro_p90": 92.089,
+      "requirement_gwh_day": 22.157,
+      "requirement_p10": 15.584,
+      "requirement_p90": 32.091,
+      "deficit_gwh_day": -4.933,
+      "deficit_p10": -11.505,
+      "deficit_p90": 5.001,
+      "stressed_deficit_gwh_day": -4.928,
+      "margin_pct": 4.59,
       "tier": "vigilancia",
       "backtest": {
         "demand_mae_gwh_day": 1.81,
@@ -122,19 +122,19 @@
     },
     {
       "horizon_days": 30,
-      "target_date": "2027-01-15",
-      "demand_gwh_day": 109.973,
-      "hydro_gwh_day": 88.332,
-      "hydro_p10": 71.478,
-      "hydro_p90": 98.783,
-      "requirement_gwh_day": 21.641,
-      "requirement_p10": 13.197,
-      "requirement_p90": 33.212,
-      "deficit_gwh_day": -5.448,
-      "deficit_p10": -13.891,
-      "deficit_p90": 6.123,
-      "stressed_deficit_gwh_day": -5.444,
-      "margin_pct": 4.95,
+      "target_date": "2027-01-16",
+      "demand_gwh_day": 109.92,
+      "hydro_gwh_day": 88.75,
+      "hydro_p10": 71.896,
+      "hydro_p90": 99.201,
+      "requirement_gwh_day": 21.17,
+      "requirement_p10": 12.727,
+      "requirement_p90": 32.741,
+      "deficit_gwh_day": -5.919,
+      "deficit_p10": -14.363,
+      "deficit_p90": 5.652,
+      "stressed_deficit_gwh_day": -5.915,
+      "margin_pct": 5.38,
       "tier": "vigilancia",
       "backtest": {
         "demand_mae_gwh_day": 2.047,
@@ -152,19 +152,19 @@
     },
     {
       "horizon_days": 60,
-      "target_date": "2027-02-14",
-      "demand_gwh_day": 113.022,
-      "hydro_gwh_day": 92.808,
-      "hydro_p10": 82.962,
-      "hydro_p90": 105.109,
-      "requirement_gwh_day": 20.214,
-      "requirement_p10": 9.408,
-      "requirement_p90": 29.296,
-      "deficit_gwh_day": -6.874,
-      "deficit_p10": -17.68,
-      "deficit_p90": 2.208,
-      "stressed_deficit_gwh_day": -6.871,
-      "margin_pct": 6.08,
+      "target_date": "2027-02-15",
+      "demand_gwh_day": 113.104,
+      "hydro_gwh_day": 93.26,
+      "hydro_p10": 83.414,
+      "hydro_p90": 105.561,
+      "requirement_gwh_day": 19.844,
+      "requirement_p10": 9.038,
+      "requirement_p90": 28.926,
+      "deficit_gwh_day": -7.246,
+      "deficit_p10": -18.052,
+      "deficit_p90": 1.836,
+      "stressed_deficit_gwh_day": -7.241,
+      "margin_pct": 6.41,
       "tier": "vigilancia",
       "backtest": {
         "demand_mae_gwh_day": 2.098,
@@ -182,20 +182,20 @@
     },
     {
       "horizon_days": 90,
-      "target_date": "2027-03-16",
-      "demand_gwh_day": 114.732,
-      "hydro_gwh_day": 95.153,
-      "hydro_p10": 84.978,
-      "hydro_p90": 107.842,
-      "requirement_gwh_day": 19.579,
-      "requirement_p10": 8.287,
-      "requirement_p90": 27.09,
-      "deficit_gwh_day": -7.51,
-      "deficit_p10": -18.802,
-      "deficit_p90": 0.001,
-      "stressed_deficit_gwh_day": -7.506,
-      "margin_pct": 6.55,
-      "tier": "vigilancia",
+      "target_date": "2027-03-17",
+      "demand_gwh_day": 114.878,
+      "hydro_gwh_day": 95.61,
+      "hydro_p10": 85.435,
+      "hydro_p90": 108.299,
+      "requirement_gwh_day": 19.268,
+      "requirement_p10": 7.976,
+      "requirement_p90": 26.779,
+      "deficit_gwh_day": -7.821,
+      "deficit_p10": -19.114,
+      "deficit_p90": -0.311,
+      "stressed_deficit_gwh_day": -7.817,
+      "margin_pct": 6.81,
+      "tier": "holgado",
       "backtest": {
         "demand_mae_gwh_day": 2.294,
         "demand_skill_vs_persistence": 0.0192,
@@ -207,8 +207,8 @@
         "requirement_coverage_p10_p90": 0.6889,
         "n": 57
       },
-      "tier_code": "watch",
-      "tier_label_es": "Vigilancia"
+      "tier_code": "comfortable",
+      "tier_label_es": "Holgado"
     }
   ],
   "band_method": {
@@ -319,15 +319,15 @@
       },
       {
         "start": "2026-09-22",
-        "end": "2026-12-16",
-        "days": 84,
-        "modelled_demand_gwh_day": 109.63,
-        "measured_load_gwh_day": 103.5,
-        "measured_suppression_gwh_day": 6.12,
-        "measured_hydro_gwh_day": 77.77,
-        "measured_import_gwh_day": 0.226,
-        "implied_deficit_gwh_day": 4.67,
-        "deficit_at_demonstrated_imports_gwh_day": -5.88
+        "end": "2026-12-17",
+        "days": 85,
+        "modelled_demand_gwh_day": 109.67,
+        "measured_load_gwh_day": 103.58,
+        "measured_suppression_gwh_day": 6.09,
+        "measured_hydro_gwh_day": 77.83,
+        "measured_import_gwh_day": 0.225,
+        "implied_deficit_gwh_day": 4.65,
+        "deficit_at_demonstrated_imports_gwh_day": -5.9
       }
     ]
   },
@@ -361,32 +361,32 @@
         "horizons": [
           {
             "horizon_days": 7,
-            "deficit_gwh_day": -13.854,
-            "deficit_p90": -4.055,
+            "deficit_gwh_day": -14.538,
+            "deficit_p90": -4.739,
             "tier": "holgado"
           },
           {
             "horizon_days": 14,
-            "deficit_gwh_day": -15.09,
-            "deficit_p90": -5.156,
+            "deficit_gwh_day": -15.585,
+            "deficit_p90": -5.651,
             "tier": "holgado"
           },
           {
             "horizon_days": 30,
-            "deficit_gwh_day": -16.101,
-            "deficit_p90": -4.53,
+            "deficit_gwh_day": -16.572,
+            "deficit_p90": -5.001,
             "tier": "holgado"
           },
           {
             "horizon_days": 60,
-            "deficit_gwh_day": -17.528,
-            "deficit_p90": -8.446,
+            "deficit_gwh_day": -17.898,
+            "deficit_p90": -8.816,
             "tier": "holgado"
           },
           {
             "horizon_days": 90,
-            "deficit_gwh_day": -18.163,
-            "deficit_p90": -10.652,
+            "deficit_gwh_day": -18.474,
+            "deficit_p90": -10.963,
             "tier": "holgado"
           }
         ]
@@ -399,33 +399,33 @@
         "horizons": [
           {
             "horizon_days": 7,
-            "deficit_gwh_day": -3.197,
-            "deficit_p90": 6.602,
+            "deficit_gwh_day": -3.881,
+            "deficit_p90": 5.918,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 14,
-            "deficit_gwh_day": -4.433,
-            "deficit_p90": 5.501,
+            "deficit_gwh_day": -4.928,
+            "deficit_p90": 5.006,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 30,
-            "deficit_gwh_day": -5.444,
-            "deficit_p90": 6.127,
+            "deficit_gwh_day": -5.915,
+            "deficit_p90": 5.656,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 60,
-            "deficit_gwh_day": -6.871,
-            "deficit_p90": 2.211,
+            "deficit_gwh_day": -7.241,
+            "deficit_p90": 1.841,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 90,
-            "deficit_gwh_day": -7.506,
-            "deficit_p90": 0.005,
-            "tier": "vigilancia"
+            "deficit_gwh_day": -7.817,
+            "deficit_p90": -0.306,
+            "tier": "holgado"
           }
         ]
       },
@@ -437,33 +437,33 @@
         "horizons": [
           {
             "horizon_days": 7,
-            "deficit_gwh_day": -3.201,
-            "deficit_p90": 6.598,
+            "deficit_gwh_day": -3.885,
+            "deficit_p90": 5.914,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 14,
-            "deficit_gwh_day": -4.437,
-            "deficit_p90": 5.497,
+            "deficit_gwh_day": -4.933,
+            "deficit_p90": 5.001,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 30,
-            "deficit_gwh_day": -5.448,
-            "deficit_p90": 6.123,
+            "deficit_gwh_day": -5.919,
+            "deficit_p90": 5.652,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 60,
-            "deficit_gwh_day": -6.874,
-            "deficit_p90": 2.208,
+            "deficit_gwh_day": -7.246,
+            "deficit_p90": 1.836,
             "tier": "vigilancia"
           },
           {
             "horizon_days": 90,
-            "deficit_gwh_day": -7.51,
-            "deficit_p90": 0.001,
-            "tier": "vigilancia"
+            "deficit_gwh_day": -7.821,
+            "deficit_p90": -0.311,
+            "tier": "holgado"
           }
         ]
       }
@@ -473,64 +473,64 @@
     "note": "El déficit y el nivel de riesgo si Coca Codo Sinclair saliera de servicio durante todo el horizonte. No es un pronóstico: es cuánto del margen depende de una sola central. Se resta su participación reciente en la generación hidroeléctrica nacional; importaciones y térmica quedan como en el caso central.",
     "site": "coca_codo_sinclair",
     "available": true,
-    "share_of_hydro": 0.2351,
-    "plant_gwh_day": 18.679,
+    "share_of_hydro": 0.2272,
+    "plant_gwh_day": 18.027,
     "share_days": 28,
-    "share_from": "2026-11-19",
-    "share_to": "2026-12-16",
+    "share_from": "2026-11-20",
+    "share_to": "2026-12-17",
     "horizons": [
       {
         "horizon_days": 7,
-        "lost_gwh_day": 19.655,
-        "hydro_gwh_day": 63.947,
-        "deficit_gwh_day": 16.455,
-        "deficit_p90": 26.254,
+        "lost_gwh_day": 19.106,
+        "hydro_gwh_day": 65.005,
+        "deficit_gwh_day": 15.221,
+        "deficit_p90": 25.02,
         "tier": "deficit"
       },
       {
         "horizon_days": 14,
-        "lost_gwh_day": 19.927,
-        "hydro_gwh_day": 64.832,
-        "deficit_gwh_day": 15.491,
-        "deficit_p90": 25.424,
+        "lost_gwh_day": 19.379,
+        "hydro_gwh_day": 65.933,
+        "deficit_gwh_day": 14.446,
+        "deficit_p90": 24.38,
         "tier": "deficit"
       },
       {
         "horizon_days": 30,
-        "lost_gwh_day": 20.767,
-        "hydro_gwh_day": 67.565,
-        "deficit_gwh_day": 15.32,
-        "deficit_p90": 26.891,
+        "lost_gwh_day": 20.16,
+        "hydro_gwh_day": 68.59,
+        "deficit_gwh_day": 14.241,
+        "deficit_p90": 25.812,
         "tier": "deficit"
       },
       {
         "horizon_days": 60,
-        "lost_gwh_day": 21.82,
-        "hydro_gwh_day": 70.988,
-        "deficit_gwh_day": 14.945,
-        "deficit_p90": 24.027,
+        "lost_gwh_day": 21.184,
+        "hydro_gwh_day": 72.076,
+        "deficit_gwh_day": 13.939,
+        "deficit_p90": 23.021,
         "tier": "deficit"
       },
       {
         "horizon_days": 90,
-        "lost_gwh_day": 22.371,
-        "hydro_gwh_day": 72.782,
-        "deficit_gwh_day": 14.861,
-        "deficit_p90": 22.372,
+        "lost_gwh_day": 21.718,
+        "hydro_gwh_day": 73.892,
+        "deficit_gwh_day": 13.897,
+        "deficit_p90": 21.407,
         "tier": "deficit"
       }
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-18T06:02:41Z",
-    "observed_through": "2026-12-16",
+    "generated_at": "2026-12-18T17:58:23Z",
+    "observed_through": "2026-12-17",
     "target": "net requirement (demand − hydro), mean over the horizon window, GWh/day",
     "units": "GWh/day",
-    "runs_considered": 79,
+    "runs_considered": 80,
     "runs_superseded": 4,
     "rows_scored": 0,
-    "rows_pending": 180,
-    "rows_excluded": 215,
+    "rows_pending": 181,
+    "rows_excluded": 219,
     "method": "Every published run whose horizon has passed, scored under the model and version that made it; the last run generated for each origin and version only. Pending rows have not reached their target date yet; excluded rows fall on a missing or rationed day.",
     "by_horizon": [],
     "recent": []

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:57:29Z",
+  "generated_at": "2026-12-18T17:58:25Z",
   "data_date": "2026-12-17",
   "as_of": "2026-12-18",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1436,7 +1436,7 @@
     "import_share_pct": 0.09
   },
   "adequacy": {
-    "origin_date": "2026-12-16",
+    "origin_date": "2026-12-17",
     "tier": "vigilancia",
     "tier_code": "watch",
     "tier_label_es": "Vigilancia",
@@ -1446,7 +1446,7 @@
     "worst_tier_horizon_days": 7,
     "narrative_tier_field": "worst_tier",
     "worst_deficit_gwh_day": 0,
-    "run_id": "2026-12-16-adequacy-2-c6be8a31"
+    "run_id": "2026-12-17-adequacy-2-39f51a56"
   },
   "deprecated": {
     "as_of": "data_date; as_of is the day the job ran, not the day the readings describe. Removed in schema_version 2."
