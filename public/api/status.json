@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:23:55Z",
+  "generated_at": "2026-12-19T20:01:34Z",
   "data_date": "2026-12-18",
   "as_of": "2026-12-19",
   "ok": true,
@@ -90,7 +90,7 @@
       "id": "geoglows_forecast",
       "label_es": "GEOGLOWS: pronóstico de caudal",
       "feed": "GEOGLOWS river forecast",
-      "latest": "2026-12-18",
+      "latest": "2026-12-19",
       "limit_days": 3,
       "state": "current"
     },
@@ -106,7 +106,7 @@
       "id": "adequacy",
       "label_es": "Suficiencia nacional",
       "feed": "National adequacy",
-      "latest": "2026-12-17",
+      "latest": "2026-12-18",
       "limit_days": 3,
       "state": "current"
     }
@@ -119,7 +119,7 @@
       "rows": 59344
     },
     "operativa_snapshots": {
-      "rows": 14606
+      "rows": 14653
     },
     "operating_bands": {
       "rows": 7
@@ -134,10 +134,10 @@
       "rows": 93
     },
     "adequacy_runs": {
-      "rows": 84
+      "rows": 85
     },
     "adequacy_values": {
-      "rows": 420
+      "rows": 425
     },
     "forecast_values": {
       "rows": 465
@@ -152,7 +152,7 @@
       "rows": 33937
     },
     "geoglows_forecasts": {
-      "rows": 27030
+      "rows": 27060
     }
   },
   "findings": [
