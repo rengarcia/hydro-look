@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:54:24Z",
+  "generated_at": "2026-12-19T00:00:28Z",
   "data_date": "2026-12-17",
   "run_id": "2026-12-17-mazar-5-80ee03e6",
   "origin_date": "2026-12-17",
@@ -207,7 +207,7 @@
         ]
       },
       "own_quantiles": {
-        "p10": 2121.49,
+        "p10": 2121.27,
         "p90": 2136.08,
         "note": "The model's own quantiles before widening; they cover too little to publish."
       },
@@ -656,7 +656,7 @@
   "precipitation_basin": {
     "basin": "paute_mazar",
     "verified_centroid": true,
-    "era5_days": 13493,
+    "era5_days": 13494,
     "share_since_1990": 1,
     "fallback_reason": null
   },
@@ -965,7 +965,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-18T20:54:35Z",
+    "generated_at": "2026-12-19T00:00:45Z",
     "observed_through": "2026-12-17",
     "target": "level on the target day, m",
     "units": "m",
