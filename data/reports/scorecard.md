@@ -1,12 +1,12 @@
 # Scorecard — how the published forecasts did
 
-Generated 2026-12-19T00:00:45Z by `npm run score` from the committed tables; no network. The backtest reports (`backtest.md`, `adequacy.md`) say how each method scores at past origins it never published from; this says how the numbers the site actually published did once their horizons passed.
+Generated 2026-12-19T05:51:04Z by `npm run score` from the committed tables; no network. The backtest reports (`backtest.md`, `adequacy.md`) say how each method scores at past origins it never published from; this says how the numbers the site actually published did once their horizons passed.
 
 Rows are grouped by the model that published them and the version of the run that made them, so a method change starts a new line rather than blending into the old one. Where an origin was published more than once (a rerun on revised data), only the last run generated is scored.
 
 ## Mazar level (forecast_values)
 
-Observed through 2026-12-17. 81 runs considered (11 superseded by a later run for the same origin and version); 222 rows scored, 183 pending, 0 excluded.
+Observed through 2026-12-18. 82 runs considered (11 superseded by a later run for the same origin and version); 226 rows scored, 184 pending, 0 excluded.
 
 | model | version | horizon | n | MAE (m) | persistence MAE | skill | bias | coverage p10–p90 (n) | pinball | origins |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -26,10 +26,10 @@ Observed through 2026-12-17. 81 runs considered (11 superseded by a later run fo
 | M3-water-balance | 4 | 7 d | 26 | 3.816 | 2.263 | -69% | 2.653 | 35% (26) | 1.219 | 2026-10-12 → 2026-11-15 |
 | M3-water-balance | 4 | 14 d | 26 | 6.679 | 3.671 | -82% | 3.597 | 38% (26) | 2.405 | 2026-10-12 → 2026-11-15 |
 | M3-water-balance | 4 | 30 d | 26 | 6.187 | 4.647 | -33% | -0.769 | 85% (26) | 1.704 | 2026-10-12 → 2026-11-15 |
-| M3-water-balance | 4 | 60 d | 7 | 8.785 | 4.233 | -108% | 8.785 | 0% (7) | 3.535 | 2026-10-12 → 2026-10-18 |
-| M3-water-balance | 5 | 7 d | 25 | 4.770 | 4.519 | -6% | 2.170 | 60% (25) | 1.748 | 2026-11-16 → 2026-12-10 |
-| M4-blend-m3-direct | 5 | 14 d | 18 | 7.856 | 7.838 | -0% | 5.515 | 44% (18) | 2.892 | 2026-11-16 → 2026-12-03 |
-| M4-blend-m3-direct | 5 | 30 d | 2 | 5.460 | 5.385 | -1% | 5.460 | 100% (2) | 1.488 | 2026-11-16 → 2026-11-17 |
+| M3-water-balance | 4 | 60 d | 8 | 8.667 | 4.318 | -101% | 8.667 | 0% (8) | 3.476 | 2026-10-12 → 2026-10-19 |
+| M3-water-balance | 5 | 7 d | 26 | 4.784 | 4.415 | -8% | 1.889 | 58% (26) | 1.745 | 2026-11-16 → 2026-12-11 |
+| M4-blend-m3-direct | 5 | 14 d | 19 | 7.796 | 7.892 | 1% | 5.577 | 42% (19) | 2.852 | 2026-11-16 → 2026-12-04 |
+| M4-blend-m3-direct | 5 | 30 d | 3 | 5.204 | 5.684 | 8% | 5.204 | 100% (3) | 1.445 | 2026-11-16 → 2026-11-18 |
 
 Persistence MAE is the error of holding the origin day's level, over the same rows; skill is 1 − MAE / persistence MAE, so a negative skill means the published number was further from what happened than no forecast at all.
 
