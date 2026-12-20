@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T20:22:54Z",
+  "generated_at": "2026-12-20T20:39:25Z",
   "data_date": "2026-12-19",
   "as_of": "2026-12-20",
   "ok": true,
@@ -58,7 +58,7 @@
       "id": "era5",
       "label_es": "Open-Meteo ERA5",
       "feed": "Open-Meteo ERA5",
-      "latest": "2026-12-13",
+      "latest": "2026-12-14",
       "limit_days": 10,
       "state": "current"
     },
@@ -125,7 +125,7 @@
       "rows": 7
     },
     "weather_daily": {
-      "rows": 118112
+      "rows": 118248
     },
     "enso_monthly": {
       "rows": 922
