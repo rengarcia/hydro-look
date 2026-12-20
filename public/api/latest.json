@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:47:38Z",
+  "generated_at": "2026-12-20T17:34:23Z",
   "data_date": "2026-12-19",
   "as_of": "2026-12-20",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -859,42 +859,42 @@
       "label": "Agoyán",
       "basin": "pastaza",
       "level": {
-        "masl": 1645.38,
-        "date": "2026-12-18",
+        "masl": 1649.81,
+        "date": "2026-12-19",
         "first_reading": "2016-07-05",
-        "days": 3814,
+        "days": 3815,
         "observed_min_masl": 1637,
         "observed_max_masl": 1651,
         "previous": {
-          "masl": 1645.19,
-          "date": "2026-12-17"
+          "masl": 1645.38,
+          "date": "2026-12-18"
         },
-        "delta_1d_m": 0.19
+        "delta_1d_m": 4.43
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": -0.0029,
-        "d14": -0.09,
-        "d30": -0.0097
+        "d7": 0.65,
+        "d14": 0.3314,
+        "d30": -0.0123
       },
       "inflow": {
-        "m3s": 55,
-        "date": "2026-12-18",
+        "m3s": 120,
+        "date": "2026-12-19",
         "first_reading": "2016-07-06",
-        "days": 3804,
+        "days": 3805,
         "climatology": {
-          "p10": 56,
-          "p50": 75,
+          "p10": 55.6,
+          "p50": 74,
           "p90": 138.8,
           "years": 11,
           "n": 157,
-          "percentile_today": 9.6
+          "percentile_today": 82.8
         },
         "previous": {
-          "m3s": 62,
-          "date": "2026-12-17"
+          "m3s": 55,
+          "date": "2026-12-18"
         },
-        "delta_1d_m3s": -7,
+        "delta_1d_m3s": 65,
         "return_periods": {
           "geoglows": {
             "river_id": 621014469,
@@ -1027,42 +1027,42 @@
       "label": "Manduriacu",
       "basin": "guayllabamba",
       "level": {
-        "masl": 491.4,
-        "date": "2026-12-18",
+        "masl": 491.5,
+        "date": "2026-12-19",
         "first_reading": "2017-08-01",
-        "days": 3427,
+        "days": 3428,
         "observed_min_masl": 460,
         "observed_max_masl": 493.1,
         "previous": {
-          "masl": 491.8,
-          "date": "2026-12-17"
+          "masl": 491.4,
+          "date": "2026-12-18"
         },
-        "delta_1d_m": -0.4
+        "delta_1d_m": 0.1
       },
       "bands": [],
       "slopes_m_per_day": {
-        "d7": -0.2,
-        "d14": -0.1,
-        "d30": -0.03
+        "d7": -0.1857,
+        "d14": -0.0929,
+        "d30": -0.0267
       },
       "inflow": {
-        "m3s": 179.3,
-        "date": "2026-12-18",
+        "m3s": 177.3,
+        "date": "2026-12-19",
         "first_reading": "2017-08-01",
-        "days": 3395,
+        "days": 3396,
         "climatology": {
-          "p10": 86.91,
-          "p50": 142.09,
+          "p10": 87.26,
+          "p50": 143.31,
           "p90": 325.74,
           "years": 10,
           "n": 142,
-          "percentile_today": 61.3
+          "percentile_today": 59.9
         },
         "previous": {
-          "m3s": 197.37,
-          "date": "2026-12-17"
+          "m3s": 179.3,
+          "date": "2026-12-18"
         },
-        "delta_1d_m3s": -18.07,
+        "delta_1d_m3s": -2,
         "return_periods": {
           "geoglows": {
             "river_id": 670078161,
@@ -1360,80 +1360,80 @@
     }
   ],
   "national": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "supply_gwh": [
       {
         "concept": "generacion_hidraulica",
-        "gwh": 75.668,
-        "pct": 73.2
+        "gwh": 79.495,
+        "pct": 74.14
       },
       {
         "concept": "generacion_motores_bunker",
-        "gwh": 11.735,
-        "pct": 11.35
+        "gwh": 11.671,
+        "pct": 10.88
       },
       {
         "concept": "generacion_vapor_bunker",
-        "gwh": 7.64,
-        "pct": 7.39
+        "gwh": 7.629,
+        "pct": 7.11
       },
       {
         "concept": "generacion_turbinas_diesel",
-        "gwh": 4.96,
-        "pct": 4.8
+        "gwh": 4.853,
+        "pct": 4.53
       },
       {
         "concept": "generacion_turbinas_gas",
-        "gwh": 2.92,
-        "pct": 2.82
+        "gwh": 2.999,
+        "pct": 2.8
       },
       {
         "concept": "generacion_otros_tipos",
-        "gwh": 0.32,
-        "pct": 0.31
+        "gwh": 0.447,
+        "pct": 0.42
       },
       {
         "concept": "total_importacion",
-        "gwh": 0.124,
-        "pct": 0.12
+        "gwh": 0.135,
+        "pct": 0.13
       }
     ],
-    "total_generation_gwh": 103.241,
-    "total_import_gwh": 0.124,
-    "total_export_gwh": 0.124,
-    "distribution_demand_gwh": 92.318,
-    "transport_losses_gwh": -1.132,
+    "total_generation_gwh": 107.094,
+    "total_import_gwh": 0.135,
+    "total_export_gwh": 0.128,
+    "distribution_demand_gwh": 93.385,
+    "transport_losses_gwh": 1.598,
     "provisional": false,
-    "hydro_share_pct": 73.2,
-    "thermal_share_pct": 26.37,
-    "import_share_pct": 0.12,
+    "hydro_share_pct": 74.14,
+    "thermal_share_pct": 25.32,
+    "import_share_pct": 0.13,
     "previous": {
-      "date": "2026-12-17",
-      "total_generation_gwh": 109.703,
-      "total_import_gwh": 0.119,
-      "hydro_share_pct": 75.2,
-      "thermal_share_pct": 24.14,
-      "import_share_pct": 0.11
+      "date": "2026-12-18",
+      "total_generation_gwh": 103.241,
+      "total_import_gwh": 0.124,
+      "hydro_share_pct": 73.2,
+      "thermal_share_pct": 26.37,
+      "import_share_pct": 0.12
     },
     "delta_1d": {
-      "hydro_share_pct_points": -2,
-      "thermal_share_pct_points": 2.23,
+      "hydro_share_pct_points": 0.94,
+      "thermal_share_pct_points": -1.05,
       "import_share_pct_points": 0.01,
-      "total_generation_gwh": -6.462
+      "total_generation_gwh": 3.853
     }
   },
   "live": {
     "date": "2026-12-20",
-    "fetched_at": "2026-12-20T05:44:44Z",
-    "total_production_gwh": 4.484,
-    "hydro_gwh": 3.185,
-    "thermal_gwh": 1.301,
-    "nonconventional_gwh": 0.008,
-    "import_gwh": 0.006,
-    "export_gwh": 0.006,
-    "hydro_share_pct": 70.94,
-    "thermal_share_pct": 28.98,
-    "import_share_pct": 0.13
+    "fetched_at": "2026-12-20T17:32:38Z",
+    "total_production_gwh": 51.698,
+    "hydro_gwh": 36.397,
+    "thermal_gwh": 14.968,
+    "nonconventional_gwh": 0.314,
+    "import_gwh": 0.04,
+    "export_gwh": 0.075,
+    "hydro_share_pct": 70.35,
+    "thermal_share_pct": 28.93,
+    "import_share_pct": 0.08
   },
   "adequacy": {
     "origin_date": "2026-12-18",
