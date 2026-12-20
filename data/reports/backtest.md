@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-19T23:39:55Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 467 origins scored per horizon, 415 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-20T05:46:32Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 467 origins scored per horizon, 415 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4473 days, 2014-09-20 → 2026-12-18.
+Level history: 4474 days, 2014-09-20 → 2026-12-19.
 
 ## Verdict
 
@@ -420,11 +420,11 @@ False alarms: across 108 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.691 m/day over 2085 days | fitted |
+| fit residual | 0.691 m/day over 2086 days | fitted |
 | turbined flow per MW | 0.671 m³/s | fitted jointly with the curve |
-| storage, lowest declared minimum → crest | 229.9 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4384 days |
-| operator's current stance | 11.4 m³/s vs the rule | trailing 30 days |
+| storage, lowest declared minimum → crest | 229.7 hm³ | integral of the fitted curve |
+| release rule points | 19 | median implied release over 4385 days |
+| operator's current stance | 9.6 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
 The 410 hm³ in `plants.csv` is marked `unverified` and came from press; the storage above is the integral of a curve fitted to this repository's own readings, and the two disagree by about a factor of two. That gap cannot be closed by preferring the bigger number: the area curve and the turbine's flow-per-MW are fitted *together*, and doubling the area drives the flow-per-MW down through zero — a turbine that consumes no water. The balance closes at one scale. The check that does pass is `repDiaPotQTurb`'s 113 days of turbined flow, whose maximum is about 129 m³/s, against the fitted 114 m³/s at Mazar's rated 170 MW.
@@ -441,17 +441,17 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2117.5 | 29.8 |
 | 2120.0 | 36.1 |
 | 2122.5 | 38.2 |
-| 2125.0 | 36.3 |
-| 2127.5 | 48.6 |
+| 2125.0 | 36.4 |
+| 2127.5 | 48.0 |
 | 2130.0 | 56.5 |
 | 2132.5 | 62.2 |
-| 2135.0 | 69.9 |
-| 2137.5 | 53.5 |
+| 2135.0 | 69.8 |
+| 2137.5 | 53.6 |
 | 2140.0 | 53.6 |
 | 2142.5 | 54.1 |
 | 2145.0 | 57.9 |
 | 2147.5 | 59.9 |
-| 2150.0 | 60.8 |
+| 2150.0 | 60.7 |
 | 2152.5 | 85.3 |
 | 2155.0 | 222.7 |
 
