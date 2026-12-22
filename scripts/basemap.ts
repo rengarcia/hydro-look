@@ -154,7 +154,7 @@ interface CatchmentFeature {
 function detailBoxes(): Box[] {
   const fc = JSON.parse(readFileSync(repoPath("data", "reference", "catchments.geojson"), "utf8")) as { features: CatchmentFeature[] };
   return fc.features.map((f) => {
-    const pts = polygonsOf(f.geometry as { type: string; coordinates?: unknown }).flatMap((p) => p[0] ?? []);
+    const pts = polygonsOf(f.geometry).flatMap((p) => p[0] ?? []);
     const lons = pts.map((p) => p[0]!);
     const lats = pts.map((p) => p[1]!);
     const pad = 0.15 * Math.max(Math.max(...lons) - Math.min(...lons), Math.max(...lats) - Math.min(...lats)) + 0.05;
