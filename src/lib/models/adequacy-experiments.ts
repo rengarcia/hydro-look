@@ -110,7 +110,9 @@ export function bandSection(results: readonly BandResult[]): ReportSection {
         `|---|---|${horizons.map(() => "---:").join("|")}|---|---:|`,
         ...results.flatMap((r) => [row(r, "requirement"), row(r, "hydro")]),
       ].join("\n"),
-      "Among the methods nearer 80% everywhere, the one shipped is the one whose worst horizon is nearest 80%, the " + "simpler on a tie.",
+      shipped?.honestEverywhere
+        ? "Among the methods nearer 80% everywhere, the one shipped is the one whose worst horizon is nearest 80%, the simpler on a tie."
+        : "**The shipped method does not meet that rule on today's data:** at some horizon version 1's band is as near 80% or " + "nearer.",
       shipped && best && shipped.worstDistance <= best.worstDistance + 1e-9
         ? `**Shipped: ${shipped.name}** — worst horizon ${worst(shipped)} from 80%. It is the published band from model ` +
           "version 2. The longest horizon rests on the fewest origins, and the stretch can only learn from bands already " +

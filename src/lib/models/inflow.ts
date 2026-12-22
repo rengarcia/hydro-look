@@ -18,8 +18,12 @@
  *   to the years whose 16 days of rain before the origin (read with ERA5's five-day latency)
  *   were nearest today's; until then it is unconditioned, and every row says which.
  *
- * - **ensemble** (published since 2026-09-25): the mean of the analogue and climatology rungs,
- *   and of a short-range river forecast's anomaly where one is supplied (`InflowForecastMember`).
+ * - **ensemble** (published since 2026-09-25, four members since 2026-12-22): the mean of the
+ *   analogue rung, persistence, the trailing 30-day mean and a climatology pooled over the
+ *   neighbouring weeks, and of a short-range river forecast's anomaly where one is supplied
+ *   (`InflowForecastMember`). The four are today's flow remembered for a day, a week, a month and
+ *   not at all, and rivers here forget at all of those speeds. Chosen on origins before 2023 and
+ *   confirmed on those since: about 12% better at 7 days and 8–10% at 14 than the two-member mean.
  *   The two rungs err differently — the analogue follows today's flow and overshoots when the
  *   state fades, the climatology ignores it — and their average beat the analogue alone at every
  *   plant and both horizons over 2018 → 2026 (`data/reports/geoglows-experiment.md`, PLAN.md
@@ -60,6 +64,10 @@ export interface InflowOptions {
   /** Rain conditioning: the window, and the share of the pool kept. */
   rainDays: number;
   rainKeepShare: number;
+  /** Day offsets the ensemble's climatology member pools each earlier year's window over. */
+  seasonOffsets: readonly number[];
+  /** Trailing days of the ensemble's slow-memory member. */
+  recentDays: number;
 }
 
 export const DEFAULT_INFLOW: InflowOptions = {
@@ -73,6 +81,8 @@ export const DEFAULT_INFLOW: InflowOptions = {
   ratioBounds: [0.33, 3],
   rainDays: 16,
   rainKeepShare: 0.5,
+  seasonOffsets: [-14, -7, 0, 7, 14],
+  recentDays: 30,
 };
 
 export type InflowModelId = "persistence" | "climatology" | "analogue" | "ensemble";
@@ -135,6 +145,23 @@ function earlierYears(inflow: DailySeries, origin: IsoDate): Earlier[] {
 }
 
 /**
+ * The climatology rung with each earlier year read at several starts around the calendar day. A
+ * dozen years give a dozen windows and a noisy median; the river a week either side is nearly the
+ * same season, so pooling is five times the sample. It is a member of the ensemble only: the
+ * climatology *rung* stays the plain calendar window, so the baseline to beat has not moved.
+ */
+export function pooledClimatology(inflow: DailySeries, origin: IsoDate, horizonDays: number, options: InflowOptions): number | null {
+  const pool: number[] = [];
+  let years = 0;
+  for (const { start } of earlierYears(inflow, origin)) {
+    const windows = options.seasonOffsets.flatMap((offset) => windowMean(inflow, addDays(start, offset), horizonDays) ?? []);
+    if (windows.length > 0) years++;
+    pool.push(...windows);
+  }
+  return years < options.minYears ? null : quantile(pool, 0.5);
+}
+
+/**
  * One rung at one origin. `inflow` must already stop at the origin; `precip`, when given, is the
  * plant's own centroid and is read only up to `origin − ERA5_LATENCY_DAYS`.
  */
@@ -152,13 +179,21 @@ export function predictInflow(
     const climatology = predictInflow("climatology", inflow, origin, horizonDays, options, precip);
     if (!analogue || !climatology) return null;
     const river = forecast ? forecast(origin, horizonDays, climatology.p50) : null;
-    const members = [analogue.p50, climatology.p50, ...(river !== null && Number.isFinite(river) ? [river] : [])];
+    const withForecast = river !== null && Number.isFinite(river);
+    // A member whose window has a gap sits out; the analogue and climatology rungs are always there.
+    const members = [
+      analogue.p50,
+      pooledClimatology(inflow, origin, horizonDays, options) ?? climatology.p50,
+      inflow.get(origin),
+      trailingMean(inflow, origin, options.recentDays),
+      withForecast ? river : null,
+    ].filter((value): value is number => value !== null && value !== undefined);
     return {
       p50: members.reduce((a, b) => a + b, 0) / members.length,
       members: analogue.members,
       years: analogue.years,
       rainConditioned: analogue.rainConditioned,
-      withForecast: members.length === 3,
+      withForecast,
     };
   }
   if (model === "persistence") {
@@ -309,7 +344,9 @@ export function backtestInflow(
         },
         rain: predictions[2]!.rainConditioned,
         withForecast: predictions[3]!.withForecast ?? false,
-        withoutForecast: predictions[3]!.withForecast ? (predictions[2]!.p50 + predictions[1]!.p50) / 2 : null,
+        withoutForecast: predictions[3]!.withForecast
+          ? (predictInflow("ensemble", cut, origin, h, options, cutPrecip, null)?.p50 ?? null)
+          : null,
       });
     }
   }

@@ -435,7 +435,7 @@ export function dayScoreNote(
 /**
  * Why an inflow horizon is or is not published, in the page's words and from the backtest's own
  * numbers — the document's `reason` is written in English, for the report. A horizon ships only
- * when the ensemble (analogue years averaged with the calendar's usual) beats both persistence and
+ * when the ensemble (analogue years, the calendar's usual and the recent flow, averaged) beats both persistence and
  * climatology; one that does not is named by
  * what it lost to.
  */
