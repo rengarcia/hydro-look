@@ -234,6 +234,35 @@ describe("fitHydro", () => {
     expect((farNormal - nearNormal) / nearNormal).toBeGreaterThan(0.1);
   });
 
+  it("averages in last week's share of demand, fading with the horizon", () => {
+    const origin = "2025-12-01";
+    const dry = days.map((d) => (d.date > addDays(origin, -7) && d.date <= origin ? { ...d, hydroGwh: d.hydroGwh * 0.5 } : d));
+    const demand = fitDemand(dry, origin, episodes)!;
+    const alone = fitHydro(dry, origin, demand, { ...DEFAULT_HYDRO, recent: null })!;
+    const both = fitHydro(dry, origin, demand, DEFAULT_HYDRO)!;
+    expect(alone.recentShare).toBeNull();
+    const lastWeek = dry.filter((d) => d.date > addDays(origin, -7) && d.date <= origin);
+    const share = lastWeek.reduce((a, d) => a + d.hydroGwh / demand.predict(d.date), 0) / lastWeek.length;
+    expect(both.recentShare).toBeCloseTo(share, 9);
+    for (const [ahead, weight] of [
+      [0, 0.5],
+      [90, 0.25],
+    ] as const) {
+      const date = addDays(origin, ahead);
+      expect(both.predict(date, 100)!).toBeCloseTo((1 - weight) * alone.predict(date, 100)! + weight * share * 100, 6);
+    }
+  });
+
+  it("falls back to the anomaly alone when too few of last week's days are usable", () => {
+    const origin = "2025-12-01";
+    const gappy = days.filter((d) => d.date <= addDays(origin, -4) || d.date > origin);
+    const demand = fitDemand(gappy, origin, episodes)!;
+    const fit = fitHydro(gappy, origin, demand, DEFAULT_HYDRO)!;
+    expect(fit.recentShare).toBeNull();
+    const date = addDays(origin, 14);
+    expect(fit.predict(date, 100)).toBe(fitHydro(gappy, origin, demand, { ...DEFAULT_HYDRO, recent: null })!.predict(date, 100));
+  });
+
   it("is unchanged by the demand anchor, which cancels between normalisation and projection", () => {
     const origin = "2025-12-01";
     const demand = fitDemand(days, origin, episodes)!;

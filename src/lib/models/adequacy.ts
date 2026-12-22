@@ -60,8 +60,9 @@ import { suppressed, type BalanceDay, type RationingEpisode } from "../features/
  *    two runs for origin 2026-09-21 that disagreed (`holgado` against `vigilancia`/`ajustado`)
  *    because the rule changed and the version did not. And the band's adaptive stretch
  *    (`BandMethod`), which brought coverage from 60–67% to within a few points of 80%.
+ * 3: the hydro term is averaged with last week's share of demand (`HydroOptions.recent`, 2026-12-22).
  */
-export const MODEL_VERSION = "2";
+export const MODEL_VERSION = "3";
 
 /* ------------------------------------------------------------------ rules */
 
@@ -327,6 +328,30 @@ export interface HydroOptions {
    * `Infinity` restores the undamped rung, which is how the report's comparison is produced.
    */
   anomalyHalfLifeDays: number;
+  /** Average the anomaly forecast with the last few days' share of demand; null leaves it out. */
+  recent: RecentShareOptions | null;
+}
+
+/**
+ * The second opinion on hydro: the share of demand it has met this past week, held.
+ *
+ * The anomaly forecast asks how wet the fortnight was *for the season* and lets that fade; this asks
+ * only what the fleet is doing now. They miss in different directions, and their average cuts the
+ * net requirement's error by about a tenth out to thirty days. The weight fades with the anomaly's
+ * own half-life, because at ninety days last week is no longer evidence and an unfaded share costs
+ * what it earned.
+ *
+ * The share is of the *fitted unsuppressed* demand, never of measured load. Outside an episode the
+ * two agree; inside one, load falls with hydro, the measured share holds up, and holding it would
+ * promise water that is not there (see the module's opening note).
+ */
+export interface RecentShareOptions {
+  days: number;
+  /** Fewest of those days that must be usable. */
+  minDays: number;
+  /** Weight at the origin, against the anomaly forecast. */
+  weight: number;
+  halfLifeDays: number;
 }
 
 export const DEFAULT_HYDRO: HydroOptions = {
@@ -334,6 +359,7 @@ export const DEFAULT_HYDRO: HydroOptions = {
   minSeasonSamples: 40,
   anomalyDays: 14,
   anomalyHalfLifeDays: 90,
+  recent: { days: 7, minDays: 4, weight: 0.5, halfLifeDays: 90 },
 };
 
 export interface HydroFit {
@@ -341,6 +367,8 @@ export interface HydroFit {
   climatology: Map<number, number>;
   /** Where the last `anomalyDays` sit against that climatology. 1.0 is a normal fortnight. */
   anomaly: number;
+  /** Hydro over fitted demand across the last `recent.days`; null when too few were usable. */
+  recentShare: number | null;
   days: number;
   predict(date: IsoDate, demand: number): number | null;
 }
@@ -389,9 +417,14 @@ export function fitHydro(
   if (!(meanExpected > 0)) return null;
   const anomaly = meanObserved / meanExpected;
 
+  const recent = options.recent;
+  const lately = recent ? Array.from({ length: recent.days }, (_, back) => normalised.get(addDays(origin, -back)) ?? []).flat() : [];
+  const recentShare = recent && lately.length >= recent.minDays ? lately.reduce((a, b) => a + b, 0) / lately.length : null;
+
   return {
     climatology,
     anomaly,
+    recentShare,
     days: normalised.size,
     predict(date: IsoDate, demandGwh: number): number | null {
       const norm = climatology.get(dayOfYear(date));
@@ -399,7 +432,10 @@ export function fitHydro(
       const ahead = Math.max(0, daysBetween(origin, date));
       const decayed =
         options.anomalyHalfLifeDays === Infinity ? anomaly : 1 + (anomaly - 1) * Math.pow(2, -ahead / options.anomalyHalfLifeDays);
-      return norm * decayed * demandGwh;
+      const share = norm * decayed;
+      if (!recent || recentShare === null) return share * demandGwh;
+      const weight = recent.weight * Math.pow(2, -ahead / recent.halfLifeDays);
+      return ((1 - weight) * share + weight * recentShare) * demandGwh;
     },
   };
 }

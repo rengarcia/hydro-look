@@ -40,9 +40,12 @@ export function renderInflowReport(inputs: InflowReportInputs): string {
       `first keeps the ${options.rainKeepShare * 100}% of years whose ${options.rainDays} days of rain before the origin were nearest today's.`,
   );
   lines.push(
-    "- **ensemble**, the published rung since 2026-09-25, is the mean of the analogue and climatology rungs — and of a " +
-      "short-range river forecast's anomaly where one is supplied. The two rungs err in different directions, and their " +
-      "average beat the analogue alone at every plant and both horizons (`data/reports/geoglows-experiment.md`)." +
+    "- **ensemble**, the published rung since 2026-09-25, is the mean of four guesses that remember today's river for " +
+      `different lengths of time: persistence, the analogue rung, the trailing ${options.recentDays}-day mean, and climatology pooled ` +
+      `over starts ${options.seasonOffsets.join(", ")} days from the calendar day — and of a short-range river forecast's anomaly where ` +
+      "one is supplied. Until 2026-12-22 it was the analogue and climatology rungs alone. The other members were chosen on " +
+      "origins before 2023 and then scored on the origins since, where they cut the error by about 12% at 7 days and 10% at 14, " +
+      "at every plant." +
       (inputs.backtests.some((b) => b.forecastShare > 0)
         ? ` A river forecast was a member in ${inputs.backtests.map((b) => `${b.site} ${(b.forecastShare * 100).toFixed(0)}%`).join(", ")} of the scored cases.`
         : " No river forecast is a member yet."),
@@ -90,7 +93,7 @@ export function renderInflowReport(inputs: InflowReportInputs): string {
     lines.push("");
     lines.push(
       "At the plants where GEOGLOWS' forecast earned a place (Agoyán, Manduriacu, Minas San Francisco; " +
-        "`src/lib/features/geoglows.ts`), it is the ensemble's third member on every origin whose next day's issue is stored " +
+        "`src/lib/features/geoglows.ts`), it is the ensemble's fifth member on every origin whose next day's issue is stored " +
         "(from 2024-07-01) and whose horizon it reaches (ten days). On those cases the ensemble with and without it:",
     );
     lines.push("");

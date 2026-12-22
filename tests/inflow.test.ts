@@ -8,7 +8,9 @@ import {
   DEFAULT_INFLOW,
   inflowEntry,
   inflowOrigins,
+  pooledClimatology,
   predictInflow,
+  trailingMean,
   PUBLISHED_INFLOW_MODEL,
   windowMean,
 } from "../src/lib/models/inflow.ts";
@@ -71,18 +73,35 @@ describe("the ensemble rung", () => {
   const inflow = river(8);
   const cut = new Map([...inflow].filter(([date]) => date <= "2018-06-01"));
   const analogue = predictInflow("analogue", cut, "2018-06-01", 7)!.p50;
-  const climatology = predictInflow("climatology", cut, "2018-06-01", 7)!.p50;
+  const pooled = pooledClimatology(cut, "2018-06-01", 7, DEFAULT_INFLOW)!;
+  const today = cut.get("2018-06-01")!;
+  const month = trailingMean(cut, "2018-06-01", 30)!;
 
-  it("is the mean of the analogue and climatology rungs", () => {
+  it("is the mean of the analogue rung, pooled climatology, today's flow and the last month's", () => {
     const p = predictInflow("ensemble", cut, "2018-06-01", 7)!;
-    expect(p.p50).toBeCloseTo((analogue + climatology) / 2, 9);
+    expect(p.p50).toBeCloseTo((analogue + pooled + today + month) / 4, 9);
     expect(p.withForecast).toBe(false);
   });
 
-  it("takes a river forecast as a third member where one is issued, and only for its own origin", () => {
+  it("pools each earlier year over the neighbouring weeks, and needs enough years to do it", () => {
+    const windows = [2012, 2013, 2014, 2015, 2016, 2017].flatMap((y) =>
+      [-14, -7, 0, 7, 14].map((offset) => windowMean(inflow, addDays(`${y}-06-01`, offset), 7)!),
+    );
+    windows.sort((a, b) => a - b);
+    expect(pooled).toBeCloseTo((windows[14]! + windows[15]!) / 2, 9);
+    expect(pooledClimatology(cut, "2018-06-01", 7, { ...DEFAULT_INFLOW, minYears: 7 })).toBeNull();
+  });
+
+  it("leaves out a member whose window has a gap instead of refusing to forecast", () => {
+    const holed = new Map(cut);
+    holed.delete("2018-05-10");
+    expect(predictInflow("ensemble", holed, "2018-06-01", 7)!.p50).toBeCloseTo((analogue + pooled + today) / 3, 9);
+  });
+
+  it("takes a river forecast as one more member where one is issued, and only for its own origin", () => {
     const forecast = (origin: string, h: number) => (origin === "2018-06-01" && h === 7 ? 999 : null);
     const p = predictInflow("ensemble", cut, "2018-06-01", 7, DEFAULT_INFLOW, null, forecast)!;
-    expect(p.p50).toBeCloseTo((analogue + climatology + 999) / 3, 9);
+    expect(p.p50).toBeCloseTo((analogue + pooled + today + month + 999) / 5, 9);
     expect(p.withForecast).toBe(true);
     expect(predictInflow("ensemble", cut, "2018-06-01", 14, DEFAULT_INFLOW, null, forecast)!.withForecast).toBe(false);
   });
