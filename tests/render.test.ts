@@ -313,14 +313,13 @@ describe("the additive blocks, rendered", () => {
   it("on a plant's page, lists every inflow horizon with its backtest, and why the unpublished ones are not", () => {
     // Since the ensemble every horizon of every plant ships, so the withheld case is built from a
     // real plant by withholding its last horizon, as the forecast script would with a losing backtest.
-    const live = liveForecast.inflow_forecasts!.plants.find(
-      (p) => p.horizons.length >= 2 && p.horizons.some((h) => h.with_river_forecast),
-    )!;
+    // GEOGLOWS is a member only on days its issue has arrived, so the flag is set here, not looked for.
+    const live = liveForecast.inflow_forecasts!.plants.find((p) => p.horizons.length >= 2 && p.horizons[0]!.published)!;
     const last = live.horizons.at(-1)!;
     const plant = {
       ...live,
       horizons: [
-        ...live.horizons.slice(0, -1),
+        ...live.horizons.slice(0, -1).map((h) => ({ ...h, with_river_forecast: true })),
         {
           horizon_days: last.horizon_days,
           published: false,
