@@ -1,6 +1,6 @@
 # Energy adequacy — what the model is, and what it was measured at
 
-Generated 2026-12-22T07:19:52Z from 3812 usable national-balance days, 2016-05-01 → 2026-12-20. Origin 2026-12-20.
+Generated 2026-12-22T19:43:15Z from 3813 usable national-balance days, 2016-05-01 → 2026-12-21. Origin 2026-12-21.
 
 This is section 7's target 3: expected deficit in GWh per day over the horizon, and the risk
 tiers read off it. It is the number the site's adequacy tile shows, and the `risk_tier` the
@@ -35,7 +35,7 @@ and in each case the obvious quantity is wrong:
 
 ## Which days the model is allowed to see
 
-3812 of 3869 balance days are usable (98.53%).
+3813 of 3870 balance days are usable (98.53%).
 
 `parse/smec.ts` already rejects pages served before their metering arrived, by requiring
 distribution demand to be at least 20% of generation. That gate is one-sided: it catches a
@@ -102,7 +102,7 @@ cuts.
 | 60 d | 67 | 2.10 | -0.56 | 2.19 | 4.3% |
 | 90 d | 57 | 2.29 | -0.55 | 2.34 | 1.9% |
 
-Growth fitted at the live origin: 5.96% a year, over 1158 unsuppressed days, anchored on the last 14 of them at a factor of 1.0849.
+Growth fitted at the live origin: 5.96% a year, over 1157 unsuppressed days, anchored on the last 14 of them at a factor of 1.0848.
 
 **This rung does not beat the baseline, and the comparison is not the point.** Over a window
 mean a trailing 28-day mean is a very strong predictor of load — load is that persistent at
@@ -122,20 +122,28 @@ trend fitted over four years can sit two or three GWh from where demand actually
 
 | Horizon | n | MAE GWh/day | Bias | Persistence MAE | Skill vs persistence |
 |---|---:|---:|---:|---:|---:|
-| 7 d | 87 | 3.79 | +0.82 | 4.26 | 11.1% |
-| 14 d | 84 | 3.86 | +0.40 | 4.31 | 10.6% |
-| 30 d | 77 | 4.60 | -0.15 | 4.76 | 3.5% |
-| 60 d | 67 | 5.43 | -0.42 | 5.77 | 5.9% |
-| 90 d | 57 | 5.75 | -0.80 | 6.36 | 9.7% |
+| 7 d | 87 | 3.61 | +0.68 | 4.26 | 15.2% |
+| 14 d | 84 | 3.63 | +0.35 | 4.31 | 15.9% |
+| 30 d | 77 | 4.21 | -0.12 | 4.76 | 11.6% |
+| 60 d | 67 | 5.27 | -0.29 | 5.77 | 8.6% |
+| 90 d | 57 | 5.76 | -0.56 | 6.36 | 9.5% |
 
 This is the weak term and the report says so rather than burying it. Against a trailing
-28-day mean the model is 11.1% better at 7 days and 9.7% at 90, with a flat spot at 30 — which is to say that the
+28-day mean the model is 15.2% better at 7 days and 9.5% at 90 — which is to say that the
 gain over assuming the last month repeats is real but small, and the adequacy number leans on
 the demand model and the ceilings at least as much as on any skill in forecasting water. An
 earlier iteration of this rung was scored with the *realised* load handed to it rather than
 the forecast one and read 28% at 7 days and 24% at 90. That number was borrowed from knowing
-the future demand; it is recorded here because the gap between it and the 9% above is exactly
-the trap that component-wise evaluation sets.
+the future demand; it is recorded here because the gap between it and the 9% the same rung scored
+on forecast demand is exactly the trap that component-wise evaluation sets.
+
+Since version 3 the term is the average of two forecasts: the seasonal anomaly, fading, and the
+share of fitted demand that hydro met over the last week, held with a weight that starts at a half
+and fades on the same 90-day half-life. On the 100 origins to 2026-10-01 that took the net
+requirement's error from 3.06 to 2.81 GWh/day at 7 days, 3.74 to 3.37 at 30 and 4.86 to 4.80 at 90,
+and it did not meet the ladder's rule outright: at 30 days the requirement's band covered 75%
+where it had covered 78% (two origins of 65), and hydro alone was 0.01 GWh/day worse at 90. Inside
+all three closed rationing episodes, where hydro is still metered, it over-promised less water.
 
 This term at seven days is also §7's target 4, national hydro generation a week out, so it
 carries a band of its own, calibrated the same way as the requirement's: residual quantiles
@@ -143,10 +151,10 @@ from strictly earlier origins, clamped to contain their centre. Coverage of that
 
 | Horizon | Origins with a band | Coverage |
 |---|---:|---:|
-| 7 d | 75 | 76% |
-| 14 d | 72 | 79% |
-| 30 d | 65 | 75% |
-| 60 d | 55 | 76% |
+| 7 d | 75 | 77% |
+| 14 d | 72 | 76% |
+| 30 d | 65 | 72% |
+| 60 d | 55 | 75% |
 | 90 d | 45 | 69% |
 
 Rungs that lost, scored on the same origins, the same window-mean target and the same
@@ -154,7 +162,7 @@ exclusion of suppressed days as the shipped one:
 
 | Rung | 7 d | 30 d | 90 d | Bias at 90 d |
 |---|---:|---:|---:|---:|
-| Shipped (normalised by the demand trend) | +9% | +0% | +8% | −1.0 |
+| Seasonal anomaly alone, normalised by the demand trend (shipped until version 3) | +9% | +0% | +8% | −1.0 |
 | Share of *measured* load, persisted | +1% | −2% | −3% | −0.7 |
 | Analogue years scaled by a 3-year capability maximum | −117% | −97% | −65% | −9.3 |
 | Analogue years matched on Mazar's level tercile | −108% | −90% | +4% | −6.0 |
@@ -176,11 +184,11 @@ reason it was tried — is among them.
 
 | Horizon | n | MAE GWh/day | Bias | Persistence MAE | Skill vs persistence |
 |---|---:|---:|---:|---:|---:|
-| 7 d | 87 | 3.06 | -0.80 | 3.57 | 14.4% |
-| 14 d | 84 | 3.36 | -0.65 | 3.77 | 10.9% |
-| 30 d | 77 | 3.74 | -0.31 | 4.11 | 9.1% |
-| 60 d | 67 | 4.62 | -0.14 | 5.05 | 8.4% |
-| 90 d | 57 | 4.86 | +0.24 | 5.41 | 10.2% |
+| 7 d | 87 | 2.81 | -0.66 | 3.57 | 21.2% |
+| 14 d | 84 | 3.02 | -0.59 | 3.77 | 19.9% |
+| 30 d | 77 | 3.37 | -0.33 | 4.11 | 18.0% |
+| 60 d | 67 | 4.42 | -0.27 | 5.05 | 12.4% |
+| 90 d | 57 | 4.80 | +0.01 | 5.41 | 11.3% |
 
 This is the quantity the band is calibrated on, because it is the one the deficit is a fixed
 shift of, and because it is observable on every unsuppressed day — unlike the deficit itself.
@@ -188,9 +196,9 @@ Coverage of the published p10–p90:
 
 | Horizon | Origins with a band | Coverage |
 |---|---:|---:|
-| 7 d | 75 | 80% |
+| 7 d | 75 | 81% |
 | 14 d | 72 | 82% |
-| 30 d | 65 | 78% |
+| 30 d | 65 | 75% |
 | 60 d | 55 | 76% |
 | 90 d | 45 | 69% |
 
@@ -198,7 +206,7 @@ Against a nominal 80%. Version 1 took the 10th and 90th percentile of every earl
 and covered 60–67%, falling with the horizon, because the residual distribution is not
 stationary — the fleet that produced the errors of 2019 is not the fleet of 2026. Since version
 2 those quantiles are stretched, per horizon, by the smallest factor at which the bands already
-issued at earlier origins would have covered 80%; at the live origin the stretch is ×1.50 at 7 d, ×1.50 at 14 d, ×1.60 at 30 d, ×1.35 at 60 d, ×1.35 at 90 d.
+issued at earlier origins would have covered 80%; at the live origin the stretch is ×1.60 at 7 d, ×1.45 at 14 d, ×1.35 at 30 d, ×1.35 at 60 d, ×1.40 at 90 d.
 The longest horizon is calibrated from the fewest origins (45 at ninety days) and
 is the one to read with care. Every method tried is compared under §5.5 below.
 
@@ -223,7 +231,7 @@ interconnection is firm is invited to look at the stressed column before believi
 
 ### When the central case stops assuming the interconnection
 
-At this origin the interconnection is treated as **cut**: imports averaged 0.13 GWh/day over the last 14 usable days while thermal ran at 26.49, so the central case assumes 0.13 GWh/day of imports.
+At this origin the interconnection is treated as **cut**: imports averaged 0.13 GWh/day over the last 14 usable days while thermal ran at 26.69, so the central case assumes 0.13 GWh/day of imports.
 
 The rule: 14 days of imports below 1 GWh/day *while* thermal runs at 70% or more of its ceiling means the imports are not arriving rather than
 not wanted, and the central case then uses what is arriving, held for the horizon. Low imports
@@ -245,9 +253,9 @@ Published in `adequacy.json` as `import_sensitivity`; the central case above is 
 
 | Imports | GWh/day | 7 d | 14 d | 30 d | 60 d | 90 d | Worst tier |
 |---|---:|---|---|---|---|---|---|
-| demonstrated ceiling | 10.78 | -16.71 `holgado` | -17.46 `holgado` | -18.12 `holgado` | -19.07 `holgado` | -19.50 `holgado` | `holgado` (7 d) |
-| stressed (2024) | 0.12 | -6.05 `vigilancia` | -6.80 `vigilancia` | -7.47 `vigilancia` | -8.41 `vigilancia` | -8.84 `holgado` | `vigilancia` (7 d) |
-| current regime (trailing) | 0.13 | -6.06 `vigilancia` | -6.82 `vigilancia` | -7.48 `vigilancia` | -8.42 `vigilancia` | -8.86 `holgado` | `vigilancia` (7 d) |
+| demonstrated ceiling | 10.78 | -16.15 `holgado` | -16.40 `holgado` | -16.53 `holgado` | -17.04 `holgado` | -17.45 `holgado` | `holgado` (7 d) |
+| stressed (2024) | 0.12 | -5.49 `vigilancia` | -5.75 `vigilancia` | -5.88 `vigilancia` | -6.38 `vigilancia` | -6.80 `vigilancia` | `vigilancia` (7 d) |
+| current regime (trailing) | 0.13 | -5.51 `vigilancia` | -5.76 `vigilancia` | -5.89 `vigilancia` | -6.39 `vigilancia` | -6.81 `vigilancia` | `vigilancia` (7 d) |
 
 Deficit in GWh/day, positive meaning short. The spread between the rows is the part of the tier that rests on
 Colombia rather than on water.
@@ -264,7 +272,7 @@ identity is right, that gap and the computed deficit should be about the same si
 | 2023-10-27 → 2023-12-17 | 52 | 87.95 | 85.31 | 2.64 | 54.00 | 6.654 | 0.34 | -3.79 |
 | 2024-04-15 → 2024-04-30 | 16 | 97.96 | 83.96 | 14.00 | 63.30 | 0.401 | 7.29 | -3.09 |
 | 2024-09-23 → 2024-12-19 | 88 | 88.70 | 68.16 | 20.53 | 40.39 | 4.150 | 17.19 | 10.56 |
-| 2026-09-22 → 2026-12-20 | 88 | 109.52 | 103.67 | 5.86 | 77.86 | 0.222 | 4.48 | -6.08 |
+| 2026-09-22 → 2026-12-21 | 89 | 109.52 | 103.82 | 5.70 | 77.99 | 0.221 | 4.35 | -6.21 |
 
 All figures GWh/day. **Suppression** and **implied deficit** are the two columns to compare:
 they are computed from different sides of the identity and agreeing is the whole test.
@@ -291,13 +299,13 @@ dispatch and starts being visible to consumers.
 
 | Tier at a 30-day horizon | Origins | Rationing began or ran within 30 days |
 |---|---:|---:|
-| `holgado` | 88 | 2 |
-| `vigilancia` | 8 | 4 |
-| `ajustado` | 3 | 3 |
+| `holgado` | 89 | 3 |
+| `vigilancia` | 6 | 3 |
+| `ajustado` | 4 | 3 |
 | `deficit` | 3 | 3 |
 
-Over 102 monthly origins, 12 were followed by rationing inside thirty days and 6 were flagged `ajustado` or `deficit`. 6 of those 6 were followed by rationing —
-so of the origins this model flagged, 100% preceded cuts, and of the origins that preceded cuts it flagged 50%. It does not cry wolf and it misses most
+Over 102 monthly origins, 12 were followed by rationing inside thirty days and 7 were flagged `ajustado` or `deficit`. 6 of those 7 were followed by rationing —
+so of the origins this model flagged, 86% preceded cuts, and of the origins that preceded cuts it flagged 50%. It does not cry wolf and it misses most
 of the wolves, which is the shape you would expect from a model whose weakest term is the
 one that decides how much water there is.
 
@@ -310,24 +318,24 @@ Version 1 pooled every earlier origin's residual and covered 60–67% against a 
 
 | Method | Component | 7 d | 14 d | 30 d | 60 d | 90 d | Nearer 80% everywhere | Worst distance from 80% |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| pooled p10–p90 (version 1) | requirement | 67% | 65% | 68% | 64% | 60% | no | 22 |
-| pooled p10–p90 (version 1) | hydro | 72% | 69% | 60% | 65% | 58% | no | 22 |
-| last 24 origins | requirement | 65% | 69% | 71% | 75% | 69% | no | 20 |
-| last 24 origins | hydro | 71% | 71% | 68% | 69% | 60% | no | 20 |
-| last 36 origins | requirement | 67% | 68% | 68% | 69% | 64% | no | 22 |
-| last 36 origins | hydro | 73% | 72% | 62% | 71% | 58% | no | 22 |
-| pooled p5–p95 | requirement | 83% | 81% | 82% | 80% | 73% | yes | 18 |
-| pooled p5–p95 | hydro | 85% | 83% | 77% | 76% | 62% | yes | 18 |
-| pooled, adaptive stretch **(shipped)** | requirement | 80% | 82% | 78% | 76% | 69% | yes | 11 |
-| pooled, adaptive stretch **(shipped)** | hydro | 76% | 79% | 75% | 76% | 69% | yes | 11 |
-| last 36 origins, adaptive stretch | requirement | 83% | 81% | 77% | 76% | 69% | yes | 11 |
-| last 36 origins, adaptive stretch | hydro | 77% | 82% | 78% | 76% | 69% | yes | 11 |
+| pooled p10–p90 (version 1) | requirement | 65% | 69% | 72% | 76% | 62% | no | 22 |
+| pooled p10–p90 (version 1) | hydro | 68% | 69% | 65% | 65% | 58% | no | 22 |
+| last 24 origins | requirement | 65% | 65% | 66% | 78% | 67% | no | 18 |
+| last 24 origins | hydro | 68% | 69% | 66% | 71% | 62% | no | 18 |
+| last 36 origins | requirement | 67% | 69% | 69% | 76% | 64% | no | 22 |
+| last 36 origins | hydro | 68% | 71% | 65% | 69% | 58% | no | 22 |
+| pooled p5–p95 | requirement | 83% | 81% | 80% | 80% | 76% | yes | 13 |
+| pooled p5–p95 | hydro | 84% | 82% | 80% | 76% | 67% | yes | 13 |
+| pooled, adaptive stretch **(shipped)** | requirement | 81% | 82% | 75% | 76% | 69% | no | 11 |
+| pooled, adaptive stretch **(shipped)** | hydro | 77% | 76% | 72% | 75% | 69% | no | 11 |
+| last 36 origins, adaptive stretch | requirement | 80% | 83% | 77% | 78% | 67% | yes | 13 |
+| last 36 origins, adaptive stretch | hydro | 75% | 79% | 78% | 76% | 69% | yes | 13 |
 
-Among the methods nearer 80% everywhere, the one shipped is the one whose worst horizon is nearest 80%, the simpler on a tie.
+**The shipped method does not meet that rule on today's data:** at some horizon version 1's band is as near 80% or nearer.
 
 **Shipped: pooled, adaptive stretch** — worst horizon 11 points from 80%. It is the published band from model version 2. The longest horizon rests on the fewest origins, and the stretch can only learn from bands already issued, so that is the horizon to read with care.
 
-Recorded negatives (not nearer 80% than version 1 at every horizon): last 24 origins; last 36 origins. Nearer 80% everywhere but not shipped: pooled p5–p95 (worst 18 points); last 36 origins, adaptive stretch (worst 11 points).
+Recorded negatives (not nearer 80% than version 1 at every horizon): last 24 origins; last 36 origins; pooled, adaptive stretch. Nearer 80% everywhere but not shipped: pooled p5–p95 (worst 13 points); last 36 origins, adaptive stretch (worst 13 points).
 
 ## ONI as a covariate for the hydro term (§5.5)
 
@@ -335,11 +343,11 @@ ONI had only been tried as an analogue filter, where it was worse. Here it is a 
 
 | Horizon | Origins | Hydro MAE, shipped | With ONI |
 |---|---:|---:|---:|
-| 7 d | 75 | 3.93 | 4.15 |
-| 14 d | 72 | 4.08 | 4.29 |
-| 30 d | 65 | 4.89 | 4.82 |
-| 60 d | 54 | 5.84 | 6.28 |
-| 90 d | 44 | 6.48 | 7.20 |
+| 7 d | 75 | 3.74 | 3.95 |
+| 14 d | 72 | 3.82 | 4.08 |
+| 30 d | 65 | 4.46 | 4.48 |
+| 60 d | 54 | 5.67 | 6.07 |
+| 90 d | 44 | 6.52 | 7.34 |
 
 **Negative: not better at every horizon.** ENSO's grip on the national hydro anomaly, read two months stale, is too loose to beat the fitted anomaly and its decay; it stays out. The same covariate was offered to the export-availability model below, for Colombian storage.
 
