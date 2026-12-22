@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-22T02:29:15Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 467 origins scored per horizon, 415 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-22T07:19:04Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 468 origins scored per horizon, 416 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4475 days, 2014-09-20 → 2026-12-20.
+Level history: 4476 days, 2014-09-20 → 2026-12-21.
 
 ## Verdict
 
@@ -10,24 +10,24 @@ Level history: 4475 days, 2014-09-20 → 2026-12-20.
 
 It is not the only rung that beats persistence — M1-climatological-drift, M2-seasonal-anomaly-decay do too at the long horizons — but it is chosen because none of them is as good across the horizons (M1-climatological-drift is closer at 7 d, and further off everywhere else), and because its state is interpretable: a storage curve, a release rule and a set of named analogue years, each of which can be inspected and argued with.
 
-**14 and 30 days publish M4-blend-m3-direct; every other horizon publishes M3-water-balance.** The ladder's rule ships a rung where it beats the one before it — a lower MAE and a band no worse calibrated — and the M4 backtest below shows M4-blend-m3-direct doing that there: at 14 days, MAE 3.08 m against 3.37 m, 8.0% better than persistence, band coverage 80.0% against 80.2%, paired difference −0.29 m with a 90% interval of [−0.40, −0.19]; at 30 days, MAE 5.14 m against 5.39 m, 11.7% better than persistence, band coverage 75.9% against 74.7%, paired difference −0.25 m with a 90% interval of [−0.46, −0.04]. It is a candidate at 7 days too, and does not publish there: in the M4 snapshot M4-blend-m3-direct does not beat M3-water-balance at 7 d under the ladder rule (its MAE is lower, 1.82 m against 2.08 m, but its band covers 77.8% against 79.8%, further from the nominal 80%). So `forecast.json` publishes its median at 14 and 30 days, banded by its own out-of-sample residuals from that same run, and names the model on the row; the other horizons, the three named scenarios and days-to-threshold stay M3-water-balance, which alone simulates a daily path. If the M4 snapshot stops covering the ladder's origins, the daily run falls back to M3-water-balance everywhere and says so.
+**30 days publishes M4-blend-m3-direct; every other horizon publishes M3-water-balance.** The ladder's rule ships a rung where it beats the one before it — a lower MAE and a band no worse calibrated — and the M4 backtest below shows M4-blend-m3-direct doing that there: at 30 days, MAE 5.13 m against 5.39 m, 11.7% better than persistence, band coverage 76.2% against 75.0%, paired difference −0.26 m with a 90% interval of [−0.47, −0.05]. It is a candidate at 7 and 14 days too, and does not publish there: 7 d: in the M4 snapshot M4-blend-m3-direct does not beat M3-water-balance at 7 d under the ladder rule (its MAE is lower, 1.84 m against 2.10 m, but its band covers 77.6% against 79.6%, further from the nominal 80%). 14 d: in the M4 snapshot M4-blend-m3-direct does not beat M3-water-balance at 14 d under the ladder rule (its MAE is lower, 3.12 m against 3.41 m, but its band covers 79.8% against 80.0%, further from the nominal 80%). So `forecast.json` publishes its median at 30 days, banded by its own out-of-sample residuals from that same run, and names the model on the row; the other horizons, the three named scenarios and days-to-threshold stay M3-water-balance, which alone simulates a daily path. If the M4 snapshot stops covering the ladder's origins, the daily run falls back to M3-water-balance everywhere and says so.
 
-**M4 (gradient-boosted quantile trees) was run on the same backtest** (`npm run backtest:m4`, 462 origins). It beats M3-water-balance only in places — M4-gbm-direct at 30 d, M4-gbm-m3-residual at 14 d, M4-gbm-m3-residual at 30 d, M4-blend-m3-direct at 14 d, M4-blend-m3-direct at 30 d — and nowhere across all horizons, so M3 ships everywhere except 14 and 30 days, where M4-blend-m3-direct does (above).
+**M4 (gradient-boosted quantile trees) was run on the same backtest** (`npm run backtest:m4`, 468 origins). It beats M3-water-balance only in places — M4-gbm-direct at 30 d, M4-gbm-direct-m3 at 30 d, M4-gbm-m3-residual at 30 d, M4-blend-m3-direct at 30 d — and nowhere across all horizons, so M3 ships everywhere except 30 days, where M4-blend-m3-direct does (above).
 
 ## Mean absolute error, metres
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 2.039 | 3.392 | 5.807 | 9.281 | 11.398 |
-| M1-climatological-drift | 2.093 | 3.479 | 5.960 | 9.648 | 11.200 |
-| M2-seasonal-anomaly-decay | 2.424 | 3.970 | 6.329 | 7.771 | 7.759 |
-| M3-water-balance | 2.103 | 3.411 | 5.387 | 7.213 | 7.512 |
-| M4-gbm-direct | 1.780 | 3.215 | 5.366 | 8.002 | 8.884 |
-| M4-gbm-direct-m3 | 1.776 | 3.265 | 5.402 | 7.963 | 9.062 |
-| M4-gbm-m3-residual | 1.811 | 3.307 | 5.324 | 7.865 | 8.498 |
-| M4-blend-m3-direct | 1.824 | 3.080 | 5.136 | 7.356 | 7.974 |
+| M0-persistence | 2.036 | 3.398 | 5.807 | 9.281 | 11.398 |
+| M1-climatological-drift | 2.090 | 3.486 | 5.960 | 9.648 | 11.200 |
+| M2-seasonal-anomaly-decay | 2.419 | 3.973 | 6.329 | 7.771 | 7.759 |
+| M3-water-balance | 2.099 | 3.407 | 5.387 | 7.213 | 7.512 |
+| M4-gbm-direct | 1.797 | 3.261 | 5.348 | 7.988 | 8.895 |
+| M4-gbm-direct-m3 | 1.795 | 3.310 | 5.376 | 7.964 | 9.087 |
+| M4-gbm-m3-residual | 1.823 | 3.350 | 5.317 | 7.896 | 8.540 |
+| M4-blend-m3-direct | 1.843 | 3.124 | 5.128 | 7.362 | 8.001 |
 
-The M4 rows come from `npm run backtest:m4` (run 2026-11-17T03:47:38Z), which refits them at the first 462 of these origins (the newest 5 are not in its rows yet; it is rerun once it is more than 35 days behind) through the same harness; they are rendered from its committed snapshot because refitting about 20,800 boosted models does not belong in the daily run. See [M4](#m4--gradient-boosted-quantile-trees) below.
+The M4 rows come from `npm run backtest:m4` (run 2026-12-22T07:19:03Z), which refits them at the same 468 origins through the same harness; they are rendered from its committed snapshot because refitting about 21,100 boosted models does not belong in the daily run. See [M4](#m4--gradient-boosted-quantile-trees) below.
 
 ## Skill against persistence (1 − MAE/MAE₀)
 
@@ -35,12 +35,12 @@ The M4 rows come from `npm run backtest:m4` (run 2026-11-17T03:47:38Z), which re
 |---|---|---|---|---|---|
 | M0-persistence | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
 | M1-climatological-drift | -2.6% | -2.6% | -2.6% | -4.0% | 1.7% |
-| M2-seasonal-anomaly-decay | -18.9% | -17.0% | -9.0% | 16.3% | 31.9% |
-| M3-water-balance | -3.1% | -0.6% | 7.2% | 22.3% | 34.1% |
-| M4-gbm-direct | 11.4% | 4.0% | 7.8% | 13.6% | 21.3% |
-| M4-gbm-direct-m3 | 11.6% | 2.5% | 7.2% | 14.0% | 19.8% |
-| M4-gbm-m3-residual | 9.8% | 1.2% | 8.5% | 15.0% | 24.8% |
-| M4-blend-m3-direct | 9.2% | 8.0% | 11.7% | 20.5% | 29.4% |
+| M2-seasonal-anomaly-decay | -18.8% | -16.9% | -9.0% | 16.3% | 31.9% |
+| M3-water-balance | -3.1% | -0.3% | 7.2% | 22.3% | 34.1% |
+| M4-gbm-direct | 11.7% | 4.1% | 7.9% | 13.9% | 22.0% |
+| M4-gbm-direct-m3 | 11.8% | 2.6% | 7.4% | 14.2% | 20.3% |
+| M4-gbm-m3-residual | 10.5% | 1.4% | 8.5% | 14.9% | 25.1% |
+| M4-blend-m3-direct | 9.5% | 8.1% | 11.7% | 20.7% | 29.8% |
 
 Section 7 expected climatological drift to improve on persistence. It does not, at any horizon: a reservoir level is the running total of an operating decision, and last week's decision is a better guide to next week's than the average of six Septembers is. That is recorded here as a measurement, not repaired by tuning.
 
@@ -48,27 +48,27 @@ Section 7 expected climatological drift to improve on persistence. It does not, 
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 75.9% | 77.1% | 73.1% | 73.0% | 70.5% |
-| M1-climatological-drift | 77.1% | 77.5% | 76.5% | 73.8% | 73.5% |
-| M2-seasonal-anomaly-decay | 74.7% | 75.6% | 72.3% | 71.6% | 73.0% |
-| M3-water-balance | 79.5% | 80.0% | 75.0% | 76.0% | 70.8% |
-| M4-gbm-direct | 77.1% | 80.4% | 76.9% | 73.4% | 70.9% |
-| M4-gbm-direct-m3 | 76.8% | 79.7% | 77.4% | 74.7% | 70.4% |
-| M4-gbm-m3-residual | 79.5% | 80.0% | 78.9% | 73.0% | 63.4% |
-| M4-blend-m3-direct | 77.8% | 80.0% | 75.9% | 76.4% | 70.9% |
+| M0-persistence | 76.0% | 76.9% | 73.1% | 73.0% | 70.5% |
+| M1-climatological-drift | 77.2% | 77.6% | 76.5% | 73.8% | 73.5% |
+| M2-seasonal-anomaly-decay | 74.8% | 75.4% | 72.3% | 71.6% | 73.0% |
+| M3-water-balance | 79.6% | 80.0% | 75.0% | 76.0% | 70.8% |
+| M4-gbm-direct | 76.7% | 79.8% | 77.2% | 73.8% | 71.3% |
+| M4-gbm-direct-m3 | 76.4% | 79.3% | 77.7% | 74.5% | 70.5% |
+| M4-gbm-m3-residual | 79.3% | 79.5% | 79.1% | 72.3% | 63.4% |
+| M4-blend-m3-direct | 77.6% | 79.8% | 76.2% | 76.7% | 71.0% |
 
 Against the model's own ensemble, uncalibrated:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | M0-persistence | — | — | — | — | — |
-| M1-climatological-drift | 69.4% | 66.5% | 62.7% | 61.1% | 59.0% |
+| M1-climatological-drift | 69.4% | 66.4% | 62.7% | 61.1% | 59.0% |
 | M2-seasonal-anomaly-decay | — | — | — | — | — |
-| M3-water-balance | 64.2% | 63.1% | 58.2% | 51.5% | 51.5% |
-| M4-gbm-direct | 69.7% | 62.9% | 51.4% | 42.4% | 40.4% |
-| M4-gbm-direct-m3 | 66.7% | 64.0% | 53.8% | 42.4% | 38.8% |
-| M4-gbm-m3-residual | 68.2% | 63.8% | 55.3% | 42.2% | 35.5% |
-| M4-blend-m3-direct | 69.3% | 66.2% | 57.3% | 48.6% | 46.1% |
+| M3-water-balance | 64.3% | 63.2% | 58.2% | 51.5% | 51.5% |
+| M4-gbm-direct | 69.7% | 62.7% | 51.7% | 42.4% | 40.4% |
+| M4-gbm-direct-m3 | 66.7% | 63.4% | 54.1% | 42.4% | 38.8% |
+| M4-gbm-m3-residual | 68.4% | 63.6% | 55.6% | 42.4% | 35.7% |
+| M4-blend-m3-direct | 69.0% | 66.0% | 57.5% | 48.5% | 46.1% |
 
 The gap between the two tables is the reason the published band is not the ensemble. An ensemble over analogue inflow years knows only what the weather might do; it does not know that the rule curve is an average of several operating regimes, or that the operator can change their mind. Widening by the model's own out-of-sample residuals is what brings coverage back to what it claims.
 
@@ -76,31 +76,31 @@ The gap between the two tables is the reason the published band is not the ensem
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 0.725 | 1.211 | 2.075 | 3.225 | 3.932 |
-| M1-climatological-drift | 0.730 | 1.216 | 2.069 | 3.255 | 3.741 |
-| M2-seasonal-anomaly-decay | 0.840 | 1.406 | 2.212 | 2.764 | 2.752 |
-| M3-water-balance | 0.724 | 1.189 | 1.858 | 2.456 | 2.624 |
-| M4-gbm-direct | 0.630 | 1.129 | 1.861 | 2.661 | 3.092 |
-| M4-gbm-direct-m3 | 0.625 | 1.131 | 1.874 | 2.667 | 3.183 |
-| M4-gbm-m3-residual | 0.633 | 1.150 | 1.860 | 2.660 | 2.942 |
-| M4-blend-m3-direct | 0.644 | 1.095 | 1.782 | 2.466 | 2.756 |
+| M0-persistence | 0.724 | 1.212 | 2.075 | 3.225 | 3.932 |
+| M1-climatological-drift | 0.729 | 1.217 | 2.069 | 3.255 | 3.741 |
+| M2-seasonal-anomaly-decay | 0.839 | 1.406 | 2.212 | 2.764 | 2.752 |
+| M3-water-balance | 0.723 | 1.188 | 1.858 | 2.456 | 2.624 |
+| M4-gbm-direct | 0.638 | 1.141 | 1.854 | 2.654 | 3.087 |
+| M4-gbm-direct-m3 | 0.633 | 1.145 | 1.865 | 2.666 | 3.181 |
+| M4-gbm-m3-residual | 0.637 | 1.162 | 1.854 | 2.676 | 2.946 |
+| M4-blend-m3-direct | 0.651 | 1.108 | 1.776 | 2.462 | 2.756 |
 
 ## Bias, metres (mean actual − forecast; positive means the model forecasts too low)
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | -0.032 | -0.072 | -0.313 | -0.490 | -0.205 |
-| M1-climatological-drift | 0.261 | 0.329 | 0.145 | 0.077 | -0.100 |
-| M2-seasonal-anomaly-decay | -0.342 | -0.859 | -1.990 | -3.556 | -3.321 |
-| M3-water-balance | 0.172 | -0.058 | -1.532 | -3.227 | -3.360 |
-| M4-gbm-direct | 0.055 | -0.278 | -1.330 | -2.228 | -1.169 |
-| M4-gbm-direct-m3 | 0.055 | -0.377 | -1.476 | -2.408 | -1.356 |
-| M4-gbm-m3-residual | -0.010 | -0.391 | -1.353 | -3.048 | -2.545 |
-| M4-blend-m3-direct | 0.112 | -0.167 | -1.434 | -2.728 | -2.222 |
+| M0-persistence | -0.030 | -0.058 | -0.313 | -0.490 | -0.205 |
+| M1-climatological-drift | 0.262 | 0.343 | 0.145 | 0.077 | -0.100 |
+| M2-seasonal-anomaly-decay | -0.341 | -0.845 | -1.990 | -3.556 | -3.321 |
+| M3-water-balance | 0.172 | -0.055 | -1.532 | -3.227 | -3.360 |
+| M4-gbm-direct | 0.069 | -0.261 | -1.319 | -2.232 | -1.265 |
+| M4-gbm-direct-m3 | 0.068 | -0.362 | -1.457 | -2.361 | -1.465 |
+| M4-gbm-m3-residual | -0.005 | -0.379 | -1.349 | -2.899 | -2.600 |
+| M4-blend-m3-direct | 0.121 | -0.158 | -1.426 | -2.730 | -2.312 |
 
 ## M4 — gradient-boosted quantile trees
 
-Section 7's last rung, deferred in Phase 5 because no gradient-boosting library exists in a TypeScript-only stack (decision 6). `src/lib/models/gbm.ts` is a dependency-free one: histogram splits, depth-limited trees, shrinkage, row subsampling, and the pinball loss with each leaf re-estimated as the quantile of its residuals; seeded, so a rerun reproduces every tree. One model per horizon and per quantile (p10, p50, p90), refitted from scratch at each of the 462 origins on training days whose outcome had been observed by the origin — about 20,800 fits in all. Settings, fixed before the full run and not tuned against it: 200 trees, learning rate 0.05, depth 3, at least 20 rows a leaf, 80% of rows a tree, 32 bins, one training day in 2.
+Section 7's last rung, deferred in Phase 5 because no gradient-boosting library exists in a TypeScript-only stack (decision 6). `src/lib/models/gbm.ts` is a dependency-free one: histogram splits, depth-limited trees, shrinkage, row subsampling, and the pinball loss with each leaf re-estimated as the quantile of its residuals; seeded, so a rerun reproduces every tree. One model per horizon and per quantile (p10, p50, p90), refitted from scratch at each of the 468 origins on training days whose outcome had been observed by the origin — about 21,100 fits in all. Settings, fixed before the full run and not tuned against it: 200 trees, learning rate 0.05, depth 3, at least 20 rows a leaf, 80% of rows a tree, 32 bins, one training day in 2.
 
 Features, every one read at or before the training day: level and its 1–60-day changes and its departure from its own trailing year; inflow and its 3–90-day means; production and its 7- and 30-day means; day of year as sine and cosine; ONI as a forecaster could have read it (two months stale, the same `availableAt` the ENSO variant uses) and its three-month change; and **ERA5 precipitation at the Paute's single provisional sampling point** (-2.6, -78.6), summed over 7, 30 and 90 days ending five days before the day, because ERA5 is published about five days late. That last group is one reanalysis grid cell chosen in Phase 0, not a basin average, and today's reanalysis rather than the preliminary values a 2018 forecaster would have read.
 
@@ -112,22 +112,22 @@ A fourth row is not fitted at all: `M4-blend-m3-direct` is the mean of the shipp
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 2.009 | 3.347 | 5.819 | 9.257 | 11.294 |
-| M3-water-balance | 2.080 | 3.371 | 5.390 | 7.193 | 7.473 |
-| M4-gbm-direct | 1.780 | 3.215 | 5.366 | 8.002 | 8.884 |
-| M4-gbm-direct-m3 | 1.776 | 3.265 | 5.402 | 7.963 | 9.062 |
-| M4-gbm-m3-residual | 1.811 | 3.307 | 5.324 | 7.865 | 8.498 |
-| M4-blend-m3-direct | 1.824 | 3.080 | 5.136 | 7.356 | 7.974 |
+| M0-persistence | 2.036 | 3.398 | 5.807 | 9.281 | 11.398 |
+| M3-water-balance | 2.099 | 3.407 | 5.387 | 7.213 | 7.512 |
+| M4-gbm-direct | 1.797 | 3.261 | 5.348 | 7.988 | 8.895 |
+| M4-gbm-direct-m3 | 1.795 | 3.310 | 5.376 | 7.964 | 9.087 |
+| M4-gbm-m3-residual | 1.823 | 3.350 | 5.317 | 7.896 | 8.540 |
+| M4-blend-m3-direct | 1.843 | 3.124 | 5.128 | 7.362 | 8.001 |
 
 Skill against persistence, and against M3 (1 − MAE/MAE_M3):
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | -3.5% / 0.0% | -0.7% / 0.0% | 7.4% / 0.0% | 22.3% / 0.0% | 33.8% / 0.0% |
-| M4-gbm-direct | 11.4% / 14.4% | 4.0% / 4.6% | 7.8% / 0.4% | 13.6% / -11.3% | 21.3% / -18.9% |
-| M4-gbm-direct-m3 | 11.6% / 14.6% | 2.5% / 3.2% | 7.2% / -0.2% | 14.0% / -10.7% | 19.8% / -21.3% |
-| M4-gbm-m3-residual | 9.8% / 12.9% | 1.2% / 1.9% | 8.5% / 1.2% | 15.0% / -9.4% | 24.8% / -13.7% |
-| M4-blend-m3-direct | 9.2% / 12.3% | 8.0% / 8.6% | 11.7% / 4.7% | 20.5% / -2.3% | 29.4% / -6.7% |
+| M3-water-balance | -3.1% / 0.0% | -0.3% / 0.0% | 7.2% / 0.0% | 22.3% / 0.0% | 34.1% / 0.0% |
+| M4-gbm-direct | 11.7% / 14.4% | 4.1% / 4.3% | 7.9% / 0.7% | 13.9% / -10.7% | 22.0% / -18.4% |
+| M4-gbm-direct-m3 | 11.8% / 14.5% | 2.6% / 2.8% | 7.4% / 0.2% | 14.2% / -10.4% | 20.3% / -21.0% |
+| M4-gbm-m3-residual | 10.5% / 13.1% | 1.4% / 1.7% | 8.5% / 1.3% | 14.9% / -9.5% | 25.1% / -13.7% |
+| M4-blend-m3-direct | 9.5% / 12.2% | 8.1% / 8.3% | 11.7% / 4.8% | 20.7% / -2.1% | 29.8% / -6.5% |
 
 ### Paired against M3-water-balance: mean of |error| − |error of M3|, metres, with a 90% interval
 
@@ -135,10 +135,10 @@ Negative means M4 was closer. The interval is a circular block bootstrap over or
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M4-gbm-direct | −0.30 [−0.43, −0.18], 59.7% | −0.16 [−0.34, +0.03], 53.4% | −0.02 [−0.39, +0.38], 50.8% | +0.81 [+0.23, +1.45], 45.1% | +1.41 [+0.26, +2.76], 41.9% |
-| M4-gbm-direct-m3 | −0.30 [−0.44, −0.19], 58.2% | −0.11 [−0.29, +0.09], 53.4% | +0.01 [−0.35, +0.39], 48.8% | +0.77 [+0.18, +1.41], 45.7% | +1.59 [+0.30, +3.12], 43.9% |
-| M4-gbm-m3-residual | −0.27 [−0.36, −0.18], 58.0% | −0.06 [−0.21, +0.07], 54.7% | −0.07 [−0.30, +0.17], 50.5% | +0.67 [+0.18, +1.21], 40.7% | +1.02 [+0.10, +2.03], 41.0% |
-| M4-blend-m3-direct | −0.26 [−0.35, −0.18], 64.1% | −0.29 [−0.40, −0.19], 59.0% | −0.25 [−0.46, −0.04], 56.0% | +0.16 [−0.15, +0.50], 49.2% | +0.50 [−0.09, +1.21], 46.6% |
+| M4-gbm-direct | −0.30 [−0.43, −0.18], 59.8% | −0.15 [−0.32, +0.04], 53.3% | −0.04 [−0.40, +0.35], 51.1% | +0.77 [+0.17, +1.40], 45.7% | +1.38 [+0.25, +2.67], 42.1% |
+| M4-gbm-direct-m3 | −0.30 [−0.44, −0.18], 58.3% | −0.10 [−0.28, +0.09], 53.3% | −0.01 [−0.38, +0.36], 49.1% | +0.75 [+0.14, +1.39], 45.9% | +1.57 [+0.26, +3.02], 43.9% |
+| M4-gbm-m3-residual | −0.28 [−0.38, −0.18], 57.9% | −0.06 [−0.19, +0.08], 54.6% | −0.07 [−0.30, +0.18], 50.6% | +0.68 [+0.17, +1.24], 40.7% | +1.03 [+0.11, +2.03], 41.2% |
+| M4-blend-m3-direct | −0.26 [−0.35, −0.18], 64.1% | −0.28 [−0.39, −0.19], 58.9% | −0.26 [−0.47, −0.05], 56.3% | +0.15 [−0.17, +0.48], 49.8% | +0.49 [−0.11, +1.18], 46.7% |
 
 ### The band
 
@@ -146,37 +146,37 @@ Coverage of the p10–p90 band as the harness publishes every rung's — the med
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 79.8% | 80.2% | 74.7% | 76.2% | 70.9% |
-| M4-gbm-direct | 77.1% | 80.4% | 76.9% | 73.4% | 70.9% |
-| M4-gbm-direct-m3 | 76.8% | 79.7% | 77.4% | 74.7% | 70.4% |
-| M4-gbm-m3-residual | 79.5% | 80.0% | 78.9% | 73.0% | 63.4% |
-| M4-blend-m3-direct | 77.8% | 80.0% | 75.9% | 76.4% | 70.9% |
+| M3-water-balance | 79.6% | 80.0% | 75.0% | 76.0% | 70.8% |
+| M4-gbm-direct | 76.7% | 79.8% | 77.2% | 73.8% | 71.3% |
+| M4-gbm-direct-m3 | 76.4% | 79.3% | 77.7% | 74.5% | 70.5% |
+| M4-gbm-m3-residual | 79.3% | 79.5% | 79.1% | 72.3% | 63.4% |
+| M4-blend-m3-direct | 77.6% | 79.8% | 76.2% | 76.7% | 71.0% |
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 65.9% | 64.8% | 58.7% | 53.1% | 51.4% |
-| M4-gbm-direct | 69.8% | 64.1% | 53.1% | 44.2% | 40.1% |
-| M4-gbm-direct-m3 | 67.1% | 64.1% | 55.5% | 43.7% | 38.6% |
-| M4-gbm-m3-residual | 68.5% | 64.5% | 57.0% | 44.4% | 34.6% |
-| M4-blend-m3-direct | 69.5% | 67.0% | 57.5% | 50.4% | 46.4% |
+| M3-water-balance | 65.4% | 64.6% | 59.0% | 53.7% | 51.7% |
+| M4-gbm-direct | 69.7% | 63.9% | 53.4% | 44.1% | 40.1% |
+| M4-gbm-direct-m3 | 67.1% | 63.4% | 55.8% | 43.6% | 38.6% |
+| M4-gbm-m3-residual | 68.8% | 64.3% | 57.3% | 44.6% | 34.9% |
+| M4-blend-m3-direct | 69.2% | 66.7% | 57.8% | 50.2% | 46.3% |
 
 Pinball loss, metres, calibrated band and then own quantiles, on the same banded origins:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 0.716 | 1.176 | 1.862 | 2.456 | 2.619 |
-| M4-gbm-direct | 0.630 | 1.129 | 1.861 | 2.661 | 3.092 |
-| M4-gbm-direct-m3 | 0.625 | 1.131 | 1.874 | 2.667 | 3.183 |
-| M4-gbm-m3-residual | 0.633 | 1.150 | 1.860 | 2.660 | 2.942 |
-| M4-blend-m3-direct | 0.644 | 1.095 | 1.782 | 2.466 | 2.756 |
+| M3-water-balance | 0.723 | 1.188 | 1.858 | 2.456 | 2.624 |
+| M4-gbm-direct | 0.638 | 1.141 | 1.854 | 2.654 | 3.087 |
+| M4-gbm-direct-m3 | 0.633 | 1.145 | 1.865 | 2.666 | 3.181 |
+| M4-gbm-m3-residual | 0.637 | 1.162 | 1.854 | 2.676 | 2.946 |
+| M4-blend-m3-direct | 0.651 | 1.108 | 1.776 | 2.462 | 2.756 |
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 0.699 | 1.104 | 1.796 | 2.519 | 2.678 |
-| M4-gbm-direct | 0.594 | 1.065 | 1.913 | 2.882 | 3.174 |
-| M4-gbm-direct-m3 | 0.596 | 1.078 | 1.884 | 2.838 | 3.216 |
-| M4-gbm-m3-residual | 0.609 | 1.080 | 1.832 | 2.841 | 3.134 |
-| M4-blend-m3-direct | 0.607 | 1.023 | 1.769 | 2.568 | 2.825 |
+| M3-water-balance | 0.709 | 1.121 | 1.798 | 2.517 | 2.686 |
+| M4-gbm-direct | 0.601 | 1.082 | 1.906 | 2.882 | 3.193 |
+| M4-gbm-direct-m3 | 0.602 | 1.096 | 1.875 | 2.837 | 3.228 |
+| M4-gbm-m3-residual | 0.613 | 1.095 | 1.828 | 2.840 | 3.151 |
+| M4-blend-m3-direct | 0.615 | 1.040 | 1.767 | 2.565 | 2.839 |
 
 ### Decision
 
@@ -185,11 +185,11 @@ The ladder's rule: a horizon is won when the MAE is below M3-water-balance's *an
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | M4-gbm-direct | loses (band) | loses (band) | wins | loses (MAE) | loses (MAE) |
-| M4-gbm-direct-m3 | loses (band) | loses (band) | loses (MAE) | loses (MAE) | loses (MAE) |
-| M4-gbm-m3-residual | loses (band) | wins | wins | loses (MAE) | loses (MAE) |
-| M4-blend-m3-direct | loses (band) | wins † | wins † | loses (MAE) | loses (MAE) |
+| M4-gbm-direct-m3 | loses (band) | loses (band) | wins | loses (MAE) | loses (MAE) |
+| M4-gbm-m3-residual | loses (band) | loses (band) | wins | loses (MAE) | loses (MAE) |
+| M4-blend-m3-direct | loses (band) | loses (band) | wins † | loses (MAE) | loses (MAE) |
 
-**M4 wins only in places** (M4-gbm-direct at 30 d, M4-gbm-m3-residual at 14 d, M4-gbm-m3-residual at 30 d, M4-blend-m3-direct at 14 d †, M4-blend-m3-direct at 30 d †) and no design wins everywhere, so `forecast.json` switches by horizon rather than wholesale: **14 and 30 days publish M4-blend-m3-direct**, and every other horizon, the scenarios and days-to-threshold publish M3.
+**M4 wins only in places** (M4-gbm-direct at 30 d, M4-gbm-direct-m3 at 30 d, M4-gbm-m3-residual at 30 d, M4-blend-m3-direct at 30 d †) and no design wins everywhere, so `forecast.json` switches by horizon rather than wholesale: **30 days publish M4-blend-m3-direct**, and every other horizon, the scenarios and days-to-threshold publish M3.
 
 ### The crisis check at M4's resolution
 
@@ -230,7 +230,7 @@ Run-up to 2024-10-08, where each model's P50 / P10 put the crossing (— : not w
 | 2024-09-30 | 2024-10-07 / 2024-10-07 | — / 2024-10-14 | — / 2024-10-14 | 2024-10-14 / 2024-10-07 | — / 2024-10-07 |
 | 2024-10-07 | 2024-10-14 / 2024-10-14 | 2024-10-14 / 2024-10-14 | 2024-10-14 / 2024-10-14 | 2024-10-14 / 2024-10-14 | 2024-10-14 / 2024-10-14 |
 
-False alarms (P50 named a crossing within thirty days that did not come within sixty days of it), over 462 origins: M3-water-balance 4, M4-gbm-direct 1, M4-gbm-direct-m3 1, M4-gbm-m3-residual 1, M4-blend-m3-direct 2.
+False alarms (P50 named a crossing within thirty days that did not come within sixty days of it), over 468 origins: M3-water-balance 5, M4-gbm-direct 2, M4-gbm-direct-m3 2, M4-gbm-m3-residual 1, M4-blend-m3-direct 3.
 
 ### What the run says
 
@@ -246,22 +246,22 @@ False alarms (P50 named a crossing within thirty days that did not come within s
 
 **What `forecast.json` does with it (first adopted 2026-09-22; this design and these horizons, 2026-11-17).** It switches by horizon, not wholesale: the blend's median at each of seven, fourteen and thirty days where the snapshot says it meets the ladder's rule — fourteen and thirty today, not seven — and M3 at every other horizon, for the three named scenarios and for the days-to-threshold distribution, which need a daily simulated path nothing boosted produces. Earlier designs published at seven days only: `M4-gbm-m3-residual` from 2026-09-22 (it won on the provisional rain point), `M4-gbm-direct` from 2026-10-03 (the owner's choice on the verified centroid; from the 2026-10-03 and -04 origins its median put Mazar above where it started and the reservoir finished 4.7 and 6.9 m below it), and M3 again from 2026-10-13. The daily run makes the blend at the live origin exactly as this snapshot scored it — the direct design fitted with these settings and features, averaged with that day's M3 — and bands it with the residual quantiles recorded here. A run never switches to another design by itself, and a horizon stops publishing the blend the first run after a rerun stops showing the win.
 
-Runtime: 438 s of wall clock, one process per fitted design, for the whole run on the machine that produced this snapshot, which is why it is its own command and not part of the CI dry-run or the daily forecast. To refresh it: `npm run backtest:m4`, then `npm run forecast` to render it here.
+Runtime: 556 s of wall clock, one process per fitted design, for the whole run on the machine that produced this snapshot, which is why it is its own command and not part of the CI dry-run or the daily forecast. To refresh it: `npm run backtest:m4`, then `npm run forecast` to render it here.
 
 ## Does conditioning the analogue years on ENSO phase help?
 
-No. Scored over the 259 origins where both variants could forecast — the matched variant declines the rest, because narrowing an analogue pool of barely a dozen members by ENSO phase often leaves too few to form an ensemble at all:
+No. Scored over the 260 origins where both variants could forecast — the matched variant declines the rest, because narrowing an analogue pool of barely a dozen members by ENSO phase often leaves too few to form an ensemble at all:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 2.104 | 3.441 | 5.639 | 7.562 | 8.136 |
-| M3-water-balance-enso | 2.178 | 3.771 | 6.051 | 8.166 | 8.679 |
+| M3-water-balance | 2.096 | 3.433 | 5.639 | 7.562 | 8.136 |
+| M3-water-balance-enso | 2.173 | 3.768 | 6.051 | 8.166 | 8.679 |
 
 The phase used is the one a forecaster could actually have read at each origin: ONI is a three-month mean centred on its label, so the newest value available on any day is about two months old, and the backtest never looks through that lag. Basin precipitation is the other conditioner, and its upper bound is the next section.
 
 ## The same ladder on first-of-month origins (how it was scored until 2026-11-17)
 
-Every table above is scored on 467 weekly origins. Until 2026-11-17 the ladder was scored on the first of each month — 108 origins today — and every number published before that date came from that set. Mean absolute error on it, metres:
+Every table above is scored on 468 weekly origins. Until 2026-11-17 the ladder was scored on the first of each month — 108 origins today — and every number published before that date came from that set. Mean absolute error on it, metres:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
@@ -283,7 +283,7 @@ M3-water-balance paired against persistence on each set: mean of |error| − |er
 
 | origins | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| weekly (467) | +0.06 [−0.09, +0.21], 46.0% | +0.02 [−0.26, +0.28], 47.4% | −0.42 [−0.98, +0.14], 56.5% | −2.07 [−3.19, −0.94], 62.2% | −3.89 [−5.57, −2.22], 65.6% |
+| weekly (468) | +0.06 [−0.09, +0.21], 46.2% | +0.01 [−0.27, +0.27], 47.5% | −0.42 [−0.98, +0.14], 56.5% | −2.07 [−3.19, −0.94], 62.2% | −3.89 [−5.57, −2.22], 65.6% |
 | first of the month (108) | −0.11 [−0.41, +0.18], 55.6% | −0.10 [−0.59, +0.38], 56.5% | −0.92 [−1.60, −0.23], 57.9% | −2.72 [−4.01, −1.46], 63.2% | −3.92 [−5.77, −2.11], 67.6% |
 
 **Why the ladder moved.** At 7 days M3-water-balance scores 4.8% against persistence on the first-of-month origins and -3.1% on the weekly ones. The first of the month is one day in thirty, and a hundred of them is too few to tell two rungs apart under a month — which is where every close call on this ladder has been. The weekly set is about four times the origins, though not four times the information, since neighbouring weeks share most of a sixty- or ninety-day outcome; the block bootstrap is what keeps the intervals honest about that. The paired rows are the comparison to read: where both intervals lie below zero, the model's skill does not depend on which days it is tested on; where only the first-of-month one does, it did. The published band is cut from the weekly set's residuals from model version 5 on, and the crisis check below is still asked a month at a time.
@@ -294,18 +294,18 @@ The upper bound first. At each origin the analogue pool is narrowed to the half 
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 2.044 (0.0%) | 3.385 (0.0%) | 5.825 (0.0%) | 9.286 (0.0%) | 11.397 (0.0%) |
-| M3-water-balance | 2.110 (-3.2%) | 3.408 (-0.7%) | 5.281 (9.3%) | 7.112 (23.4%) | 7.646 (32.9%) |
-| M3-water-balance-rain-pf | 2.135 (-4.5%) | 3.404 (-0.6%) | 5.269 (9.5%) | 7.217 (22.3%) | 7.602 (33.3%) |
+| M0-persistence | 2.041 (0.0%) | 3.392 (0.0%) | 5.825 (0.0%) | 9.286 (0.0%) | 11.397 (0.0%) |
+| M3-water-balance | 2.106 (-3.2%) | 3.404 (-0.4%) | 5.281 (9.3%) | 7.112 (23.4%) | 7.646 (32.9%) |
+| M3-water-balance-rain-pf | 2.131 (-4.4%) | 3.400 (-0.2%) | 5.269 (9.5%) | 7.217 (22.3%) | 7.602 (33.3%) |
 
 MAE in metres, skill against persistence in brackets. Coverage of the calibrated p10–p90 band:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 79.4% | 79.8% | 73.5% | 73.2% | 68.2% |
-| M3-water-balance-rain-pf | 78.9% | 78.8% | 75.5% | 73.0% | 72.1% |
+| M3-water-balance | 79.5% | 79.9% | 73.5% | 73.2% | 68.2% |
+| M3-water-balance-rain-pf | 79.0% | 78.9% | 75.5% | 73.0% | 72.1% |
 
-**Perfect foresight helps at 14 days** (3.404 m against 3.408 m). The next step is to replay Open-Meteo's previous-runs archive for the real forecast's skill before anything is published; nothing is wired until then.
+**Perfect foresight helps at 14 days** (3.400 m against 3.404 m). The next step is to replay Open-Meteo's previous-runs archive for the real forecast's skill before anything is published; nothing is wired until then.
 
 Scheduling note for when it does help: `covariates.yml` collects the forecast at 17:00 UTC, after both daily runs, so a model would read yesterday's vintage. The forecast fetch would have to move ahead of the 12:15 run, or into it.
 
@@ -315,15 +315,15 @@ Each analogue year is simulated once and read at every horizon it reaches, which
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 2.103 | 3.411 | 5.387 | 7.213 | 7.512 |
-| M3-water-balance-shared-members | 2.114 | 3.440 | 5.417 | 7.220 | 7.512 |
+| M3-water-balance | 2.099 | 3.407 | 5.387 | 7.213 | 7.512 |
+| M3-water-balance-shared-members | 2.110 | 3.436 | 5.417 | 7.220 | 7.512 |
 
 MAE in metres. Coverage of the calibrated band:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | 79.5% | 80.0% | 75.0% | 76.0% | 70.8% |
-| M3-water-balance-shared-members | 78.8% | 80.4% | 75.7% | 75.7% | 70.8% |
+| M3-water-balance | 79.6% | 80.0% | 75.0% | 76.0% | 70.8% |
+| M3-water-balance-shared-members | 78.8% | 80.5% | 75.7% | 75.7% | 70.8% |
 
 **Negative: not better at 7, 14, 30, 60, 90 d**, and the ladder's rule asks for every horizon. The shipped model keeps every year a horizon can use; dropping the years whose record stops short of ninety days takes members from the short horizons, and whatever it gains elsewhere is not enough to pay for that everywhere.
 
@@ -333,19 +333,19 @@ Replayed as it was, an analogue year brings its own starting flow as well as its
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance-replayed | 2.353 | 3.555 | 5.702 | 7.221 | 7.500 |
-| M3-water-balance | 2.103 | 3.411 | 5.387 | 7.213 | 7.512 |
-| M3-water-balance-half-life-10 | 2.087 | 3.353 | 5.403 | 7.197 | 7.509 |
-| M3-water-balance-half-life-20 | 2.121 | 3.454 | 5.352 | 7.192 | 7.456 |
-| M3-water-balance-half-life-30 | 2.144 | 3.496 | 5.331 | 7.213 | 7.456 |
+| M3-water-balance-replayed | 2.353 | 3.569 | 5.702 | 7.221 | 7.500 |
+| M3-water-balance | 2.099 | 3.407 | 5.387 | 7.213 | 7.512 |
+| M3-water-balance-half-life-10 | 2.083 | 3.352 | 5.403 | 7.197 | 7.509 |
+| M3-water-balance-half-life-20 | 2.117 | 3.448 | 5.352 | 7.192 | 7.456 |
+| M3-water-balance-half-life-30 | 2.140 | 3.489 | 5.331 | 7.213 | 7.456 |
 
 MAE in metres. Bias (actual − forecast; negative means the forecast was too high):
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance-replayed | -0.36 | -0.99 | -2.67 | -3.73 | -3.68 |
-| M3-water-balance | 0.17 | -0.06 | -1.53 | -3.23 | -3.36 |
-| M3-water-balance-half-life-10 | 0.15 | -0.18 | -1.78 | -3.45 | -3.47 |
+| M3-water-balance-replayed | -0.36 | -0.96 | -2.67 | -3.73 | -3.68 |
+| M3-water-balance | 0.17 | -0.05 | -1.53 | -3.23 | -3.36 |
+| M3-water-balance-half-life-10 | 0.15 | -0.17 | -1.78 | -3.45 | -3.47 |
 | M3-water-balance-half-life-20 | 0.19 | 0.02 | -1.28 | -3.02 | -3.21 |
 | M3-water-balance-half-life-30 | 0.20 | 0.11 | -0.94 | -2.61 | -2.97 |
 
@@ -353,17 +353,17 @@ Coverage of the calibrated band:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance-replayed | 78.8% | 78.3% | 78.6% | 72.5% | 68.8% |
-| M3-water-balance | 79.5% | 80.0% | 75.0% | 76.0% | 70.8% |
+| M3-water-balance-replayed | 78.8% | 78.1% | 78.6% | 72.5% | 68.8% |
+| M3-water-balance | 79.6% | 80.0% | 75.0% | 76.0% | 70.8% |
 | M3-water-balance-half-life-10 | 79.3% | 80.0% | 77.4% | 75.5% | 69.8% |
-| M3-water-balance-half-life-20 | 79.0% | 80.4% | 75.5% | 77.0% | 70.5% |
+| M3-water-balance-half-life-20 | 79.1% | 80.5% | 75.5% | 77.0% | 70.5% |
 | M3-water-balance-half-life-30 | 79.3% | 80.0% | 74.0% | 76.2% | 72.3% |
 
 Paired, M3-water-balance against M3-water-balance-replayed: mean of |error| − |error of the replayed years|, metres, with a 90% block-bootstrap interval and the share of origins where the shipped model was closer:
 
 | | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M3-water-balance | −0.25 [−0.48, −0.05], 55.7% | −0.14 [−0.45, +0.14], 54.1% | −0.31 [−0.84, +0.18], 55.4% | −0.01 [−0.33, +0.31], 56.7% | +0.01 [−0.17, +0.19], 53.7% |
+| M3-water-balance | −0.25 [−0.48, −0.05], 55.8% | −0.16 [−0.46, +0.12], 54.2% | −0.31 [−0.84, +0.18], 55.4% | −0.01 [−0.33, +0.31], 56.7% | +0.01 [−0.17, +0.19], 53.7% |
 
 The crisis check against 2115 m, on the daily 365-day simulation, for both:
 
@@ -420,10 +420,10 @@ False alarms: across 108 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.691 m/day over 2087 days | fitted |
+| fit residual | 0.691 m/day over 2088 days | fitted |
 | turbined flow per MW | 0.671 m³/s | fitted jointly with the curve |
 | storage, lowest declared minimum → crest | 229.9 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4386 days |
+| release rule points | 19 | median implied release over 4387 days |
 | operator's current stance | 9.5 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
@@ -442,9 +442,9 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2120.0 | 36.1 |
 | 2122.5 | 38.2 |
 | 2125.0 | 36.3 |
-| 2127.5 | 48.6 |
+| 2127.5 | 48.0 |
 | 2130.0 | 56.5 |
-| 2132.5 | 62.3 |
+| 2132.5 | 62.2 |
 | 2135.0 | 69.9 |
 | 2137.5 | 53.5 |
 | 2140.0 | 53.6 |
