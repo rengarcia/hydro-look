@@ -1,6 +1,6 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-23T21:40:12Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 468 origins scored per horizon, 416 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-24T00:57:45Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 468 origins scored per horizon, 416 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
 Level history: 4477 days, 2014-09-20 → 2026-12-22.
 
@@ -296,7 +296,7 @@ The upper bound first. At each origin the analogue pool is narrowed to the half 
 |---|---|---|---|---|---|
 | M0-persistence | 2.041 (0.0%) | 3.392 (0.0%) | 5.825 (0.0%) | 9.286 (0.0%) | 11.397 (0.0%) |
 | M3-water-balance | 2.106 (-3.2%) | 3.404 (-0.4%) | 5.281 (9.3%) | 7.112 (23.4%) | 7.646 (32.9%) |
-| M3-water-balance-rain-pf | 2.131 (-4.4%) | 3.400 (-0.2%) | 5.269 (9.5%) | 7.217 (22.3%) | 7.602 (33.3%) |
+| M3-water-balance-rain-pf | 2.130 (-4.4%) | 3.395 (-0.1%) | 5.269 (9.5%) | 7.217 (22.3%) | 7.602 (33.3%) |
 
 MAE in metres, skill against persistence in brackets. Coverage of the calibrated p10–p90 band:
 
@@ -305,7 +305,7 @@ MAE in metres, skill against persistence in brackets. Coverage of the calibrated
 | M3-water-balance | 79.5% | 79.9% | 73.5% | 73.2% | 68.2% |
 | M3-water-balance-rain-pf | 79.0% | 78.9% | 75.5% | 73.0% | 72.1% |
 
-**Perfect foresight helps at 14 days** (3.400 m against 3.404 m). The next step is to replay Open-Meteo's previous-runs archive for the real forecast's skill before anything is published; nothing is wired until then.
+**Perfect foresight helps at 14 days** (3.395 m against 3.404 m). The next step is to replay Open-Meteo's previous-runs archive for the real forecast's skill before anything is published; nothing is wired until then.
 
 Scheduling note for when it does help: `covariates.yml` collects the forecast at 17:00 UTC, after both daily runs, so a model would read yesterday's vintage. The forecast fetch would have to move ahead of the 12:15 run, or into it.
 
