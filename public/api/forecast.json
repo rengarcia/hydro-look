@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:50:50Z",
+  "generated_at": "2026-12-24T19:19:33Z",
   "data_date": "2026-12-23",
   "run_id": "2026-12-23-mazar-5-129507ff",
   "origin_date": "2026-12-23",
@@ -758,12 +758,12 @@
               "coverage_p10_p90": 0.8123
             },
             "target_date": "2026-12-30",
-            "p10": 49.3,
-            "p50": 88.6,
-            "p90": 138.4,
+            "p10": 47.7,
+            "p50": 87,
+            "p90": 136.8,
             "ensemble_years": 9,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -810,12 +810,12 @@
               "coverage_p10_p90": 0.8314
             },
             "target_date": "2026-12-30",
-            "p10": 181,
-            "p50": 222.6,
-            "p90": 288.4,
+            "p10": 167.5,
+            "p50": 209.1,
+            "p90": 274.9,
             "ensemble_years": 9,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -862,12 +862,12 @@
               "coverage_p10_p90": 0.8016
             },
             "target_date": "2026-12-30",
-            "p10": 29,
-            "p50": 55,
-            "p90": 92,
+            "p10": 29.1,
+            "p50": 55.1,
+            "p90": 92.2,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -947,7 +947,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-24T06:51:08Z",
+    "generated_at": "2026-12-24T19:19:47Z",
     "observed_through": "2026-12-23",
     "target": "level on the target day, m",
     "units": "m",
