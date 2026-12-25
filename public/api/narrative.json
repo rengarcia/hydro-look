@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:40:07Z",
-  "data_date": "2026-12-22",
+  "generated_at": "2026-12-25T07:09:42Z",
+  "data_date": "2026-12-24",
   "status": "ok",
   "model": "anthropic/claude-opus-5.5",
   "prompt_version": "es-11+paute_mazar",
-  "payload_hash": "f502736a655c5542abcf62b6fc11b3e31cb8ec5dec6576b4bb3a8374a4a0ed06",
-  "origin_date": "2026-12-22",
+  "payload_hash": "924b4a2eeef09938dab3774ed546e04c89bae15b2d7fc6c991dd96a401d861ab",
+  "origin_date": "2026-12-24",
   "risk_tier": "vigilancia",
   "risk_tier_given": {
     "tier": "vigilancia",
@@ -14,41 +14,41 @@
     "source": "adequacy.json current.worst_tier: the worst tier across the published horizons",
     "tier_at_7d": "vigilancia"
   },
-  "outlook_es": "Mazar subió esta semana unos 0,35 m al día, y el indicador de energía del sitio está en «vigilancia». El nivel del agua en Mazar, el embalse que regula el complejo Paute, llega a 2.130,64 metros sobre el nivel del mar, 15,64 metros por encima del mínimo de operación, 2.115 m. Para el 21 de enero de 2027, el modelo espera que siga subiendo hasta unos 2.135,85 m. En la parte eléctrica, «Vigilancia» quiere decir que, a 7 días y en el escenario más probable, sobraría cerca del 5,2 % de la energía que necesita el país. La producción hidroeléctrica reciente va un poco por encima de lo normal para estas fechas. Desde el 22 de septiembre de 2026, las grandes industrias se desconectan de la red un día a la semana para ahorrar agua. Falta, eso sí, el balance eléctrico nacional provisional, que el sitio todavía no ha podido cargar. Hoy a Mazar le llegan unos 76 m³/s, frente a unos 44 normales, con El Niño todavía activo según el último dato, de octubre de 2026. Para los próximos días se pronostican 225,2 mm de lluvia, la cifra más alta registrada para esta época frente a 81,9 mm habituales, según el pronóstico para un solo punto del centro de la cuenca.",
+  "outlook_es": "Mazar subió unos 0,41 metros por día esta semana, y el indicador de energía del sitio está en «vigilancia». El embalse que regula el complejo Paute está hoy a 2.129,78 metros sobre el nivel del mar, 14,78 metros por encima del mínimo de operación, 2.115 m. Si llueve como en alguno de los 15 años anteriores, en 2 de esos casos Mazar bajaría de ese mínimo. El modelo espera que siga subiendo hasta unos 2.137 m el 23 de enero de 2027, y a Mazar le llegan unos 92,9 m³/s mientras suelta unos 41,6 por sus turbinas. Aun así, Molino y Sopladora, que usan su agua, produjeron unos 11,4 gigavatios hora al día esta semana, frente a unos 14,7 normales para estas fechas. «Vigilancia» quiere decir que, a 7 días, alcanza la energía, pero con poco margen, cerca del 4,5 % de lo que necesita el país. Desde el 22 de septiembre de 2026, las grandes industrias se desconectan de la red un día a la semana para ahorrar agua. Además, el balance nacional provisional todavía no está disponible en el sitio. Para los próximos 16 días se pronostica más lluvia de lo normal, según el pronóstico para un solo punto del centro de la cuenca, con El Niño todavía activo según el último dato, de octubre de 2026.",
   "drivers": [
-    "Mazar sube unos 0,35 m al día en la última semana.",
-    "A 7 días, en el escenario más probable, sobraría cerca del 5,2 % de la energía que necesita el país.",
-    "El modelo espera que Mazar llegue a unos 2.135,85 m el 21 de enero de 2027, por encima de hoy.",
-    "A Mazar le llega más agua de lo normal para estas fechas.",
-    "Se pronostican 225,2 mm de lluvia, la cifra más alta para esta época."
+    "Mazar subió unos 0,41 metros por día en la última semana.",
+    "A 7 días sobra cerca del 4,5 % de la energía que necesita el país, un margen pequeño.",
+    "El modelo espera que Mazar suba hasta unos 2.137 m el 23 de enero de 2027.",
+    "Molino y Sopladora producen unos 11,4 gigavatios hora al día, menos de lo normal para estas fechas.",
+    "Se espera más lluvia de lo normal en la cuenca de Mazar para los próximos 16 días."
   ],
   "drivers_structured": [
     {
-      "text": "Mazar sube unos 0,35 m al día en la última semana.",
+      "text": "Mazar subió unos 0,41 metros por día en la última semana.",
       "factor": "mazar_level",
       "direction": "up",
       "payload_ref": "reservoirs[0].slopes_m_per_day.d7"
     },
     {
-      "text": "A 7 días, en el escenario más probable, sobraría cerca del 5,2 % de la energía que necesita el país.",
+      "text": "A 7 días sobra cerca del 4,5 % de la energía que necesita el país, un margen pequeño.",
       "factor": "adequacy",
       "direction": "up",
       "payload_ref": "adequacy.horizons[0].margin_pct"
     },
     {
-      "text": "El modelo espera que Mazar llegue a unos 2.135,85 m el 21 de enero de 2027, por encima de hoy.",
+      "text": "El modelo espera que Mazar suba hasta unos 2.137 m el 23 de enero de 2027.",
       "factor": "mazar_forecast",
       "direction": "up",
       "payload_ref": "mazar_forecast.horizons[2].p50"
     },
     {
-      "text": "A Mazar le llega más agua de lo normal para estas fechas.",
-      "factor": "inflow",
-      "direction": "up",
-      "payload_ref": "reservoirs[0].inflow.percentile_today"
+      "text": "Molino y Sopladora producen unos 11,4 gigavatios hora al día, menos de lo normal para estas fechas.",
+      "factor": "cascade",
+      "direction": "down",
+      "payload_ref": "cascade.downstream_gwh_day"
     },
     {
-      "text": "Se pronostican 225,2 mm de lluvia, la cifra más alta para esta época.",
+      "text": "Se espera más lluvia de lo normal en la cuenca de Mazar para los próximos 16 días.",
       "factor": "precipitation",
       "direction": "up",
       "payload_ref": "precipitation_16d.percentile_vs_climatology"
@@ -56,28 +56,28 @@
   ],
   "confidence": "medium",
   "usage": {
-    "input_tokens": 10609,
-    "output_tokens": 2087,
-    "cost_usd": 0.084176
+    "input_tokens": 10603,
+    "output_tokens": 939,
+    "cost_usd": 0.061192
   },
   "disclaimer": "Resumen escrito por inteligencia artificial a partir de los números que lo acompañan. La IA no hace pronósticos: el de Mazar y el nivel de riesgo los calculan los modelos estadísticos del sitio, y el texto solo los explica.",
   "basis": {
     "payload_version": 4,
-    "origin_date": "2026-12-22",
+    "origin_date": "2026-12-24",
     "reservoirs": [
       {
         "site": "mazar",
         "label": "Mazar",
         "basin": "paute",
-        "level_masl": 2130.64,
-        "observed_on": "2026-12-22",
+        "level_masl": 2129.78,
+        "observed_on": "2026-12-24",
         "record_from": "2014-09-20",
         "bands": [
           {
             "floor_masl": 2115,
             "ceiling_masl": 2153,
-            "band_pct": 41.17,
-            "metres_below_ceiling": 22.36,
+            "band_pct": 38.89,
+            "metres_below_ceiling": 23.22,
             "declared_by": [
               "celec sur via press"
             ]
@@ -85,8 +85,8 @@
           {
             "floor_masl": 2100,
             "ceiling_masl": 2153,
-            "band_pct": 57.82,
-            "metres_below_ceiling": 22.36,
+            "band_pct": 56.19,
+            "metres_below_ceiling": 23.22,
             "declared_by": [
               "ords:repDiaHid12m",
               "ords:repDiaVolAlm"
@@ -95,295 +95,295 @@
           {
             "floor_masl": 2098,
             "ceiling_masl": 2153,
-            "band_pct": 59.35,
-            "metres_below_ceiling": 22.36,
+            "band_pct": 57.78,
+            "metres_below_ceiling": 23.22,
             "declared_by": [
               "celec dashboard bundle"
             ]
           }
         ],
         "slopes_m_per_day": {
-          "d7": 0.3487,
-          "d14": 0.3659,
-          "d30": 0.3763
+          "d7": 0.405,
+          "d14": 0.1593,
+          "d30": 0.406
         },
         "floors": [
           {
             "floor_masl": 2115,
             "status": "published",
-            "metres_above": 15.64,
+            "metres_above": 14.78,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           },
           {
             "floor_masl": 2100,
             "status": "published",
-            "metres_above": 30.64,
+            "metres_above": 29.78,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           },
           {
             "floor_masl": 2098,
             "status": "published",
-            "metres_above": 32.64,
+            "metres_above": 31.78,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           }
         ],
         "inflow": {
-          "m3s": 76.09,
-          "climatology_p50_m3s": 44,
-          "percentile_today": 79.8,
+          "m3s": 53.57,
+          "climatology_p50_m3s": 46,
+          "percentile_today": 59.3,
           "climatology_years": 17
         },
         "analog_30d": {
           "years": 12,
-          "change_30d_p10_m": -4.12,
-          "change_30d_p50_m": 1.9,
-          "change_30d_p90_m": 15.13,
-          "years_falling": 4
+          "change_30d_p10_m": -4.84,
+          "change_30d_p50_m": 1.91,
+          "change_30d_p90_m": 13.64,
+          "years_falling": 2
         },
         "analog_years": [
           {
             "year": 2014,
-            "level_masl": 2143.08,
-            "change_30d_m": 0.36
+            "level_masl": 2142.37,
+            "change_30d_m": 1.87
           },
           {
             "year": 2015,
-            "level_masl": 2143,
-            "change_30d_m": -4.42
+            "level_masl": 2143.08,
+            "change_30d_m": -5.4
           },
           {
             "year": 2016,
-            "level_masl": 2139.48,
-            "change_30d_m": 6.51
+            "level_masl": 2139.24,
+            "change_30d_m": 6.84
           },
           {
             "year": 2017,
-            "level_masl": 2140.82,
-            "change_30d_m": 3.86
+            "level_masl": 2140.89,
+            "change_30d_m": 5.57
           },
           {
             "year": 2018,
-            "level_masl": 2144.42,
-            "change_30d_m": 0.6
+            "level_masl": 2144.71,
+            "change_30d_m": 0.94
           },
           {
             "year": 2019,
-            "level_masl": 2150.35,
-            "change_30d_m": 3.2
+            "level_masl": 2151.09,
+            "change_30d_m": 1.95
           },
           {
             "year": 2020,
-            "level_masl": 2140.78,
-            "change_30d_m": -0.2
+            "level_masl": 2140.99,
+            "change_30d_m": 0.21
           },
           {
             "year": 2021,
-            "level_masl": 2153.74,
-            "change_30d_m": -15.08
+            "level_masl": 2153.41,
+            "change_30d_m": -15.33
           },
           {
             "year": 2022,
-            "level_masl": 2124.48,
-            "change_30d_m": 3.75
+            "level_masl": 2123.11,
+            "change_30d_m": 5.85
           },
           {
             "year": 2023,
-            "level_masl": 2130.19,
-            "change_30d_m": 16.09
+            "level_masl": 2131.3,
+            "change_30d_m": 14.39
           },
           {
             "year": 2024,
-            "level_masl": 2117.72,
-            "change_30d_m": 27.92
+            "level_masl": 2118.55,
+            "change_30d_m": 27.7
           },
           {
             "year": 2025,
-            "level_masl": 2145.15,
-            "change_30d_m": -1.42
+            "level_masl": 2143.47,
+            "change_30d_m": 1.31
           }
         ]
       },
       {
         "site": "amaluza",
         "label": "Amaluza",
-        "level_masl": 1978.29,
-        "observed_on": "2026-12-22",
+        "level_masl": 1984.01,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": 0.8761,
-          "d14": 0.3903,
-          "d30": 0.2422
+          "d7": 1.4374,
+          "d14": 0.84,
+          "d30": 0.4157
         },
         "floors": [
           {
             "floor_masl": 1975,
             "status": "published",
-            "metres_above": 3.29,
+            "metres_above": 9.01,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           }
         ],
         "inflow": {
-          "m3s": 58.99,
+          "m3s": 136.7,
           "percentile_today": null
         }
       },
       {
         "site": "sopladora",
         "label": "Sopladora",
-        "level_masl": 1315.3,
-        "observed_on": "2026-12-22",
+        "level_masl": 1314.45,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": -0.0778,
-          "d14": 0.0255,
-          "d30": 0.0143
+          "d7": -0.1147,
+          "d14": -0.1013,
+          "d30": 0.0116
         },
         "floors": [
           {
             "floor_masl": 1312,
             "status": "published",
-            "metres_above": 3.3,
-            "days_at_slope_7d": 42,
+            "metres_above": 2.45,
+            "days_at_slope_7d": 21,
             "days_at_slope_30d": null
           }
         ],
         "inflow": {
-          "m3s": 34.71,
+          "m3s": 22.23,
           "percentile_today": null
         }
       },
       {
         "site": "minas_san_francisco",
         "label": "Minas San Francisco",
-        "level_masl": 791.58,
-        "observed_on": "2026-12-22",
+        "level_masl": 791,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": 1.11,
-          "d14": -0.0721,
-          "d30": 0.2313
+          "d7": 0.98,
+          "d14": -0.1007,
+          "d30": 0.235
         },
         "floors": [
           {
             "floor_masl": 783.33,
             "status": "published",
-            "metres_above": 8.25,
+            "metres_above": 7.67,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           }
         ],
         "inflow": {
-          "m3s": 49.34,
-          "percentile_today": 85.9
+          "m3s": 32.08,
+          "percentile_today": 62.5
         }
       },
       {
         "site": "delsitanisagua",
         "label": "Delsitanisagua",
-        "level_masl": 1490.88,
-        "observed_on": "2026-12-22",
+        "level_masl": 1489.3,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": 0.4029,
-          "d14": 0.2336,
-          "d30": 0.1053
+          "d7": 0.5257,
+          "d14": 0.2371,
+          "d30": 0.06
         },
         "floors": [
           {
             "floor_masl": 1469,
             "status": "published",
-            "metres_above": 21.88,
+            "metres_above": 20.3,
             "days_at_slope_7d": null,
             "days_at_slope_30d": null
           }
         ],
         "inflow": {
-          "m3s": 47,
-          "percentile_today": 76.6
+          "m3s": 32,
+          "percentile_today": 48.4
         }
       },
       {
         "site": "agoyan",
         "label": "Agoyán",
-        "level_masl": 1649.37,
-        "observed_on": "2026-12-22",
+        "level_masl": 1645.31,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": 0.5414,
-          "d14": 0.285,
-          "d30": 0.1423
+          "d7": 0.0171,
+          "d14": -0.0021,
+          "d30": -0.001
         },
         "floors": [],
         "inflow": {
-          "m3s": 110,
-          "percentile_today": 75.6
+          "m3s": 72,
+          "percentile_today": 46.2
         }
       },
       {
         "site": "manduriacu",
         "label": "Manduriacu",
         "level_masl": 491.3,
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": 0.1,
+          "d7": -0.0714,
           "d14": -0.1071,
           "d30": -0.05
         },
         "floors": [],
         "inflow": {
-          "m3s": 183.47,
-          "percentile_today": 62.9
+          "m3s": 161.58,
+          "percentile_today": 52.4
         }
       },
       {
         "site": "coca_codo_sinclair",
         "label": "Coca Codo Sinclair",
-        "level_masl": 1216.9,
-        "observed_on": "2026-12-22",
+        "level_masl": 1219.3,
+        "observed_on": "2026-12-24",
         "slopes_m_per_day": {
-          "d7": -0.1143,
-          "d14": -0.0214,
-          "d30": 0.0267
+          "d7": 0.3571,
+          "d14": 0.1071,
+          "d30": 0.06
         },
         "floors": [],
         "inflow": {
-          "m3s": 1230,
-          "percentile_today": 99.4
+          "m3s": 298,
+          "percentile_today": 82.6
         }
       }
     ],
     "mazar_forecast": {
       "site": "mazar",
-      "run_id": "2026-12-22-mazar-5-26303240",
-      "origin_date": "2026-12-22",
+      "run_id": "2026-12-24-mazar-5-ea21e334",
+      "origin_date": "2026-12-24",
       "model_id": "M3-water-balance",
-      "level_masl": 2130.64,
+      "level_masl": 2129.78,
       "horizons": [
         {
           "horizon_days": 7,
-          "target_date": "2026-12-29",
-          "p10": 2129.66,
-          "p50": 2133,
-          "p90": 2136.28,
+          "target_date": "2026-12-31",
+          "p10": 2129.14,
+          "p50": 2132.48,
+          "p90": 2135.76,
           "skill_vs_persistence": -0.031,
           "coverage_p10_p90": 0.8,
           "model_id": "M3-water-balance"
         },
         {
           "horizon_days": 14,
-          "target_date": "2027-01-05",
-          "p10": 2127.09,
-          "p50": 2133.17,
-          "p90": 2138.68,
+          "target_date": "2027-01-07",
+          "p10": 2130.83,
+          "p50": 2136.92,
+          "p90": 2142.42,
           "skill_vs_persistence": -0.003,
           "coverage_p10_p90": 0.8,
           "model_id": "M3-water-balance"
         },
         {
           "horizon_days": 30,
-          "target_date": "2027-01-21",
-          "p10": 2124.59,
-          "p50": 2135.85,
-          "p90": 2141.83,
+          "target_date": "2027-01-23",
+          "p10": 2125.76,
+          "p50": 2137.02,
+          "p90": 2143,
           "skill_vs_persistence": 0.117,
           "coverage_p10_p90": 0.76,
           "model_id": "M4-blend-m3-direct"
@@ -393,20 +393,20 @@
         {
           "scenario": "dry",
           "analog_year": 2022,
-          "inflow_mean_m3s": 63.82,
-          "minimum_level_masl": 2116.45
+          "inflow_mean_m3s": 63.84,
+          "minimum_level_masl": 2116.43
         },
         {
           "scenario": "median",
           "analog_year": 2011,
-          "inflow_mean_m3s": 87.22,
-          "minimum_level_masl": 2129.56
+          "inflow_mean_m3s": 88,
+          "minimum_level_masl": 2129.53
         },
         {
           "scenario": "wet",
           "analog_year": 2010,
-          "inflow_mean_m3s": 113.14,
-          "minimum_level_masl": 2132.66
+          "inflow_mean_m3s": 112.18,
+          "minimum_level_masl": 2130.09
         }
       ],
       "crossings": [
@@ -414,7 +414,7 @@
           "threshold_masl": 2115,
           "status": "published",
           "analogue_years": 15,
-          "years_that_cross": 1,
+          "years_that_cross": 2,
           "p10_days": null,
           "p50_days": null,
           "p90_days": null,
@@ -444,27 +444,27 @@
       "note": "Pronóstico estadístico (§7) con años análogos de caudal. 2115 es el mínimo de operación de CELEC Sur; 2100 y 2098 son mínimos de diseño."
     },
     "adequacy": {
-      "run_id": "2026-12-21-adequacy-3-41245bae",
-      "origin_date": "2026-12-21",
+      "run_id": "2026-12-23-adequacy-3-5bf9617c",
+      "origin_date": "2026-12-23",
       "risk_tier": "vigilancia",
       "risk_tier_horizon_days": 7,
       "risk_tier_definition": "el p90 queda corto, el caso central no",
       "tier_at_7d": "vigilancia",
-      "hydro_anomaly": 1.0522,
+      "hydro_anomaly": 1.0518,
       "horizons": [
         {
           "horizon_days": 7,
           "tier": "vigilancia",
-          "margin_pct": 5.16,
-          "surplus_gwh_day": 5.506,
-          "surplus_with_stressed_imports_gwh_day": 5.494
+          "margin_pct": 4.54,
+          "surplus_gwh_day": 4.844,
+          "surplus_with_stressed_imports_gwh_day": 4.833
         },
         {
           "horizon_days": 30,
           "tier": "vigilancia",
-          "margin_pct": 5.3,
-          "surplus_gwh_day": 5.888,
-          "surplus_with_stressed_imports_gwh_day": 5.876
+          "margin_pct": 4.61,
+          "surplus_gwh_day": 5.147,
+          "surplus_with_stressed_imports_gwh_day": 5.136
         }
       ],
       "note": "Nivel calculado por el modelo de suficiencia (§7). hydro_anomaly: hidroeléctrica de 14 días / su climatología."
@@ -474,16 +474,16 @@
       "latitude": -2.8819,
       "longitude": -78.9173,
       "coordinate_status": "verified",
-      "issued_at": "2026-12-22T22:10:01Z",
-      "from": "2026-12-22",
-      "to": "2027-01-06",
+      "issued_at": "2026-12-24T22:02:49Z",
+      "from": "2026-12-24",
+      "to": "2027-01-08",
       "days": 16,
-      "forecast_total_mm": 225.2,
+      "forecast_total_mm": 119.5,
       "climatology_years": 36,
-      "climatology_p10_mm": 32.6,
-      "climatology_p50_mm": 81.9,
-      "climatology_p90_mm": 123.6,
-      "percentile_vs_climatology": 100,
+      "climatology_p10_mm": 38,
+      "climatology_p50_mm": 72.3,
+      "climatology_p90_mm": 134.1,
+      "percentile_vs_climatology": 86,
       "note": "Un solo punto, el centroide verificado de la cuenca, no un promedio de la cuenca; pronóstico Open-Meteo frente a climatología ERA5."
     },
     "enso": {
@@ -520,24 +520,24 @@
       }
     ],
     "cascade": {
-      "window_from": "2026-12-16",
-      "window_to": "2026-12-22",
-      "mazar_inflow_m3s": 90.9,
-      "mazar_turbined_m3s": 40.5,
-      "local_inflow_m3s": 42.7,
-      "local_inflow_normal_m3s": 43,
-      "downstream_gwh_day": 14.5,
-      "downstream_normal_gwh_day": 15.5,
+      "window_from": "2026-12-18",
+      "window_to": "2026-12-24",
+      "mazar_inflow_m3s": 92.9,
+      "mazar_turbined_m3s": 41.6,
+      "local_inflow_m3s": 50,
+      "local_inflow_normal_m3s": 41.6,
+      "downstream_gwh_day": 11.4,
+      "downstream_normal_gwh_day": 14.7,
       "energy_per_hm3_gwh": 2.86,
-      "storage_above_operational_min_hm3": 52.5,
-      "storage_above_operational_min_gwh": 150,
+      "storage_above_operational_min_hm3": 48.9,
+      "storage_above_operational_min_gwh": 140,
       "amaluza": {
-        "level_masl": 1978.29,
-        "observed_on": "2026-12-22",
-        "low_7d_masl": 1973.95,
-        "low_7d_on": "2026-12-17",
-        "days_lower_in_record": 57,
-        "last_lower_on": "2026-12-15",
+        "level_masl": 1984.01,
+        "observed_on": "2026-12-24",
+        "low_7d_masl": 1974.43,
+        "low_7d_on": "2026-12-19",
+        "days_lower_in_record": 69,
+        "last_lower_on": "2026-12-17",
         "record_from": "2014-09-20",
         "declared_floors": [
           {
