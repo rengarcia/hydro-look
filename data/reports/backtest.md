@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-27T00:10:37Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 468 origins scored per horizon, 416 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-27T06:41:36Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 468 origins scored per horizon, 416 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4480 days, 2014-09-20 → 2026-12-25.
+Level history: 4481 days, 2014-09-20 → 2026-12-26.
 
 ## Verdict
 
@@ -420,10 +420,10 @@ False alarms: across 108 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.692 m/day over 2092 days | fitted |
-| turbined flow per MW | 0.673 m³/s | fitted jointly with the curve |
-| storage, lowest declared minimum → crest | 230.5 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4391 days |
+| fit residual | 0.692 m/day over 2093 days | fitted |
+| turbined flow per MW | 0.672 m³/s | fitted jointly with the curve |
+| storage, lowest declared minimum → crest | 230.3 hm³ | integral of the fitted curve |
+| release rule points | 19 | median implied release over 4392 days |
 | operator's current stance | 15.3 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
@@ -443,8 +443,8 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2122.5 | 38.2 |
 | 2125.0 | 36.2 |
 | 2127.5 | 48.0 |
-| 2130.0 | 58.0 |
-| 2132.5 | 62.4 |
+| 2130.0 | 57.6 |
+| 2132.5 | 62.3 |
 | 2135.0 | 69.9 |
 | 2137.5 | 53.4 |
 | 2140.0 | 53.6 |
