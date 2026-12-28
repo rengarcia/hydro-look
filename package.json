@@ -41,10 +41,10 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "ai": "^7.1.14",
+    "ai": "^7.1.20",
     "cheerio": "^1.0.0",
     "geotiff": "^3.0.5",
-    "hyparquet": "^1.35.2",
+    "hyparquet": "^1.35.3",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
