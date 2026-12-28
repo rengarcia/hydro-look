@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T21:30:46Z",
+  "generated_at": "2026-12-28T00:21:19Z",
   "data_date": "2026-12-26",
   "as_of": "2026-12-27",
   "disclaimer": "No es una fuente oficial. Cada número es una copia de lo que publicaron CELEC o CENACE, con la respuesta que lo produjo archivada junto a él.",
@@ -1424,15 +1424,15 @@
   },
   "live": {
     "date": "2026-12-27",
-    "fetched_at": "2026-12-27T21:07:48Z",
-    "total_production_gwh": 67.435,
-    "hydro_gwh": 46.331,
-    "thermal_gwh": 20.843,
-    "nonconventional_gwh": 0.353,
-    "import_gwh": 0.09,
-    "export_gwh": 0.193,
-    "hydro_share_pct": 68.61,
-    "thermal_share_pct": 30.87,
+    "fetched_at": "2026-12-28T00:20:39Z",
+    "total_production_gwh": 81.432,
+    "hydro_gwh": 56.401,
+    "thermal_gwh": 24.727,
+    "nonconventional_gwh": 0.412,
+    "import_gwh": 0.104,
+    "export_gwh": 0.222,
+    "hydro_share_pct": 69.17,
+    "thermal_share_pct": 30.33,
     "import_share_pct": 0.13
   },
   "adequacy": {
