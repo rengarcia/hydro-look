@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:31:49Z",
+  "generated_at": "2026-12-28T23:04:54Z",
   "data_date": "2026-12-27",
   "run_id": "2026-12-27-mazar-5-7f07fd52",
   "origin_date": "2026-12-27",
@@ -738,7 +738,7 @@
       },
       {
         "site": "agoyan",
-        "origin_date": "2026-12-26",
+        "origin_date": "2026-12-27",
         "variable": "caudal_m3s",
         "target": "mean inflow over the horizon, m3/s",
         "precip_basin": "pastaza_agoyan",
@@ -757,10 +757,10 @@
               "climatology_mae_m3s": 40.01,
               "coverage_p10_p90": 0.8123
             },
-            "target_date": "2027-01-02",
-            "p10": 51.3,
-            "p50": 90.6,
-            "p90": 140.5,
+            "target_date": "2027-01-03",
+            "p10": 48.6,
+            "p50": 87.9,
+            "p90": 137.7,
             "ensemble_years": 9,
             "rain_conditioned": false,
             "with_river_forecast": true
@@ -778,10 +778,10 @@
               "climatology_mae_m3s": 36.92,
               "coverage_p10_p90": 0.804
             },
-            "target_date": "2027-01-09",
-            "p10": 43.8,
-            "p50": 89,
-            "p90": 135.5,
+            "target_date": "2027-01-10",
+            "p10": 39.5,
+            "p50": 84.7,
+            "p90": 131.2,
             "ensemble_years": 9,
             "rain_conditioned": false,
             "with_river_forecast": false
@@ -810,12 +810,12 @@
               "coverage_p10_p90": 0.8314
             },
             "target_date": "2027-01-03",
-            "p10": 165.4,
-            "p50": 206.9,
-            "p90": 272.7,
+            "p10": 191.8,
+            "p50": 233.4,
+            "p90": 299.2,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -862,12 +862,12 @@
               "coverage_p10_p90": 0.8023
             },
             "target_date": "2027-01-03",
-            "p10": 27.4,
-            "p50": 53.4,
-            "p90": 90.4,
+            "p10": 28.3,
+            "p50": 54.3,
+            "p90": 91.2,
             "ensemble_years": 8,
             "rain_conditioned": false,
-            "with_river_forecast": false
+            "with_river_forecast": true
           },
           {
             "horizon_days": 14,
@@ -947,7 +947,7 @@
     ]
   },
   "scorecard": {
-    "generated_at": "2026-12-28T07:32:07Z",
+    "generated_at": "2026-12-28T23:05:12Z",
     "observed_through": "2026-12-27",
     "target": "level on the target day, m",
     "units": "m",
