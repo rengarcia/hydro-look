@@ -1,6 +1,6 @@
 # Inflow forecasts — the plants whose level is not the question
 
-Generated 2026-12-29T07:45:19Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
+Generated 2026-12-29T20:32:15Z by `npm run forecast` from the committed tables; no network. For the run-of-river and daily-storage plants the level is an operating decision taken within the day, so the target is the water arriving: the mean inflow over the next 7 and 14 days, in m³/s. Origins every 7 days from 2018-01-01, once a plant has 730 days of inflow; each rung sees only data up to its origin.
 
 - **persistence** holds the origin day's inflow.
 - **climatology** is the median of the same calendar window's mean over every earlier year.
@@ -55,7 +55,7 @@ The conditioner is the rain that had already fallen, read with ERA5's five-day l
 |---|---:|---|---:|---:|---:|---:|---:|
 | amaluza | 7 d | persistence | 469 | 51.1 | -4.1 | 80% (457) | 18.0 |
 | amaluza | 7 d | climatology | 469 | 47.0 | -7.6 | 84% (457) | 15.6 |
-| amaluza | 7 d | analogue | 469 | 43.1 | -3.0 | 84% (457) | 15.2 |
+| amaluza | 7 d | analogue | 469 | 43.1 | -3.1 | 84% (457) | 15.2 |
 | amaluza | 7 d | ensemble | 469 | 34.2 | -2.8 | 83% (457) | 11.9 |
 | amaluza | 14 d | persistence | 468 | 52.5 | -4.0 | 82% (456) | 18.4 |
 | amaluza | 14 d | climatology | 468 | 41.6 | -9.1 | 84% (456) | 13.5 |
