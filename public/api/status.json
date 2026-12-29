@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:11:15Z",
+  "generated_at": "2026-12-29T01:11:26Z",
   "data_date": "2026-12-27",
   "as_of": "2026-12-28",
   "ok": true,
@@ -74,7 +74,7 @@
       "id": "xm_exchanges",
       "label_es": "XM: intercambios con Colombia",
       "feed": "XM exchanges with Colombia",
-      "latest": "2026-12-24",
+      "latest": "2026-12-25",
       "limit_days": 7,
       "state": "current"
     },
@@ -82,7 +82,7 @@
       "id": "xm_storage",
       "label_es": "XM: embalses de Colombia",
       "feed": "XM Colombian storage",
-      "latest": "2026-12-26",
+      "latest": "2026-12-27",
       "limit_days": 4,
       "state": "current"
     },
@@ -146,10 +146,10 @@
       "rows": 107
     },
     "xm_exchange_daily": {
-      "rows": 4098
+      "rows": 4099
     },
     "xm_system_daily": {
-      "rows": 34018
+      "rows": 34026
     },
     "geoglows_forecasts": {
       "rows": 27330
