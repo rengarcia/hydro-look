@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:32:01Z",
+  "generated_at": "2026-12-29T22:29:27Z",
   "command": "daily",
   "source": "all",
   "requests": 53,
@@ -22,7 +22,7 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 16486,
+      "rows": 16533,
       "first_date": "2026-09-22",
       "last_date": "2026-12-29",
       "files": 1
