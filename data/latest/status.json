@@ -1,29 +1,28 @@
 {
-  "generated_at": "2026-12-30T07:24:18Z",
+  "generated_at": "2026-12-30T19:57:46Z",
   "command": "daily",
   "source": "all",
   "requests": 53,
   "errors": [],
   "notes": [
     "ords:pointValues coca_codo_sinclair 2026-12-13: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
-    "smec 2026-12-29: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
     "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
   "tables": {
     "observations_daily": {
-      "rows": 96631,
+      "rows": 96632,
       "first_date": "2009-01-01",
       "last_date": "2026-12-30",
       "files": 18
     },
     "national_balance_daily": {
-      "rows": 59494,
+      "rows": 59509,
       "first_date": "2016-05-01",
-      "last_date": "2026-12-28",
+      "last_date": "2026-12-29",
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 16627,
+      "rows": 16674,
       "first_date": "2026-09-22",
       "last_date": "2026-12-30",
       "files": 1
@@ -60,20 +59,20 @@
     }
   },
   "narrative": {
-    "calls": 108,
+    "calls": 109,
     "by_status": {
       "failed": 1,
-      "rejected": 39,
+      "rejected": 40,
       "ok": 68
     },
-    "spend_usd": 4.3489,
+    "spend_usd": 4.4317,
     "calls_without_cost": 38,
     "by_month": {
       "2026-09": 0.4394,
       "2026-10": 1.9217,
       "2026-11": 0.9987,
-      "2026-12": 0.9892
+      "2026-12": 1.0719
     },
-    "last_call_at": "2026-12-29T07:46:14Z"
+    "last_call_at": "2026-12-30T07:25:33Z"
   }
 }

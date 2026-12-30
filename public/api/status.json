@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:24:25Z",
+  "generated_at": "2026-12-30T19:57:54Z",
   "data_date": "2026-12-29",
   "as_of": "2026-12-30",
   "ok": true,
@@ -34,7 +34,7 @@
       "id": "smec_balance",
       "label_es": "CENACE SMEC: balance nacional",
       "feed": "CENACE SMEC national balance",
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "limit_days": 4,
       "state": "current"
     },
@@ -98,7 +98,7 @@
       "id": "mazar_forecast",
       "label_es": "Pronóstico de cota de Mazar",
       "feed": "Mazar level forecast",
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "limit_days": 3,
       "state": "current"
     },
@@ -113,13 +113,13 @@
   ],
   "tables": {
     "observations_daily": {
-      "rows": 96631
+      "rows": 96632
     },
     "national_balance_daily": {
-      "rows": 59494
+      "rows": 59509
     },
     "operativa_snapshots": {
-      "rows": 16627
+      "rows": 16674
     },
     "operating_bands": {
       "rows": 7
@@ -131,7 +131,7 @@
       "rows": 922
     },
     "forecast_runs": {
-      "rows": 104
+      "rows": 105
     },
     "adequacy_runs": {
       "rows": 95
@@ -140,10 +140,10 @@
       "rows": 475
     },
     "forecast_values": {
-      "rows": 520
+      "rows": 525
     },
     "narrative_snapshots": {
-      "rows": 108
+      "rows": 109
     },
     "xm_exchange_daily": {
       "rows": 4100
