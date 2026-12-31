@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:23:29Z",
-  "data_date": "2026-12-29",
-  "as_of": "2026-12-30",
+  "generated_at": "2026-12-31T07:30:27Z",
+  "data_date": "2026-12-30",
+  "as_of": "2026-12-31",
   "ok": true,
   "status": "warn",
   "feeds": [
@@ -10,7 +10,7 @@
       "id": "ords_levels",
       "label_es": "ORDS: cotas y caudales",
       "feed": "ORDS levels and inflows (repDiaHid12m)",
-      "latest": "2026-12-29",
+      "latest": "2026-12-30",
       "limit_days": 3,
       "state": "current"
     },
@@ -18,7 +18,7 @@
       "id": "ords_energy",
       "label_es": "ORDS: energía CELEC Sur",
       "feed": "ORDS CELEC Sur energy (repDiaEner12m)",
-      "latest": "2026-12-29",
+      "latest": "2026-12-30",
       "limit_days": 3,
       "state": "current"
     },
@@ -26,7 +26,7 @@
       "id": "ords_historian",
       "label_es": "ORDS: historiador",
       "feed": "ORDS historian (pointValues)",
-      "latest": "2026-12-29",
+      "latest": "2026-12-30",
       "limit_days": 3,
       "state": "current"
     },
@@ -113,13 +113,13 @@
   ],
   "tables": {
     "observations_daily": {
-      "rows": 96632
+      "rows": 96712
     },
     "national_balance_daily": {
       "rows": 59509
     },
     "operativa_snapshots": {
-      "rows": 16768
+      "rows": 16815
     },
     "operating_bands": {
       "rows": 7
