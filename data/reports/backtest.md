@@ -1,6 +1,6 @@
 # Backtest — mazar level forecast
 
-Generated 2026-12-30T19:58:08Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 469 origins scored per horizon, 417 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2026-12-31T00:06:36Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 469 origins scored per horizon, 417 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
 Level history: 4484 days, 2014-09-20 → 2026-12-29.
 
@@ -296,7 +296,7 @@ The upper bound first. At each origin the analogue pool is narrowed to the half 
 |---|---|---|---|---|---|
 | M0-persistence | 2.039 (0.0%) | 3.388 (0.0%) | 5.839 (0.0%) | 9.278 (0.0%) | 11.377 (0.0%) |
 | M3-water-balance | 2.105 (-3.2%) | 3.399 (-0.3%) | 5.289 (9.4%) | 7.105 (23.4%) | 7.641 (32.8%) |
-| M3-water-balance-rain-pf | 2.129 (-4.4%) | 3.391 (-0.1%) | 5.265 (9.8%) | 7.218 (22.2%) | 7.607 (33.1%) |
+| M3-water-balance-rain-pf | 2.127 (-4.3%) | 3.391 (-0.1%) | 5.265 (9.8%) | 7.218 (22.2%) | 7.607 (33.1%) |
 
 MAE in metres, skill against persistence in brackets. Coverage of the calibrated p10–p90 band:
 
