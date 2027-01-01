@@ -1,8 +1,8 @@
 # Backtest — mazar level forecast
 
-Generated 2027-01-01T01:44:20Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 469 origins scored per horizon, 417 of them with a calibrated band (the first 52 are the calibration's warm-up).
+Generated 2027-01-01T07:44:31Z from the committed tables; no network. Origins are every Monday (weekly since 2026-11-17; the first of each month before that), each one refitting every model on the data before it. 469 origins scored per horizon, 417 of them with a calibrated band (the first 52 are the calibration's warm-up).
 
-Level history: 4485 days, 2014-09-20 → 2026-12-30.
+Level history: 4486 days, 2014-09-20 → 2026-12-31.
 
 ## Verdict
 
@@ -265,26 +265,26 @@ Every table above is scored on 469 weekly origins. Until 2026-11-17 the ladder w
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
-| M0-persistence | 2.352 | 3.677 | 5.997 | 9.881 | 11.532 |
-| M1-climatological-drift | 2.413 | 3.877 | 6.273 | 9.774 | 11.391 |
-| M2-seasonal-anomaly-decay | 2.581 | 4.185 | 6.466 | 7.873 | 8.055 |
-| M3-water-balance | 2.238 | 3.574 | 5.081 | 7.159 | 7.678 |
+| M0-persistence | 2.352 | 3.677 | 6.072 | 9.827 | 11.532 |
+| M1-climatological-drift | 2.413 | 3.877 | 6.351 | 9.747 | 11.391 |
+| M2-seasonal-anomaly-decay | 2.581 | 4.185 | 6.435 | 7.887 | 8.055 |
+| M3-water-balance | 2.238 | 3.574 | 5.139 | 7.120 | 7.678 |
 
 Skill against persistence on it:
 
 | model | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | M0-persistence | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
-| M1-climatological-drift | -2.6% | -5.4% | -4.6% | 1.1% | 1.2% |
-| M2-seasonal-anomaly-decay | -9.7% | -13.8% | -7.8% | 20.3% | 30.2% |
-| M3-water-balance | 4.8% | 2.8% | 15.3% | 27.6% | 33.4% |
+| M1-climatological-drift | -2.6% | -5.4% | -4.6% | 0.8% | 1.2% |
+| M2-seasonal-anomaly-decay | -9.7% | -13.8% | -6.0% | 19.7% | 30.2% |
+| M3-water-balance | 4.8% | 2.8% | 15.4% | 27.5% | 33.4% |
 
 M3-water-balance paired against persistence on each set: mean of |error| − |error of persistence|, metres (negative means the model was closer), with a 90% block-bootstrap interval over about half a year of origins a block, and the share of origins where the model was the closer of the two:
 
 | origins | h=7 | h=14 | h=30 | h=60 | h=90 |
 |---|---|---|---|---|---|
 | weekly (469) | +0.06 [−0.09, +0.21], 46.1% | +0.01 [−0.28, +0.27], 47.6% | −0.43 [−1.02, +0.13], 56.7% | −2.07 [−3.21, −0.94], 62.3% | −3.87 [−5.54, −2.18], 65.4% |
-| first of the month (108) | −0.11 [−0.41, +0.18], 55.6% | −0.10 [−0.59, +0.38], 56.5% | −0.92 [−1.60, −0.23], 57.9% | −2.72 [−4.01, −1.46], 63.2% | −3.85 [−5.60, −2.06], 67.0% |
+| first of the month (108) | −0.11 [−0.41, +0.18], 55.6% | −0.10 [−0.59, +0.38], 56.5% | −0.93 [−1.63, −0.23], 58.3% | −2.71 [−4.00, −1.42], 63.6% | −3.85 [−5.60, −2.06], 67.0% |
 
 **Why the ladder moved.** At 7 days M3-water-balance scores 4.8% against persistence on the first-of-month origins and -3.1% on the weekly ones. The first of the month is one day in thirty, and a hundred of them is too few to tell two rungs apart under a month — which is where every close call on this ladder has been. The weekly set is about four times the origins, though not four times the information, since neighbouring weeks share most of a sixty- or ninety-day outcome; the block bootstrap is what keeps the intervals honest about that. The paired rows are the comparison to read: where both intervals lie below zero, the model's skill does not depend on which days it is tested on; where only the first-of-month one does, it did. The published band is cut from the weekly set's residuals from model version 5 on, and the crisis check below is still asked a month at a time.
 
@@ -420,11 +420,11 @@ False alarms: across 108 origins, the P50 named a crossing within thirty days th
 |---|---|---|
 | area-elevation exponent | 2.50 | fitted |
 | area-elevation datum | 2036.7 m | fitted |
-| fit residual | 0.692 m/day over 2097 days | fitted |
+| fit residual | 0.692 m/day over 2098 days | fitted |
 | turbined flow per MW | 0.672 m³/s | fitted jointly with the curve |
-| storage, lowest declared minimum → crest | 230.3 hm³ | integral of the fitted curve |
-| release rule points | 19 | median implied release over 4396 days |
-| operator's current stance | 6.4 m³/s vs the rule | trailing 30 days |
+| storage, lowest declared minimum → crest | 230.2 hm³ | integral of the fitted curve |
+| release rule points | 19 | median implied release over 4397 days |
+| operator's current stance | 6.3 m³/s vs the rule | trailing 30 days |
 | crest used as the spill cap | 2155.83 m | highest level in the record |
 
 The 410 hm³ in `plants.csv` is marked `unverified` and came from press; the storage above is the integral of a curve fitted to this repository's own readings, and the two disagree by about a factor of two. That gap cannot be closed by preferring the bigger number: the area curve and the turbine's flow-per-MW are fitted *together*, and doubling the area drives the flow-per-MW down through zero — a turbine that consumes no water. The balance closes at one scale. The check that does pass is `repDiaPotQTurb`'s 113 days of turbined flow, whose maximum is about 129 m³/s, against the fitted 114 m³/s at Mazar's rated 170 MW.
@@ -443,7 +443,7 @@ The bias table above shows this model forecasting high at the long horizons, so 
 | 2122.5 | 38.2 |
 | 2125.0 | 36.2 |
 | 2127.5 | 48.0 |
-| 2130.0 | 57.6 |
+| 2130.0 | 57.7 |
 | 2132.5 | 62.3 |
 | 2135.0 | 69.9 |
 | 2137.5 | 53.4 |
