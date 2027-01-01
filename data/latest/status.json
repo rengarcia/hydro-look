@@ -1,19 +1,29 @@
 {
-  "generated_at": "2027-01-01T01:44:08Z",
+  "generated_at": "2027-01-01T07:44:15Z",
   "command": "daily",
   "source": "all",
-  "requests": 53,
+  "requests": 61,
   "errors": [],
   "notes": [
+    "ords:agoEnerDia 2026-12-31: only 23/24 hours present, daily total not written",
+    "ords:pointValues mrid=30031: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=30538: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=100540: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=100037: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=140031: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=140537: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=110031: all 31 points are null (known open issue)",
+    "ords:pointValues mrid=110537: all 31 points are null (known open issue)",
     "ords:pointValues coca_codo_sinclair 2026-12-13: inflow 0 is zero on a route that publishes decimals, so it is a missing reading rather than a stopped river; dropped",
+    "smec 2026-12-31: report is incomplete (missing generacion_hidraulica, total_generacion, demanda_distribucion); the running day fills in at D+1, but a stored-as-missing day has come back identical on every retry",
     "TLS pin changed for www.cenace.gob.ec:443 (advisory): observed 4e4b23dc319d8217dd3e2ebbdccdea5c96fec12cf94de52dca10c42f6b8458f1, pinned 524c72c1b6ae5e3299e8cb4c15ee387da8544fbd2438d48ce59b69dc13c56956"
   ],
   "tables": {
     "observations_daily": {
-      "rows": 96712,
+      "rows": 96786,
       "first_date": "2009-01-01",
-      "last_date": "2026-12-31",
-      "files": 18
+      "last_date": "2027-01-01",
+      "files": 19
     },
     "national_balance_daily": {
       "rows": 59524,
@@ -22,15 +32,15 @@
       "files": 11
     },
     "operativa_snapshots": {
-      "rows": 16956,
+      "rows": 17003,
       "first_date": "2026-09-22",
       "last_date": "2027-01-01",
       "files": 2
     },
     "operating_bands": {
       "rows": 7,
-      "first_date": "2026-12-30",
-      "last_date": "2026-12-31",
+      "first_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "files": 1
     },
     "weather_daily": {
