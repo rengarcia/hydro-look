@@ -22,7 +22,7 @@ date,site,variable,value,source,mrid,fetched_at,raw_ref
 2025-01-01,minas_san_francisco,cota_masl,789.45,ords:repDiaHid12m,,2026-09-22T01:28:27Z,celec_ords/2025/09/repDiaHid12m.2025-09-20.ndjson#repDiaHid12m:2025-09-20
 2025-01-01,minas_san_francisco,produccion_mwh,4488.87,ords:repDiaEner12m,,2026-09-22T01:28:56Z,celec_ords/2025/03/repDiaEner12m.2025-03-15.ndjson#repDiaEner12m:2025-03-15
 2025-01-01,molino,produccion_mwh,1543.248191,ords:repDiaEner12m,,2026-09-22T01:28:56Z,celec_ords/2025/03/repDiaEner12m.2025-03-15.ndjson#repDiaEner12m:2025-03-15
-2025-01-01,paute_cuenca,caudal_cuenca_m3s,163.577237,ords:csrCaudCuenAniosAvg,,2027-01-02T01:44:10Z,celec_ords/2028/01/csrCaudCuenAniosAvg.2028-01-01.ndjson#csrCaudCuenAniosAvg:2010-01-01:2028-01-01
+2025-01-01,paute_cuenca,caudal_cuenca_m3s,163.577237,ords:csrCaudCuenAniosAvg,,2027-01-02T07:16:24Z,celec_ords/2028/01/csrCaudCuenAniosAvg.2028-01-01.ndjson#csrCaudCuenAniosAvg:2010-01-01:2028-01-01
 2025-01-01,sopladora,produccion_mwh,874.128296,ords:repDiaEner12m,,2026-09-22T01:28:56Z,celec_ords/2025/03/repDiaEner12m.2025-03-15.ndjson#repDiaEner12m:2025-03-15
 2025-01-02,agoyan,caudal_m3s,86,ords:pointValues,140537,2026-09-22T08:40:50Z,celec_ords/2025/01/pointValuesMesH24.2025-01-01.ndjson#pointValuesMesH24:140537:2025-01-01
 2025-01-02,agoyan,cota_masl,1648,ords:pointValues,140031,2026-09-22T08:37:57Z,celec_ords/2025/01/pointValuesMesH24.2025-01-01.ndjson#pointValuesMesH24:140031:2025-01-01
