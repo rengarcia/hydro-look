@@ -1,0 +1,2 @@
+run_id,generated_at,origin_date,site,variable,model_id,model_version,features_hash,origin_level_masl,train_days,balance_days,analog_years,backtest_origins,curve_datum_m,curve_area_coefficient,curve_area_exponent,curve_rmse_level_m,turbine_m3s_per_mw,release_stance_m3s,crest_masl
+2027-01-01-mazar-5-90b187ad,2027-01-02T07:18:09Z,2027-01-01,mazar,cota_masl,M3-water-balance,5,90b187aded926a41,2130.57,4487,4079,16,469,2036.66,48.318443,2.5,0.692797,0.671896,6.372,2155.83
